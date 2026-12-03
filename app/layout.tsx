@@ -6,6 +6,7 @@ import RelatedDealGuides from '@/components/deals/RelatedDealGuides'
 import CategorySiblingLinks from '@/components/seo/CategorySiblingLinks'
 import GoogleAnalytics from '@/components/analytics/GoogleAnalytics'
 import AffiliateClickTracker from '@/components/analytics/AffiliateClickTracker'
+import VercelAnalytics from '@/components/VercelAnalytics'
 
 export const metadata: Metadata = {
   title: {
@@ -103,6 +104,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <CategorySiblingLinks />
         <Footer />
         <GoogleAnalytics production={process.env.NODE_ENV === 'production' && process.env.VERCEL_ENV === 'production'} />
+        <VercelAnalytics />
       </body>
     </html>
   )
