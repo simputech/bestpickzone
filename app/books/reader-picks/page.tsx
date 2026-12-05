@@ -31,6 +31,21 @@ export default function ReaderPicksHubPage() {
     );
   const newReleaseSpotlights = [
     {
+      href: "/books/reader-picks/best-gifts-for-book-lovers",
+      title: "Best Gifts for Book Lovers: 5 Practical Picks for 2026",
+      text: "Practical gifts for readers: the 2026 Kindle Paperwhite, a Glocusent neck light, The Book Seat, a Linenspa reading pillow and Book Darts, with who each suits.",
+    },
+    {
+      href: "/tech/which-kindle-to-buy",
+      title: "Which Kindle Should You Buy? Every 2026 Model Compared",
+      text: "Compare the 2026 Kindle, Paperwhite, Signature Edition, Colorsoft and Kindle Scribe by screen, waterproofing, storage and battery to pick the right one.",
+    },
+    {
+      href: "/books/reader-picks/best-book-lights-for-reading-in-bed",
+      title: "Best Book Lights for Reading in Bed: Neck vs Clip-On",
+      text: "Glocusent neck light, Vekkia amber and warm clip lights, and Glocusent's horizontal bar light compared on amber modes, battery, and clip grip for hardcovers.",
+    },
+    {
       href: '/books/reader-picks/best-books-like-da-vinci-code',
       title: 'Books Like The Da Vinci Code',
       text: 'Choose your next puzzle thriller by historical setting, secret societies, and pace.',

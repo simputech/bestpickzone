@@ -26,6 +26,46 @@ export const metadata: Metadata = withSeo(withArticleMetadataDefaults({
 
 const articles = [
   {
+    slug: 'which-kindle-to-buy',
+    title: "Which Kindle Should You Buy? Every 2026 Model Compared",
+    description:
+      "Compare the 2026 Kindle, Paperwhite, Signature Edition, Colorsoft and Kindle Scribe by screen, waterproofing, storage and battery to pick the right one.",
+    badge: 'Gift Guide',
+    badgeColor: 'bg-amber-100 text-amber-800',
+  },
+  {
+    slug: 'best-noise-cancelling-headphones',
+    title: "Best Noise-Cancelling Headphones (2026): Sony, Bose, Apple",
+    description:
+      "Sony WH-1000XM6, Bose QuietComfort Ultra (2nd Gen), AirPods Max 2 and Soundcore Space One compared by battery, codecs, weight and travel features.",
+    badge: 'Best Roundup',
+    badgeColor: 'bg-amber-100 text-amber-800',
+  },
+  {
+    slug: 'best-portable-power-banks',
+    title: "Best Portable Power Banks for Phones (2026 Gift Guide)",
+    description:
+      "Anker, Belkin and UGREEN power banks compared by capacity, Qi2 magnetic charging, ports and size, plus FAA carry-on rules for flying with one.",
+    badge: 'Stocking Stuffer',
+    badgeColor: 'bg-amber-100 text-amber-800',
+  },
+  {
+    slug: 'best-digital-picture-frames',
+    title: "Best Digital Picture Frames for Grandparents (2026)",
+    description:
+      "Aura Carver, Skylight Frame 2, Aura Walden, Nixplay and Pix-Star compared for grandparents: giver setup, subscription terms from each maker, and screen size.",
+    badge: 'Gift Guide',
+    badgeColor: 'bg-amber-100 text-amber-800',
+  },
+  {
+    slug: 'best-bluetooth-speakers',
+    title: "Best Bluetooth Speakers (2026): JBL, Ultimate Ears, Sonos",
+    description:
+      "JBL Flip 7, JBL Charge 6, UE Wonderboom 4 and Sonos Roam 2 compared by battery life, IP rating, drop protection and Wi-Fi features to find the right speaker.",
+    badge: 'Best Roundup',
+    badgeColor: 'bg-amber-100 text-amber-800',
+  },
+  {
     slug: 'best-wireless-earbuds',
     title: 'Best Wireless Earbuds in 2026',
     description:

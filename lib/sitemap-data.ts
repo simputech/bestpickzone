@@ -21,6 +21,11 @@ export type SitemapEntry = {
 }
 
 export const techSlugs: { slug: string; date: string }[] = [
+  { slug: 'which-kindle-to-buy', date: '2026-12-05' },
+  { slug: 'best-noise-cancelling-headphones', date: '2026-12-05' },
+  { slug: 'best-portable-power-banks', date: '2026-12-05' },
+  { slug: 'best-digital-picture-frames', date: '2026-12-05' },
+  { slug: 'best-bluetooth-speakers', date: '2026-12-05' },
   { slug: 'best-laptops-for-college-students', date: '2026-10-28' },
   { slug: 'airpods-pro-vs-sony-wf-1000xm5', date: '2026-10-28' },
   { slug: 'best-budget-monitors', date: '2026-10-28' },
@@ -110,7 +115,7 @@ export const mainPages: SitemapEntry[] = [
   { url: `${baseUrl}/home-kitchen/best-picnic-essentials`, lastModified: '2026-10-28', changeFrequency: 'monthly', priority: 0.8 },
   ...buyingGuides.filter(g => (g.silo === 'mahjong' || g.silo === 'home-kitchen')).map(g => ({ url: `${baseUrl}${g.path ?? `/${g.silo}/${g.slug}`}`, lastModified: g.date ?? guideDate, changeFrequency: 'monthly' as const, priority: 0.85 })),
   { url: `${baseUrl}/`, lastModified: '2026-10-15', changeFrequency: 'weekly', priority: 1.0 },
-  { url: `${baseUrl}/tech`, lastModified: contentRefreshDate, changeFrequency: 'weekly', priority: 0.9 },
+  { url: `${baseUrl}/tech`, lastModified: '2026-12-05', changeFrequency: 'weekly', priority: 0.9 },
   { url: `${baseUrl}/home-kitchen`, lastModified: '2026-10-15', changeFrequency: 'weekly', priority: 0.8 },
   { url: `${baseUrl}/finance-software`, lastModified: contentRefreshDate, changeFrequency: 'weekly', priority: 0.75 },
   { url: `${baseUrl}/health-fitness`, lastModified: contentRefreshDate, changeFrequency: 'weekly', priority: 0.75 },
