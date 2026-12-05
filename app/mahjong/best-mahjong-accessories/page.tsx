@@ -5,6 +5,7 @@ import Link from 'next/link'
 import Breadcrumb from '@/components/ui/Breadcrumb'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
 import { withArticleMetadataDefaults } from '@/lib/article-metadata'
+import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 
 const url = 'https://bestpickzone.com/mahjong/best-mahjong-accessories'
 const published = '2026-09-19T00:00:00Z'
@@ -12,7 +13,7 @@ const modified = '2026-10-28T00:00:00Z'
 const lsaecUrl = 'https://www.amazon.com/dp/B0H767MTHH?tag=althcu-20'
 const description = "Choose Mahjong accessories by tile fit, table space and actual needs. Includes a disclosed Lsaec affiliate placement with unverified channel dimensions."
 const tag = 'althcu-20'
-const amazon = (query: string) => `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
+const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
 export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: 'Best Mahjong Accessories for Game Night (2026)', description, alternates: { canonical: url }, openGraph: { title: 'Best Mahjong Accessories for Game Night (2026)', description, url, type: 'article' }, twitter: { card: 'summary_large_image', title: 'Best Mahjong Accessories for Game Night (2026)', description } }, { category: 'mahjong', publishedTime: published, modifiedTime: modified, section: 'Mahjong', url, tags: ['American Mahjong', 'Mahjong accessories', 'Mahjong card holders', 'Mahjong table mats'] }), "/mahjong/best-mahjong-accessories")
 
 const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Best Mahjong Accessories for Game Night (2026)', description, datePublished: published, dateModified: modified, mainEntityOfPage: url, author: { '@type': 'Organization', name: 'BestPickZone Editorial Team' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }

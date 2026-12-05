@@ -6,12 +6,13 @@ import Breadcrumb from '@/components/ui/Breadcrumb'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
 import ItemListJsonLd from '@/components/seo/ItemListJsonLd'
 import { withArticleMetadataDefaults } from '@/lib/article-metadata'
+import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 
 const url = 'https://bestpickzone.com/mahjong/best-travel-mahjong-sets'
 const published = '2026-09-19T00:00:00Z'
 const modified = '2026-10-28T00:00:00Z'
 const tag = 'althcu-20'
-const amazon = (query: string) => `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
+const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
 const description = "Compare YMI Inkstone and Classic Mini travel Mahjong sets using manufacturer dimensions, weights and contents, with practical readability and packing checks."
 
 export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: 'Best Travel Mahjong Sets (2026)', description, alternates: { canonical: url }, openGraph: { title: 'Best Travel Mahjong Sets (2026)', description, url, type: 'article' }, twitter: { card: 'summary_large_image', title: 'Best Travel Mahjong Sets', description } }, { category: 'mahjong', publishedTime: published, modifiedTime: modified, section: 'Mahjong', url, tags: ['travel Mahjong set', 'portable Mahjong', 'American Mahjong travel set'] }), "/mahjong/best-travel-mahjong-sets")

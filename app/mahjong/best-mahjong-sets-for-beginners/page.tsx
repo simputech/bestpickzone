@@ -6,12 +6,13 @@ import Breadcrumb from '@/components/ui/Breadcrumb'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
 import ItemListJsonLd from '@/components/seo/ItemListJsonLd'
 import { withArticleMetadataDefaults } from '@/lib/article-metadata'
+import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 
 const url = 'https://bestpickzone.com/mahjong/best-mahjong-sets-for-beginners'
 const published = '2026-09-19T00:00:00Z'
 const modified = '2026-10-28T00:00:00Z'
 const tag = 'althcu-20'
-const amazon = (query: string) => `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
+const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
 const description = "Choose a beginner Mahjong set by rules, readable tiles, included racks and pushers. Compare exact Linda Li and YMI kits without invented testing."
 
 export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: 'Best Mahjong Sets for Beginners (2026)', description, alternates: { canonical: url }, openGraph: { title: 'Best Mahjong Sets for Beginners (2026)', description, url, type: 'article' }, twitter: { card: 'summary_large_image', title: 'Best Mahjong Sets for Beginners', description } }, { category: 'mahjong', publishedTime: published, modifiedTime: modified, section: 'Mahjong', url, tags: ['Mahjong sets', 'American Mahjong', 'Mahjong for beginners'] }), "/mahjong/best-mahjong-sets-for-beginners")

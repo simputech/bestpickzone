@@ -5,13 +5,14 @@ import Link from 'next/link'
 import Breadcrumb from '@/components/ui/Breadcrumb'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
 import { withArticleMetadataDefaults } from '@/lib/article-metadata'
+import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 
 const url = 'https://bestpickzone.com/mahjong/best-book-to-learn-mahjong'
 const published = '2026-09-19T00:00:00Z'
 const modified = '2026-10-28T00:00:00Z'
 const description = "Compare American Mahjong and multivariant learning books using publisher details. Check edition, rules and the separate annual card before buying."
 const tag = 'althcu-20'
-const amazon = (query: string) => `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
+const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
 
 export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: 'Best Book to Learn Mahjong (2026)', description, alternates: { canonical: url }, openGraph: { title: 'Best Book to Learn Mahjong (2026)', description, url, type: 'article' }, twitter: { card: 'summary_large_image', title: 'Best Book to Learn Mahjong (2026)', description } }, { category: 'mahjong', publishedTime: published, modifiedTime: modified, section: 'Mahjong', url, tags: ['best book to learn Mahjong', 'American Mahjong books', 'Mah Jongg Made Easy', 'Mahjong beginner book'] }), "/mahjong/best-book-to-learn-mahjong")
 

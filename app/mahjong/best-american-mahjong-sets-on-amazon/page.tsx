@@ -6,12 +6,13 @@ import Breadcrumb from '@/components/ui/Breadcrumb'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
 import ItemListJsonLd from '@/components/seo/ItemListJsonLd'
 import { withArticleMetadataDefaults } from '@/lib/article-metadata'
+import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 
 const url = 'https://bestpickzone.com/mahjong/best-american-mahjong-sets-on-amazon'
 const published = '2026-09-19T00:00:00Z'
 const modified = '2026-10-28T00:00:00Z'
 const tag = 'althcu-20'
-const amazon = (query: string) => `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
+const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
 const description = "Compare identifiable American Mahjong sets by included tiles, racks, pushers, case weight and annual-card requirements. Amazon links open searches."
 
 export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: 'Best American Mahjong Sets on Amazon (2026)', description, alternates: { canonical: url }, openGraph: { title: 'Best American Mahjong Sets on Amazon (2026)', description, url, type: 'article' }, twitter: { card: 'summary_large_image', title: 'Best American Mahjong Sets on Amazon', description } }, { category: 'mahjong', publishedTime: published, modifiedTime: modified, section: 'Mahjong', url, tags: ['American Mahjong sets', 'Mahjong sets Amazon', 'Mahjong accessories'] }), "/mahjong/best-american-mahjong-sets-on-amazon")

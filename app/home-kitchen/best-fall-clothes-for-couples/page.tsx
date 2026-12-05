@@ -5,12 +5,13 @@ import Breadcrumb from '@/components/ui/Breadcrumb'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
 import ItemListJsonLd from '@/components/seo/ItemListJsonLd'
 import { withArticleMetadataDefaults } from '@/lib/article-metadata'
+import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 
 const url = 'https://bestpickzone.com/home-kitchen/best-fall-clothes-for-couples'
 const date = '2026-09-19T00:00:00Z'
 const updatedDate = '2026-10-28T00:00:00Z'
 const tag = 'althcu-20'
-const amazon = (query: string) => `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
+const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
 const description = 'The best fall clothes for couples in 2026: coordinated flannels, cotton sweaters, light puffers, and warm layers that look intentional without matching exactly.'
 
 export const metadata: Metadata = withSeo(withArticleMetadataDefaults({

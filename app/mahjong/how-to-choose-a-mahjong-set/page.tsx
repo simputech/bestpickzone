@@ -4,13 +4,14 @@ import Link from 'next/link'
 import Breadcrumb from '@/components/ui/Breadcrumb'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
 import { withArticleMetadataDefaults } from '@/lib/article-metadata'
+import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 
 const url = 'https://bestpickzone.com/mahjong/how-to-choose-a-mahjong-set'
 const updated = '2026-10-31T00:00:00Z'
 const published = '2026-09-19T00:00:00Z'
 const description = 'How to choose a Mahjong set in 2026: identify your version first, then compare American, Chinese, and Riichi tiles, racks, pushers, cases, and card needs.'
 const tag = 'althcu-20'
-const amazon = (query: string) => `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
+const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
 
 export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: 'How to Choose a Mahjong Set (2026)', description, alternates: { canonical: url }, openGraph: { title: 'How to Choose a Mahjong Set (2026)', description, url, type: 'article' }, twitter: { card: 'summary_large_image', title: 'How to Choose a Mahjong Set (2026)', description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ['how to choose a Mahjong set', 'American Mahjong set', 'Riichi Mahjong set', 'Mahjong buying guide'] }), "/mahjong/how-to-choose-a-mahjong-set")
 

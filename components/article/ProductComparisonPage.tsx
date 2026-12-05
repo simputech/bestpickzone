@@ -1,5 +1,6 @@
 import type { ComparisonPageData, ComparisonProductSection } from '@/lib/product-comparisons'
 import { amazonSearchUrl } from '@/lib/product-comparisons'
+import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 import { searchAmazonProduct } from '@/lib/amazon-creators-api'
 import type { AmazonCreatorItem } from '@/lib/amazon-creators-api'
 import AmazonProductCard from './AmazonProductCard'
@@ -75,8 +76,8 @@ export default async function ProductComparisonPage({ data, path }: { data: Comp
     searchAmazonProduct(queryB, { ...pickB, partnerTag: commerce?.partnerTag }),
   ])
 
-  const productAUrl = productAItem?.detailPageURL ?? amazonSearchUrl(queryA, commerce?.partnerTag)
-  const productBUrl = productBItem?.detailPageURL ?? amazonSearchUrl(queryB, commerce?.partnerTag)
+  const productAUrl = productAItem?.detailPageURL ?? verifiedAmazonProductUrl(queryA, commerce?.partnerTag || 'althcu-20') ?? amazonSearchUrl(queryA, commerce?.partnerTag)
+  const productBUrl = productBItem?.detailPageURL ?? verifiedAmazonProductUrl(queryB, commerce?.partnerTag || 'althcu-20') ?? amazonSearchUrl(queryB, commerce?.partnerTag)
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-10">
