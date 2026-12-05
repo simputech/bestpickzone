@@ -10,9 +10,10 @@ function isPrivate(pathname: string) {
   return PRIVATE_PATHS.some((p) => pathname === p || pathname.startsWith(p + '/'))
 }
 
-// Same rule as Google Analytics on this site: only visitors who accepted analytics.
+// Cookieless, so it counts every visitor except those who declined analytics in the banner.
+// Google Analytics still waits for the banner.
 function analyticsAllowed() {
-  return readAnalyticsConsent() === 'granted'
+  return readAnalyticsConsent() !== 'denied'
 }
 
 function beforeSend(event: BeforeSendEvent): BeforeSendEvent | null {
