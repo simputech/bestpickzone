@@ -14,7 +14,7 @@ export const metadata: Metadata = withSeo(withArticleMetadataDefaults({
   alternates: { canonical: 'https://bestpickzone.com/books/kids-and-ya' },
 }, {
   publishedTime: '2026-01-01T00:00:00Z',
-  modifiedTime: '2026-10-03T00:00:00Z',
+  modifiedTime: '2026-12-07T00:00:00Z',
   category: 'kids-and-ya' }), "/books/kids-and-ya")
 
 const breadcrumbItems = [
@@ -63,6 +63,15 @@ export default function KidsYAHubPage() {
     },
   ]
   const buyerIntentClusters = [
+    {
+      title: 'Holiday book gifts by age',
+      text: 'Three age-matched lists for gift shopping: a first chapter book, a graphic novel for 8 to 12, and a teen pick that respects what they already read.',
+      links: [
+        { href: '/books/kids-and-ya/best-early-chapter-books-for-ages-6-to-8', label: 'Best Early Chapter Books for Ages 6 to 8' },
+        { href: '/books/kids-and-ya/best-graphic-novels-for-kids', label: 'Best Graphic Novels for Kids' },
+        { href: '/books/kids-and-ya/best-books-for-teenage-boys', label: 'Best Books for Teenage Boys' },
+      ],
+    },
     {
       title: 'Fast wins for reluctant readers',
       text: 'These pages are better when the goal is finishing a book, building confidence, and keeping the reading streak alive.',
