@@ -120,6 +120,28 @@
     @apply mt-3 inline-flex items-center justify-center rounded-xl bg-amber-500 px-4 py-3 text-sm font-bold text-white no-underline transition-colors hover:bg-amber-600;
   }
 
+  /* Paid printables: Stripe checkout links render as a large button. */
+  .comparison-html p:has(> a[href^="https://buy.stripe.com/"]) {
+    @apply my-8 text-center;
+  }
+
+  .comparison-html a[href^="https://buy.stripe.com/"] {
+    @apply inline-flex w-full max-w-md items-center justify-center gap-2 rounded-2xl bg-teal-700 px-6 py-4 text-center text-xl font-extrabold text-white no-underline shadow-lg ring-4 ring-teal-100 transition-colors hover:bg-teal-800 sm:w-auto;
+  }
+
+  .comparison-html p:has(> a[href^="https://buy.stripe.com/"])::after {
+    content: 'Secure checkout by Stripe. Instant PDF download.';
+    @apply mt-2 block text-sm text-gray-500;
+  }
+
+  .comparison-html a[href^="https://buy.stripe.com/"]::after {
+    content: '\2192';
+  }
+
+  .comparison-html a[href^="https://buy.stripe.com/"] strong {
+    @apply font-extrabold text-white;
+  }
+
   .comparison-html em {
     @apply text-gray-600;
   }

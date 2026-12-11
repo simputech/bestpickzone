@@ -11,6 +11,9 @@ export const printables: Record<string, { title: string; guide: string }> = {
   'printable-wedding-planning-binder': { title: 'Wedding Planning Binder', guide: '/home-kitchen/printable-wedding-planning-binder' },
   'printable-baby-milestone-cards': { title: 'Baby Milestone Cards', guide: '/home-kitchen/printable-baby-milestone-cards' },
   'printable-home-inventory-for-insurance': { title: 'Home Inventory for Insurance', guide: '/home-kitchen/printable-home-inventory-for-insurance' },
+  'printable-family-emergency-binder': { title: 'Family Emergency Binder', guide: '/home-kitchen/printable-family-emergency-binder' },
+  'printable-teacher-forms': { title: 'Teacher Forms Pack', guide: '/home-kitchen/printable-teacher-forms' },
+  'printable-homeschool-planner': { title: 'Homeschool Planner', guide: '/home-kitchen/printable-homeschool-planner' },
 }
 
 export function isPrintable(slug: string | undefined | null): slug is string {
