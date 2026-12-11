@@ -6,6 +6,7 @@ const nextConfig = {
     // This dynamic route reads its editorial HTML at runtime. Keep the asset
     // in the serverless bundle as well as the local source checkout.
     outputFileTracingIncludes: {
+      '/api/printables/download': require('node:fs').readdirSync('./private-assets/printables').filter(file => file.endsWith('.pdf.enc')).map(file => `./private-assets/printables/${file}`),
       '/amazon-offers/prime-day-trial-video': ['./content/bounties/prime-day-video-companion.html'],
       '/es/[[...slug]]': require('node:fs').readdirSync('./content/spanish-guides').filter(file => file.endsWith('.html')).map(file => `./content/spanish-guides/${file}`),
       '/coffee/complete-small-kitchen-home-coffee-bar-setup': ['./app/coffee/complete-small-kitchen-home-coffee-bar-setup/article-source.html'],

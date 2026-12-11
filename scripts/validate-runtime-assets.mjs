@@ -9,7 +9,8 @@ const require = createRequire(import.meta.url);
 const includes = require('../next.config.js').experimental.outputFileTracingIncludes;
 let checked = 0;
 for (const [route, files] of Object.entries(includes)) {
-  const tracePath = path.resolve(`.next/server/app${route}/page.js.nft.json`);
+  const pageTrace = path.resolve(`.next/server/app${route}/page.js.nft.json`);
+  const tracePath = fs.existsSync(pageTrace) ? pageTrace : path.resolve(`.next/server/app${route}/route.js.nft.json`);
   const trace = JSON.parse(fs.readFileSync(tracePath, 'utf8'));
   const packagedPaths = trace.files.map(file => path.resolve(path.dirname(tracePath), file));
   for (const file of files) {
