@@ -1,9 +1,12 @@
 import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
 import legacyRedirects from './lib/legacy-redirects.json'
+import noindexPaths from './lib/noindex-paths.json'
 
 const CANONICAL_HOST = 'bestpickzone.com'
 const redirects: Record<string, string> = legacyRedirects
+// Pages with no search impressions are kept for readers but left out of Google's index.
+const noindex = new Set<string>(noindexPaths)
 
 export function middleware(request: NextRequest) {
   const url = new URL(request.url)
@@ -21,7 +24,9 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(url, isWww ? 301 : 308)
   }
 
-  return NextResponse.next()
+  const response = NextResponse.next()
+  if (noindex.has(path)) response.headers.set('X-Robots-Tag', 'noindex, follow')
+  return response
 }
 
 export const config = {
