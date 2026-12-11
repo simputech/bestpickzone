@@ -30,6 +30,21 @@ const usefulGuides = [
   { href: '/wfh/best-monitor-arms-for-shallow-desks', title: 'Monitor arms for shallow desks', description: 'Plan the folded arm, wall clearance, and space left between you and the screen.' },
 ]
 
+const popularComparisons = [
+  { href: '/books/best-leadership-books', title: 'Best leadership books of 2026' },
+  { href: '/books/stephen-king-vs-dean-koontz', title: 'Stephen King vs. Dean Koontz' },
+  { href: '/books/agatha-christie-vs-arthur-conan-doyle', title: 'Agatha Christie vs. Arthur Conan Doyle' },
+  { href: '/books/hemingway-vs-fitzgerald', title: 'Hemingway vs. Fitzgerald' },
+  { href: '/books/authors/best-alex-michaelides-books', title: 'Alex Michaelides books' },
+  { href: '/books/authors/best-lee-child-books', title: 'Lee Child books: where to start' },
+  { href: '/wfh/elgato-stream-deck-mk2-vs-logitech-mx-creative-console', title: 'MX Keypad vs. Stream Deck MK.2' },
+  { href: '/wfh/fully-jarvis-vs-uplift-v2-standing-desk', title: 'Fully Jarvis vs. Uplift V2' },
+  { href: '/coffee/timemore-chestnut-c3-vs-kingrinder-k6', title: 'KINGrinder K6 vs. Timemore C3' },
+  { href: '/tech/best-budget-monitors', title: 'Budget monitors with a $300 ceiling' },
+  { href: '/tech/best-wireless-earbuds', title: 'Best wireless earbuds for 2026' },
+  { href: '/home-kitchen/best-coffee-makers-under-100', title: 'Coffee makers around $100' },
+]
+
 export default function HomePage() {
   return (
     <main id="main-content" className="hub-shell">
@@ -59,6 +74,10 @@ export default function HomePage() {
         <div className="hub-related">{usefulGuides.map(item => <article key={item.href}>
           <h3><Link href={item.href}>{item.title}</Link></h3><p>{item.description}</p>
         </article>)}</div>
+      </section>
+      <section className="hub-section" aria-labelledby="popular-heading">
+        <h2 id="popular-heading">Popular comparisons readers start with</h2>
+        <ul className="hub-directory">{popularComparisons.map(item => <li key={item.href}><Link href={item.href}>{item.title} <span aria-hidden="true">→</span></Link></li>)}</ul>
       </section>
       <section className="hub-section" aria-labelledby="authors-heading">
         <h2 id="authors-heading">Find your first book by a thriller author</h2>
