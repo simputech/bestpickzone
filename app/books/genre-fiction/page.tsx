@@ -36,11 +36,6 @@ export default function GenreFictionHubPage() {
       text: 'A first-hand Civil War reading guide ranked around authenticity, voice, and whether you want battlefield drama or camp-life detail.',
     },
     {
-      href: '/books/best-historical-fiction-books-2026',
-      title: 'Best Historical Fiction Books In 2026',
-      text: 'A stronger current-year historical-fiction guide built around reading mood, not just era labels.',
-    },
-    {
       href: '/books/genre-fiction/best-historical-fiction-books',
       title: 'Best Historical Fiction Books',
       text: 'A broader evergreen historical-fiction guide arranged by reader type instead of publication year.',
@@ -54,11 +49,6 @@ export default function GenreFictionHubPage() {
       href: '/books/genre-fiction/best-historical-epics-2026',
       title: 'Best Historical Epics 2026: Five Reading Picks',
       text: 'Compare five historical epics by narrative focus, reading commitment, series order, and edition pitfalls.',
-    },
-    {
-      href: '/books/genre-fiction/best-wwii-novels-2026',
-      title: 'Best WWII Novels to Read in 2026',
-      text: 'A start-here WWII fiction page ranked by emotional weight, prose style, and the kind of reader each novel fits best.',
     },
     {
       href: '/books/books-like-fourth-wing-fantasy-romance',
@@ -91,11 +81,6 @@ export default function GenreFictionHubPage() {
       text: 'A finished-series guide for readers who want payoff, not another endless urban-fantasy commitment.',
     },
     {
-      href: '/books/best-spy-thrillers-realistic',
-      title: 'Best Realistic Spy Thrillers',
-      text: 'A cleaner espionage page for readers who want tradecraft, bureaucracy, and institutional rot over action-fantasy spy fiction.',
-    },
-    {
       href: '/books/best-cozy-mystery-series-to-read',
       title: 'Best Cozy Mystery Series To Read',
       text: 'A series-first companion for readers who want comfort, recurring sleuths, and lower-gore mystery momentum.',
@@ -111,7 +96,7 @@ export default function GenreFictionHubPage() {
       text: 'A tighter single-book review for readers searching the WWII-to-Indochina angle specifically.',
     },
     {
-      href: '/books/genre-fiction/best-world-war-ii-books',
+      href: '/books/best-ww2-books',
       title: 'Best Books About World War II',
       text: 'The better first stop if you want the strongest WWII books overall before chasing cult titles.',
     },

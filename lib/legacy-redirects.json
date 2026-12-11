@@ -29,5 +29,13 @@
   "/deals/elgato-stream-deck-mk2-deals": "/deals/desktop-controllers",
   "/deals/kindle-paperwhite-deals": "/deals/e-readers",
   "/deals/airpods-pro-deals": "/deals/wireless-earbuds",
-  "/deals/lego-millennium-falcon-deals": "/deals/lego-display-sets"
+  "/deals/lego-millennium-falcon-deals": "/deals/lego-display-sets",
+  "/books/genre-fiction/best-world-war-ii-books": "/books/best-ww2-books",
+  "/books/best-ww2-books-for-beginners": "/books/best-ww2-books",
+  "/books/genre-fiction/best-wwii-novels-2026": "/books/best-ww2-books",
+  "/books/best-spy-thrillers-realistic": "/books/genre-fiction/best-spy-thriller-books",
+  "/books/best-spy-thrillers": "/books/genre-fiction/best-spy-thriller-books",
+  "/books/best-books-to-read-on-the-beach": "/books/best-beach-reads",
+  "/books/best-historical-fiction-books-2026": "/books/genre-fiction/best-historical-fiction-books",
+  "/books/best-historical-fiction": "/books/genre-fiction/best-historical-fiction-books"
 }

@@ -1,3 +1,4 @@
+import legacyRedirects from './legacy-redirects.json'
 import { getSpanishSitemapEntries } from './spanish-site-data'
 import { authorRankingGuides } from './author-ranking-guides'
 import { categories } from './deals/recommend'
@@ -227,6 +228,8 @@ export function buildSitemapXml(entries: SitemapEntry[]) {
   const canonicalEntries = new Map<string, SitemapEntry>()
   for (const entry of entries) {
     const url = new URL(entry.url)
+    // Redirected URLs never belong in a sitemap.
+    if (url.pathname in legacyRedirects) continue
     if (url.origin !== baseUrl || url.search || url.hash) {
       throw new Error(`Invalid sitemap URL: ${entry.url}`)
     }

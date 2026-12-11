@@ -17,11 +17,11 @@ const genreLinks = [
   { href: '/books/best-fantasy-series-for-adults', label: 'Fantasy Series' },
   { href: '/books/best-horror-novels', label: 'Horror Novels' },
   { href: '/books/best-romantasy-books', label: 'Romantasy' },
-  { href: '/books/best-historical-fiction', label: 'Historical Fiction' },
+  { href: '/books/genre-fiction/best-historical-fiction-books', label: 'Historical Fiction' },
 ]
 
 const popularLinks = [
-  { href: '/books/best-books-to-read-on-the-beach', label: 'Best Beach Reads' },
+  { href: '/books/best-beach-reads', label: 'Best Beach Reads' },
   { href: '/books/best-book-club-books', label: 'Best Book Club Books' },
   { href: '/books/best-audiobooks-on-audible', label: 'Best Audiobooks' },
   { href: '/books/best-feel-good-books', label: 'Best Feel-Good Books' },

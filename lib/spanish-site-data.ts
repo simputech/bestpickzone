@@ -727,7 +727,7 @@ export const spanishArticles: SpanishArticle[] = [
     title: "Segunda Guerra Mundial: novelas, testimonio e historia",
     metaDescription:
       "Distingue All the Light We Cannot See, Band of Brothers, Night y The Book Thief por género, perspectiva y límites de su relato.",
-    englishPath: '/books/genre-fiction/best-world-war-ii-books',
+    englishPath: '/books/best-ww2-books',
     publishedDate: SPANISH_SITE_DATE,
     updatedDate: '2026-10-31',
     dek: "Distingue All the Light We Cannot See, Band of Brothers, Night y The Book Thief por género, perspectiva y límites de su relato.",
