@@ -345,6 +345,18 @@ export const shopperHubDirectory = {
         {
           "href": "/home-kitchen/free-printable-2027-calendars",
           "title": "Free Printable 2027 Calendars: Yearly, Monthly, Weekly"
+        },
+        {
+          "href": "/home-kitchen/stocking-stuffers-under-10",
+          "title": "Stocking Stuffers Under $10 That Get Used"
+        },
+        {
+          "href": "/home-kitchen/secret-santa-gifts",
+          "title": "Secret Santa Gifts for Coworkers, Friends and Family"
+        },
+        {
+          "href": "/home-kitchen/white-elephant-gift-ideas",
+          "title": "White Elephant Gift Ideas People Actually Steal"
         }
       ]
     },
