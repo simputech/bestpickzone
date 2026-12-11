@@ -527,6 +527,107 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
 <p><em>Source basis: the linked Baratza Encore ESP and Fellow Opus 2 manufacturer pages. This is a specifications-and-workflow comparison, not a hands-on test. Confirm the exact model and seller before purchasing.</em></p>
 `,
   },
+  {
+    slug: "bialetti-moka-express-vs-aeropress-original",
+    modifiedDate: '2026-12-11',
+    silo: 'coffee',
+    title: "Bialetti Moka Express vs AeroPress Original",
+    description: "Moka pot or AeroPress? Compare the Bialetti Moka Express and AeroPress Original by cups per brew, heat source, filters, cleanup and travel.",
+    ogTitle: "Moka Express vs AeroPress: Which Brewer Fits You?",
+    ogDescription: "Strong stovetop coffee for several people, or one clean cup with quick cleanup. Compare sizes, filters and stoves.",
+    twitterTitle: "Moka Express vs AeroPress: Which Brewer Fits You?",
+    twitterDescription: "Strong stovetop coffee for several people, or one clean cup with quick cleanup. Compare sizes, filters and stoves.",
+    heroImage: {
+      src: '/images/coffee/coffee-brewing-tools.svg',
+      alt: "An illustrated arrangement of coffee beans, a hand grinder, and a gooseneck kettle.",
+      width: 1200,
+      height: 800,
+    },
+    bodyHtml: `
+<p><em>Affiliate disclosure: BestPickZone earns a commission on qualifying purchases made through links on this page, at no extra cost to you.</em></p>
+<p><strong>Choose the Bialetti Moka Express if you want strong, concentrated coffee from a stovetop pot and you brew for one to several people. Choose the AeroPress Original if you want one cup at a time, quick cleanup, paper-filtered coffee and a brewer you can carry.</strong> Neither one is an espresso machine, whatever the box or the nickname suggests.</p>
+<p><strong>The heat source is the first decision.</strong> The Moka Express sits on a burner. Bialetti's retailer listing names gas, electric and ceramic ranges and does not list induction, so an induction cook would need an adapter plate or a different pot. The AeroPress needs only hot water from a kettle.</p>
+<table><thead><tr><th>Decision</th><th>Bialetti Moka Express</th><th>AeroPress Original</th></tr></thead><tbody>
+<tr><td>How it brews</td><td>Stovetop: steam pressure pushes water up through the grounds</td><td>Immersion, then hand pressure through a filter</td></tr>
+<tr><td>Sizes</td><td>3, 6, 9 and 12 cup (small 1.5 oz cups)</td><td>One size: 10 oz chamber, 1 to 2 cups</td></tr>
+<tr><td>Material</td><td>Aluminum, made in Italy</td><td>BPA-free polypropylene</td></tr>
+<tr><td>Filter</td><td>Built-in metal funnel and plate</td><td>Paper micro-filters (included)</td></tr>
+<tr><td>Cleaning</td><td>Hand wash only</td><td>Top-rack dishwasher safe</td></tr>
+<tr><td>Heat needed</td><td>Gas, electric or ceramic burner</td><td>A kettle</td></tr>
+</tbody></table>
+<h2>Why choose the Bialetti Moka Express?</h2>
+<p>Choose the Moka Express when you want a small, strong, stovetop coffee that you can make for several people at once. It has no paper filters to buy and no electronics to fail. The tradeoffs are hand washing, watching the pot on the burner and choosing the right size up front.</p>
+<p>The <a href="https://www.amazon.com/s?k=Bialetti+Moka+Express&amp;tag=althcu-20" target="_blank" rel="sponsored noopener">Bialetti Moka Express</a> comes in 3, 6, 9 and 12 cup sizes, according to <a href="https://www.wholelattelove.com/products/bialetti-moka-express" target="_blank" rel="noopener">the retailer listing that carries Bialetti's specifications</a>. Those cups are small: the listing puts one cup at about 1.5 oz, so a 6 cup pot makes roughly one large mug, not six. Buy the size you will fill every time, because a moka pot is designed to be filled to its marked level.</p>
+<p>The pot is aluminum, made in Italy, and the listing says to wash it by hand. Its rubber gasket and filter plate are parts you may replace over the years, so check that replacements for your exact size are easy to find before you buy an unusual size or an older pot.</p>
+<ul><li><strong>Pros:</strong> brews several small cups at once; no paper filters; no electronics; long-standing design with replaceable parts.</li><li><strong>Cons:</strong> hand wash only; not listed for induction; you must watch it on the stove; one pot size does not flex well to smaller batches.</li></ul>
+<p><strong>Skip this if</strong> you cook on induction and do not want an adapter, or you want a single cup with little cleanup.</p>
+<p><a href="https://www.amazon.com/s?k=Bialetti+Moka+Express&amp;tag=althcu-20" target="_blank" rel="sponsored noopener">Click Here to Buy on Amazon</a></p>
+<h2>Why choose the AeroPress Original?</h2>
+<p>Choose the AeroPress Original when you make one cup at a time and care most about speed of cleanup, travel and paper-filtered coffee. It needs only a kettle. It will not make a large pot for a group, and you will need to buy paper filters or a reusable metal filter over time.</p>
+<p>The <a href="https://www.amazon.com/s?k=AeroPress+Original+coffee+maker&amp;tag=althcu-20" target="_blank" rel="sponsored noopener">AeroPress Original</a> is listed on <a href="https://aeropress.com/products/aeropress-coffee-maker" target="_blank" rel="noopener">AeroPress's own product page</a> with a 10 oz capacity, described as 1 to 2 cups. AeroPress says it can make up to three espresso-style shots or one 10 oz serving of regular or cold brew coffee. The page lists BPA-free polypropylene, a one-year limited warranty and top-rack dishwasher safety.</p>
+<p>The box includes paper micro-filters, a scoop and a stirrer. The paper filter is the main difference in the cup compared with a moka pot: it holds back most of the fine particles and oils, so the coffee tends to taste cleaner and lighter in body. That is a matter of preference, not a ranking.</p>
+<ul><li><strong>Pros:</strong> one-cup brewing with fast cleanup; dishwasher safe on the top rack; light and easy to pack; works anywhere you can heat water.</li><li><strong>Cons:</strong> about one mug per press; uses paper filters unless you add a metal one; plastic body, which some buyers prefer to avoid.</li></ul>
+<p><strong>Skip this if</strong> you regularly make coffee for three or more people at once.</p>
+<p><a href="https://www.amazon.com/s?k=AeroPress+Original+coffee+maker&amp;tag=althcu-20" target="_blank" rel="sponsored noopener">Click Here to Buy on Amazon</a></p>
+<h2>Which one makes coffee closer to espresso?</h2>
+<p>Neither makes true espresso. A moka pot produces a strong, concentrated coffee using steam pressure that is far below an espresso machine's. An AeroPress can make a small concentrated shot by hand pressure. If you want real espresso and milk drinks, look at a machine instead.</p>
+<p>For espresso machines and grinders, read <a href="/coffee/breville-bambino-plus-vs-gaggia-classic-pro">Bambino Plus vs Gaggia Classic Pro</a>. For other manual brewers, see <a href="/coffee/aeropress-original-vs-aeropress-premium">AeroPress Original vs AeroPress Premium</a> and <a href="/coffee/hario-v60-vs-chemex-classic">Hario V60 vs Chemex</a>.</p>
+<h2>Which should you start with?</h2>
+<p><strong>Start Here:</strong> pick the Moka Express in the size you will fill every time if you brew strong coffee for a household on a gas or electric stove. Pick the AeroPress Original if you brew one cup at a time, travel, or want the easiest cleanup.</p>
+<p><strong>Skip This First:</strong> skip the moka pot on an induction cooktop unless you plan for an adapter, and skip the AeroPress if one mug per press is too slow for your mornings. Return to the <a href="/coffee">coffee gear hub</a> for grinders and kettles.</p>
+<p><em>Editorial basis: AeroPress's product page and a retailer listing of Bialetti's specifications, read December 2026. We have not run hands-on taste or timing tests.</em></p>
+`,
+  },
+  {
+    slug: "bodum-chambord-vs-espro-p3",
+    modifiedDate: '2026-12-11',
+    silo: 'coffee',
+    title: "Bodum Chambord vs Espro P3 French Press",
+    description: "Compare the Bodum Chambord 8 cup and Espro P3 French presses by capacity, frame, filter design, grit in the cup and paper filter option.",
+    ogTitle: "Bodum Chambord vs Espro P3: Which French Press?",
+    ogDescription: "Classic 34 oz steel-framed press or a dual micro-filter press that takes paper filters. Compare grit, size and build.",
+    twitterTitle: "Bodum Chambord vs Espro P3: Which French Press?",
+    twitterDescription: "Classic 34 oz steel-framed press or a dual micro-filter press that takes paper filters. Compare grit, size and build.",
+    heroImage: {
+      src: '/images/coffee/coffee-brewing-tools.svg',
+      alt: "An illustrated arrangement of coffee beans, a hand grinder, and a gooseneck kettle.",
+      width: 1200,
+      height: 800,
+    },
+    bodyHtml: `
+<p><em>Affiliate disclosure: BestPickZone earns a commission on qualifying purchases made through links on this page, at no extra cost to you.</em></p>
+<p><strong>Choose the Bodum Chambord if you want the classic glass-and-steel French press at a lower price and do not mind a little sediment in the last sips. Choose the Espro P3 if a gritty cup is what bothers you about French press, since it uses a dual micro-filter and can also take paper filters.</strong> Both make full-bodied immersion coffee with nothing to plug in.</p>
+<p><strong>Size is the first check.</strong> The 8-cup Chambord holds 34 oz. The P3 comes in 18 oz and 32 oz versions, so check which one a listing shows before you compare prices.</p>
+<table><thead><tr><th>Decision</th><th>Bodum Chambord (8 cup)</th><th>Espro P3</th></tr></thead><tbody>
+<tr><td>Capacity</td><td>34 oz</td><td>18 oz or 32 oz versions</td></tr>
+<tr><td>Carafe</td><td>Borosilicate glass</td><td>Extra-thick borosilicate glass</td></tr>
+<tr><td>Frame</td><td>Stainless steel and chrome-plated</td><td>BPA-free plastic (polypropylene)</td></tr>
+<tr><td>Filter</td><td>Fine mesh, three-part steel plunger</td><td>Dual micro-filter; paper filters sold separately</td></tr>
+<tr><td>Best for</td><td>Classic look, larger pot</td><td>Less grit in the cup</td></tr>
+</tbody></table>
+<h2>Why choose the Bodum Chambord?</h2>
+<p>Choose the Chambord when you want a traditional French press with a metal frame and a full 34 oz pot. Its single fine mesh filter lets more fine particles through, which gives a heavier cup and some sludge at the bottom. Many people like that body; others pour carefully and leave the last bit.</p>
+<p>The <a href="https://www.amazon.com/s?k=Bodum+Chambord+French+Press+8+cup&amp;tag=althcu-20" target="_blank" rel="sponsored noopener">Bodum Chambord 8 cup</a> is described on <a href="https://www.illy.com/en-us/coffee-machines/coffee-makers/bodum-chambord-34oz/US1928.html" target="_blank" rel="noopener">a retailer's product page</a> as brewing up to eight cups (34 ounces) in a heat-resistant borosilicate glass carafe, with a stainless steel and chrome-plated frame and lid and a three-part stainless steel plunger with a fine mesh filter.</p>
+<p>Glass carafes can break, so check that a replacement beaker for your exact size is available. The steel frame is what gives the Chambord its look; it is the main reason to choose it over plastic-framed presses.</p>
+<ul><li><strong>Pros:</strong> classic steel frame; 34 oz pot for two or more mugs; simple parts; widely sold.</li><li><strong>Cons:</strong> single mesh filter lets more sediment through; glass can break; no paper filter option.</li></ul>
+<p><strong>Skip this if</strong> silt at the bottom of the cup is the reason you stopped using a French press.</p>
+<p><a href="https://www.amazon.com/s?k=Bodum+Chambord+French+Press+8+cup&amp;tag=althcu-20" target="_blank" rel="sponsored noopener">Click Here to Buy on Amazon</a></p>
+<h2>Why choose the Espro P3?</h2>
+<p>Choose the Espro P3 when you want French press body with less grit. Espro says its dual micro-filter gives grit-free coffee, and the P3 is the only French press it calls compatible with its own paper filters, for a cleaner, pour-over-like cup. The frame is plastic, not steel.</p>
+<p>The <a href="https://www.amazon.com/s?k=Espro+P3+French+Press&amp;tag=althcu-20" target="_blank" rel="sponsored noopener">Espro P3</a> is listed on <a href="https://espro.com/products/coffee-french-press-p3" target="_blank" rel="noopener">Espro's product page</a> in 18 oz and 32 oz sizes, with an extra-thick borosilicate glass carafe and a BPA-free polypropylene frame. The tea micro-filter and paper filters are sold separately.</p>
+<p>The paper filter option is the real difference. With it, the P3 can hold back most oils and fines, which changes the taste toward a lighter cup. Without it, you still get the double mesh filter. Decide which cup you want before paying for the extras.</p>
+<ul><li><strong>Pros:</strong> dual micro-filter for less grit; optional paper filters; thick borosilicate glass; two sizes.</li><li><strong>Cons:</strong> plastic frame; paper filters and tea filter cost extra; the 32 oz is smaller than the 34 oz Chambord.</li></ul>
+<p><strong>Skip this if</strong> you want a steel frame or you enjoy the heavy body of a classic French press.</p>
+<p><a href="https://www.amazon.com/s?k=Espro+P3+French+Press&amp;tag=althcu-20" target="_blank" rel="sponsored noopener">Click Here to Buy on Amazon</a></p>
+<h2>Do you need a special grinder for a French press?</h2>
+<p>A French press works best with a coarse, even grind. Very fine particles pass through any mesh filter and make the cup muddy, so a burr grinder that holds a coarse setting helps either press more than any upgrade to the press itself.</p>
+<p>See our guide to <a href="/coffee/best-burr-grinders-french-press-cold-brew">burr grinders for French press and cold brew</a> and the <a href="/coffee/baratza-encore-esp-vs-fellow-opus-2">Encore ESP vs Opus 2 comparison</a>.</p>
+<h2>Which press should you start with?</h2>
+<p><strong>Start Here:</strong> pick the Chambord for a classic, larger 34 oz press at a lower cost. Pick the 32 oz Espro P3 if you want a cleaner cup and the option to use paper filters.</p>
+<p><strong>Skip This First:</strong> skip buying either before you have a grinder that makes an even coarse grind, because the grind affects grit more than the press. Return to the <a href="/coffee">coffee gear hub</a> for more brewers.</p>
+<p><em>Editorial basis: Espro's product page and a retailer page with Bodum's specifications, read December 2026. We have not run hands-on taste or sediment tests.</em></p>
+`,
+  },
 ]
 
 export const beautyComparisonArticles: HtmlComparisonArticle[] = [
@@ -1065,6 +1166,57 @@ export const wfhComparisonArticles: HtmlComparisonArticle[] = [
 <p><strong>Skip this first:</strong> the promise that every fixed desk becomes a comfortable sit-stand station with either riser. If the minimum typing height remains wrong, a <a href="/wfh/fully-jarvis-vs-uplift-v2-standing-desk">properly configured full standing desk</a> may be the more appropriate category. Visit the <a href="/wfh">WFH hub</a> to plan the monitor, chair and keyboard together.</p>
 <p><em>Research checked October 18, 2026 against Vari and VIVO documentation. No head-to-head stability, lift-force or health-outcome test is claimed.</em></p>
 
+`,
+  },
+  {
+    slug: "logitech-brio-4k-vs-logitech-c920",
+    modifiedDate: '2026-12-11',
+    silo: 'wfh',
+    title: "Logitech Brio 4K vs Logitech C920 Webcam",
+    description: "Compare the Logitech Brio 4K and C920 HD Pro webcams by resolution, field of view, zoom, Windows Hello, privacy shutter and connection.",
+    ogTitle: "Logitech Brio 4K vs C920: Which Webcam for Work?",
+    ogDescription: "1080p calls for less, or 4K, three fields of view and Windows Hello. Compare the two Logitech webcams.",
+    twitterTitle: "Logitech Brio 4K vs C920: Which Webcam for Work?",
+    twitterDescription: "1080p calls for less, or 4K, three fields of view and Windows Hello. Compare the two Logitech webcams.",
+    heroImage: {
+      src: '/images/wfh/wfh-desk-setup.svg',
+      alt: "An illustrated work-from-home desk with an ergonomic chair, monitor, and desk accessories.",
+      width: 1200,
+      height: 800,
+    },
+    bodyHtml: `
+<p><em>Affiliate disclosure: BestPickZone earns a commission on qualifying purchases made through links on this page, at no extra cost to you.</em></p>
+<p><strong>Choose the Logitech C920 if you need a dependable 1080p webcam for calls and want to spend less. Choose the Logitech Brio 4K if you want sharper video, a choice of field of view, Windows Hello face sign-in or more framing room for recordings.</strong> For most video calls, the apps you use limit the picture more than the camera does.</p>
+<p><strong>Check the model name first.</strong> The C920 has close relatives such as the C920s and C920e, and Logitech sells the Brio 4K in several variants. This page compares the Brio 4K with the original C920 HD Pro.</p>
+<table><thead><tr><th>Decision</th><th>Logitech Brio 4K</th><th>Logitech C920 HD Pro</th></tr></thead><tbody>
+<tr><td>Top video mode</td><td>4K at 30 fps; 1080p up to 60 fps</td><td>1080p at 30 fps</td></tr>
+<tr><td>Field of view</td><td>65°, 78° or 90° diagonal (set in Logi Tune)</td><td>Fixed 78° diagonal</td></tr>
+<tr><td>Zoom</td><td>5x digital</td><td>Not a listed feature</td></tr>
+<tr><td>Face sign-in</td><td>Windows Hello, with infrared sensor</td><td>No</td></tr>
+<tr><td>Privacy</td><td>Attachable privacy shutter</td><td>No shutter listed</td></tr>
+<tr><td>Connection</td><td>USB (check cable type for your computer)</td><td>USB-A, 1.5 m cable</td></tr>
+</tbody></table>
+<h2>Why choose the Logitech C920?</h2>
+<p>Choose the C920 when your work is mainly video calls and you want a simple, proven 1080p camera. It has autofocus, automatic light correction and two microphones. You give up 4K, a wider or narrower view, zoom and face sign-in, which many people on calls never use.</p>
+<p>The <a href="https://www.amazon.com/s?k=Logitech+C920+HD+Pro+Webcam&amp;tag=althcu-20" target="_blank" rel="sponsored noopener">Logitech C920 HD Pro</a> is specified on <a href="https://logitech.com/en-gb/product/hd-pro-webcam-c920?crid=34" target="_blank" rel="noopener">Logitech's product page</a> at 1080p and 30 fps, with a fixed 78° diagonal field of view, autofocus, automatic light correction, a microphone on each side and a USB-A connection on a 1.5 m cable.</p>
+<p>Because the field of view is fixed, measure how far you sit from the screen. At 78° the frame shows you and some of the room behind you; tidy or light that background rather than paying for a wider camera.</p>
+<ul><li><strong>Pros:</strong> 1080p is enough for most call apps; autofocus and light correction; two built-in microphones; USB-A works with most desktops.</li><li><strong>Cons:</strong> fixed 78° view; no face sign-in; no listed privacy shutter; USB-C laptops may need an adapter.</li></ul>
+<p><strong>Skip this if</strong> you need Windows Hello sign-in or record videos where 4K or a narrow view matters.</p>
+<p><a href="https://www.amazon.com/s?k=Logitech+C920+HD+Pro+Webcam&amp;tag=althcu-20" target="_blank" rel="sponsored noopener">Click Here to Buy on Amazon</a></p>
+<h2>Why choose the Logitech Brio 4K?</h2>
+<p>Choose the Brio 4K when you want more control over the picture: 4K at 30 fps, 1080p at up to 60 fps, three fields of view and 5x digital zoom. Its infrared sensor supports Windows Hello face sign-in, and it has an attachable privacy shutter. It costs more than the C920.</p>
+<p>The <a href="https://www.amazon.com/s?k=Logitech+Brio+4K+webcam&amp;tag=althcu-20" target="_blank" rel="sponsored noopener">Logitech Brio 4K</a> is described on <a href="https://www.logitech.com/en-eu/products/webcams/brio-4k-hdr-webcam.960-001106.html" target="_blank" rel="noopener">Logitech's product page</a> with Ultra HD at 30 fps, 1080p at up to 60 fps and 720p at up to 90 fps. The 65°, 78° and 90° diagonal views are chosen in Logi Tune, and the 5x digital zoom works at 4K, according to Logitech.</p>
+<p>Most call apps send video below 4K, so the extra resolution mainly helps with recordings or with zooming and cropping while keeping detail. The narrower 65° view is useful in a cluttered room; the 90° view fits two people at one desk.</p>
+<ul><li><strong>Pros:</strong> 4K and 1080p at 60 fps; three fields of view; 5x digital zoom; Windows Hello face sign-in; privacy shutter.</li><li><strong>Cons:</strong> costs more; field of view needs Logi Tune; 4K is wasted on many call apps; several variants make listings confusing.</li></ul>
+<p><strong>Skip this if</strong> you only join video calls and never record, since the C920 covers that for less.</p>
+<p><a href="https://www.amazon.com/s?k=Logitech+Brio+4K+webcam&amp;tag=althcu-20" target="_blank" rel="sponsored noopener">Click Here to Buy on Amazon</a></p>
+<h2>Does a 4K webcam make video calls look better?</h2>
+<p>Usually only a little. Many call apps limit outgoing video to 1080p or lower, and your internet upload speed and room lighting matter more. A 4K camera helps most when you record, crop or zoom, not when an app shrinks the picture anyway.</p>
+<p>Before upgrading, try better light. Our guide to <a href="/wfh/best-video-call-lighting-for-glasses">video-call lighting for glasses</a> and the <a href="/wfh/best-webcams-for-working-from-home">webcams for working from home</a> guide cover the rest of the setup.</p>
+<h2>Which webcam should you start with?</h2>
+<p><strong>Start Here:</strong> the C920 for everyday calls on a budget. The Brio 4K if you want Windows Hello sign-in, a privacy shutter, a choice of view or 4K recordings.</p>
+<p><strong>Skip This First:</strong> skip upgrading the camera before fixing lighting and where the camera sits. Return to the <a href="/wfh">home office hub</a> for desk setup guides.</p>
+<p><em>Editorial basis: Logitech's product pages for both cameras, read December 2026. We have not run hands-on image tests.</em></p>
 `,
   },
 ]
