@@ -42,7 +42,7 @@ test('title normalization preserves explicit social titles, canonical and robots
 const { SEO_TITLES, getSeoTitle } = loadSeoModule(path.join(__dirname, '../lib/seo-titles.ts'));
 
 test('all curated document titles render under 70 characters with one suffix', () => {
-  assert.equal(Object.keys(SEO_TITLES).length, 57);
+  assert.equal(Object.keys(SEO_TITLES).length, 66);
   for (const [route, title] of Object.entries(SEO_TITLES)) {
     const metadata = withArticleMetadataDefaults({
       title: 'Original editorial heading',

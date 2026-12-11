@@ -44,7 +44,8 @@
     "title": "Best USB-C Docks for Two External Monitors"
   },
   "/wfh/elgato-stream-deck-mk2-vs-logitech-mx-creative-console": {
-    "title": "Elgato Stream Deck MK.2 vs. Logitech MX Creative Console"
+    "title": "Elgato Stream Deck MK.2 vs. Logitech MX Creative Console",
+    "description": "MX Keypad, full MX Creative Console or Elgato Stream Deck MK.2? Compare keys, the dialpad and software by the editing, streaming or shortcut work you do."
   },
   "/wfh/ergotron-lx-vs-amazon-basics-monitor-arm": {
     "title": "Ergotron LX vs Amazon Basics Monitor Arm"
@@ -165,7 +166,7 @@
   },
   "/tech/best-budget-monitors": {
     "title": "Best Budget Monitors: Check Ports, Desk Fit and Total Cost",
-    "description": "Compare LG 27GP850-B, Dell S2722DGM and ASUS VG249Q3A by resolution, input limits and stand fit. Avoid false USB-C charging and unverified price claims."
+    "description": "Shopping with a $300 ceiling? Compare the LG 27GP850-B, Dell S2722DGM and ASUS VG249Q3A by resolution, ports and stand fit, then check the current price before you buy."
   },
   "/tech/best-laptops-for-college-students": {
     "title": "Best Laptops for College: Course Fit and Exact Model Checks",
@@ -177,7 +178,7 @@
   },
   "/tech/best-wireless-earbuds": {
     "title": "Best Wireless Earbuds: Match Devices, Calls, Fit and Settings",
-    "description": "Compare established Sony, Apple, Jabra, Soundcore and Bose earbuds by documented features, exact variants and battery modes, without invented listening tests."
+    "description": "The best wireless earbuds for 2026 from Sony, Apple, Jabra, Soundcore and Bose, matched to your phone, home-office calls, fit and battery needs, without invented listening tests."
   },
   "/wfh/best-ergonomic-chairs-for-sciatica-and-lower-back-pain": {
     "title": "Office Chairs for Back Pain: Fit, Adjustments and Limits",
@@ -223,10 +224,6 @@
     "title": "Cyberpunk Novels: Five Starting Points and Their Differences",
     "description": "Choose between Gibson, Stephenson, Morgan, Dick and Cadigan by premise, format and reading interests, with publisher-backed book identities."
   },
-  "/books/best-historical-fiction-books-2026": {
-    "title": "Historical Fiction to Read in 2026: Five Different Starting Points",
-    "description": "Compare five established historical novels by setting, story structure, series commitment and edition, using author and publisher sources."
-  },
   "/books/best-psychological-thrillers-with-mind-bending-twists": {
     "title": "Psychological Thrillers With Twists: Five Starting Points",
     "description": "Compare five psychological thrillers by premise, setting and edition, with spoiler-light publisher sources and clear Amazon search links."
@@ -238,10 +235,6 @@
   "/books/best-short-classic-books-for-a-flight": {
     "title": "Short Classics for a Flight: Books and Edition Checks",
     "description": "Compare five classics for travel, with publisher-verified edition lengths, translation checks and practical advice without finish-time promises."
-  },
-  "/books/best-spy-thrillers-realistic": {
-    "title": "Realistic-Feeling Spy Thrillers: Premises and Limits",
-    "description": "Compare five espionage novels by institutional pressure, historical scope and series order, with clear limits on claims of realism."
   },
   "/books/best-stephen-king-books": {
     "title": "Best Stephen King Books to Start With: Five Different Premises",
@@ -296,16 +289,8 @@
     "description": "Compare three war-fiction choices and two clearly labeled nonfiction alternatives, with verified translation, author and award details."
   },
   "/books/genre-fiction/best-spy-thriller-books": {
-    "title": "Best Spy Thrillers: Six Routes into Espionage Fiction",
+    "title": "Best Spy Thriller Books: Nine Routes into Espionage",
     "description": "Compare Cold War agents, mole investigations, submarine suspense and retired spies, with verified book identities, series and edition checks."
-  },
-  "/books/genre-fiction/best-world-war-ii-books": {
-    "title": "World War II Books: Fiction, Memoir and History Compared",
-    "description": "Choose WWII books by reading purpose: novels, survivor testimony, biography or unit history, with verified edition and age-guidance distinctions."
-  },
-  "/books/genre-fiction/best-wwii-novels-2026": {
-    "title": "WWII Novels to Read in 2026: Setting and Story Choices",
-    "description": "Compare seven historical novels by perspective, period and structure, with edition guidance and a clear Tattooist of Auschwitz historical caveat."
   },
   "/books/genre-fiction/devils-guard-review": {
     "title": "Devil's Guard Review: Edition, Context and Historical Limits",
@@ -376,8 +361,8 @@
     "description": "Compare six audiobook choices by narrator, listening style and edition, including Harry Potter single-voice and full-cast recordings."
   },
   "/books/best-beach-reads": {
-    "title": "Best Beach Reads: Romance, Suspense and Family Drama",
-    "description": "Compare five beach reads by premise, emotional intensity and edition, from Emily Henry romance to Lucy Foley suspense and YA summer stories."
+    "title": "Best Beach Reads: 7 Picks for Romance and Suspense",
+    "description": "Compare seven beach reads by premise, emotional intensity and edition, from Emily Henry romance to Lucy Foley suspense, family drama and YA summer stories."
   },
   "/books/best-bedtime-books-for-toddlers": {
     "title": "Bedtime Books for Toddlers: Five Stories and Formats",
@@ -499,10 +484,6 @@
     "title": "Books Set in Paris: Five Reads and Their Real Settings",
     "description": "Compare Paris memoir and historical fiction, with clear limits for Suite Francaise and All the Light We Cannot See and an edition guide."
   },
-  "/books/best-books-to-read-on-the-beach": {
-    "title": "Books to Read on the Beach: Six Choices by Mood",
-    "description": "Choose among romance, family drama, a fictional band history and mystery, with format advice and honest notes on heavier themes."
-  },
   "/books/best-brene-brown-books": {
     "title": "Brené Brown Books: Five Useful Starting Points",
     "description": "Choose a Brene Brown book by vulnerability, belonging, leadership or emotional vocabulary, with edition and format distinctions."
@@ -583,10 +564,6 @@
     "title": "Haruki Murakami Books: Choose a First Novel by Mood and Form",
     "description": "Compare five Murakami novels by realism, surreal elements, narrative scale and difficult themes, with edition and translation checks."
   },
-  "/books/best-historical-fiction": {
-    "title": "Historical Fiction: Five Novels for Different Reading Interests",
-    "description": "Choose historical fiction by period, narrative focus and genre, comparing Wolf Hall, Pachinko, The Pillars of the Earth, The Alice Network and Outlander."
-  },
   "/books/best-history-books": {
     "title": "History Books: Choose a Starting Point by Scope and Evidence",
     "description": "Compare broad human history, the First World War, the Great Migration, Lincoln’s cabinet and the Wright brothers, with practical source and edition checks."
@@ -621,7 +598,7 @@
   },
   "/books/best-leadership-books": {
     "title": "Best Leadership Books: Five Approaches Compared",
-    "description": "Compare Sinek, Willink and Babin, Lencioni, Collins and Marquet by leadership problem, evidence type and practical limits."
+    "description": "The leadership books worth reading in 2026, from Sinek, Willink and Babin, Lencioni, Collins and Marquet, compared by the leadership problem each one solves and its limits."
   },
   "/books/best-literary-fiction": {
     "title": "Best Literary Fiction: Five Distinct Reading Choices",
@@ -707,10 +684,6 @@
     "title": "Sports Books: Teamwork, Analytics and Athlete Memoirs",
     "description": "Choose among The Boys in the Boat, Moneyball, Open, Born to Run and Friday Night Lights, with adaptation and edition differences."
   },
-  "/books/best-spy-thrillers": {
-    "title": "Spy Thrillers: Five Picks by Pace and Complexity",
-    "description": "Compare le Carré, Ludlum, Matthews and Hayes by tone, series commitment, violence and the difference between novels and adaptations."
-  },
   "/books/best-stem-books-for-kids": {
     "title": "STEM Books for Kids: Stories, Biography and Browsing",
     "description": "Choose STEM books by reading format: Ada Twist, Rosie Revere, Hidden Figures, Marie Curie and a specific National Geographic title."
@@ -728,12 +701,8 @@
     "description": "Compare All Quiet on the Western Front, The Things They Carried, Catch-22, A Farewell to Arms and Matterhorn as fiction, not combat testimony."
   },
   "/books/best-ww2-books": {
-    "title": "WW2 Books: Fiction, Biography and a Combat Memoir",
-    "description": "Choose among six World War II books by fictional or nonfiction form, European or Pacific setting, perspective and content intensity."
-  },
-  "/books/best-ww2-books-for-beginners": {
-    "title": "WW2 Books for Beginners: Choose a First Reading Path",
-    "description": "Start World War II reading with a diary, biography, military history or novel. Compare five accessible entry points and edition differences."
+    "title": "Best WW2 Books: 10 Novels, Memoirs and Histories",
+    "description": "Choose among ten World War II books by fictional or nonfiction form, European or Pacific setting, perspective and content intensity."
   },
   "/books/best-ya-coming-of-age-books": {
     "title": "YA Coming-of-Age Books: Four Stories and Their Limits",
@@ -922,5 +891,11 @@
   "/wfh/best-used-herman-miller-aeron-chairs-ebay": {
     "title": "Used Aeron Chairs on eBay: Size, Condition and Warranty",
     "description": "Compare used Aeron Classic and Remastered chairs by fit, actual adjustments, condition and seller terms; distinguish factory from third-party refurbishment."
+  },
+  "/books/stephen-king-vs-dean-koontz": {
+    "description": "Stephen King or Dean Koontz? Pick your first book by the kind of fear you want, from The Shining and Carrie to Watchers, Intensity and Odd Thomas."
+  },
+  "/books/authors/best-alex-michaelides-books": {
+    "description": "The Silent Patient, The Maidens and The Fury compared: which Alex Michaelides thriller to read first, and what to read next, based on the mood you want."
   }
 }
