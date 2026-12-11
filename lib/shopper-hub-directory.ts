@@ -330,6 +330,64 @@ export const shopperHubDirectory = {
       ]
     },
     {
+      "id": "seasonal",
+      "title": "Holiday and seasonal",
+      "note": "Answers for this time of year: what the lights cost, gifts that still arrive, and next year's calendar.",
+      "items": [
+        {
+          "href": "/home-kitchen/how-much-does-it-cost-to-run-christmas-lights",
+          "title": "How Much Does It Cost to Run Christmas Lights?"
+        },
+        {
+          "href": "/home-kitchen/last-minute-christmas-gifts-that-arrive-in-time",
+          "title": "Last-Minute Christmas Gifts That Still Arrive in Time"
+        },
+        {
+          "href": "/home-kitchen/free-printable-2027-calendars",
+          "title": "Free Printable 2027 Calendars: Yearly, Monthly, Weekly"
+        }
+      ]
+    },
+    {
+      "id": "printables",
+      "title": "Printable planners and logs",
+      "note": "Each page says exactly what the PDF holds, page by page, before you buy.",
+      "items": [
+        {
+          "href": "/home-kitchen/printable-monthly-budget-planner",
+          "title": "Printable Monthly Budget Planner"
+        },
+        {
+          "href": "/home-kitchen/printable-password-log-book",
+          "title": "Printable Password Log Book"
+        },
+        {
+          "href": "/home-kitchen/printable-family-emergency-binder",
+          "title": "Printable Family Emergency Binder"
+        },
+        {
+          "href": "/home-kitchen/printable-home-inventory-for-insurance",
+          "title": "Home Inventory for Insurance: Printable Room Checklist"
+        },
+        {
+          "href": "/home-kitchen/printable-wedding-planning-binder",
+          "title": "Printable Wedding Planning Binder"
+        },
+        {
+          "href": "/home-kitchen/printable-baby-milestone-cards",
+          "title": "Printable Baby Milestone Cards for the First Year"
+        },
+        {
+          "href": "/home-kitchen/printable-homeschool-planner",
+          "title": "Printable Homeschool Planner With 180-Day Tracker"
+        },
+        {
+          "href": "/home-kitchen/printable-teacher-forms",
+          "title": "Printable Teacher Forms: Roster, Sub Plans and More"
+        }
+      ]
+    },
+    {
       "id": "home",
       "title": "Home, family, and travel",
       "note": "Match the purchase to the room, surface, passenger, or season it needs to serve.",
