@@ -1,4 +1,5 @@
 import { withSeo } from '@/lib/seo-metadata'
+import { SITE_AUTHOR_NAME, siteAuthorSchema } from '@/lib/site-author'
 import type { Metadata } from 'next'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -31,7 +32,7 @@ const articleSchema = {
   datePublished: publishedTime,
   dateModified: modifiedTime,
   mainEntityOfPage: pageUrl,
-  author: { '@type': 'Organization', name: 'BestPickZone', url: 'https://bestpickzone.com/about' },
+  author: siteAuthorSchema,
   publisher: { '@type': 'Organization', name: 'BestPickZone', logo: { '@type': 'ImageObject', url: 'https://bestpickzone.com/icon.png' } },
 }
 
@@ -49,7 +50,7 @@ export default function UsedBrevilleGuidePage() {
         <header>
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-amber-700">Used Espresso Buying Guide</p>
           <h1 className="mb-4 text-4xl font-extrabold leading-tight text-gray-900 md:text-5xl">{title}</h1>
-          <p className="mb-6 text-sm text-gray-500">By BestPickZone · Updated <time dateTime={modifiedTime}>October 31, 2026</time> · {formatReadingTime(getReadingTime(bodyHtml.replace(/<[^>]+>/g, ' ')))}</p>
+          <p className="mb-6 text-sm text-gray-500">By {SITE_AUTHOR_NAME} · Updated <time dateTime={modifiedTime}>October 31, 2026</time> · {formatReadingTime(getReadingTime(bodyHtml.replace(/<[^>]+>/g, ' ')))}</p>
         </header>
         <div className="comparison-html text-gray-700" dangerouslySetInnerHTML={{ __html: bodyHtml }} />
       </article>

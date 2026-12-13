@@ -1,4 +1,5 @@
 import { withSeo } from '@/lib/seo-metadata'
+import { siteAuthorSchema } from '@/lib/site-author'
 import { isAmazonSearchUrl } from '@/lib/amazon-link-labels'
 import { getBookPath } from '@/lib/books-data'
 import { buyingGuides } from '@/lib/buying-guide-data'
@@ -228,7 +229,7 @@ export default function ArticlePage({ params }: Props) {
     description: article.metaDescription,
     datePublished: article.publishedDate,
     dateModified: ARTICLE_REFRESH_DATE,
-    author: { '@type': 'Organization', name: 'BestPickZone' },
+    author: siteAuthorSchema,
     publisher: {
       '@type': 'Organization',
       name: 'BestPickZone',

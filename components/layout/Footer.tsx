@@ -41,6 +41,8 @@ export default function Footer() {
     { href: '/deals', label: 'Find a product' },
     { href: '/deal-agent', label: 'Ask the Deal Agent' },
     { href: '/deal-alerts', label: 'Watchlist and alerts' },
+    { href: '/about', label: 'About BestPickZone' },
+    { href: '/how-we-pick', label: 'How we pick products' },
     { href: '/disclosure', label: 'How affiliate links work' },
     { href: '/privacy', label: 'Privacy and cookies' },
   ]
@@ -160,6 +162,8 @@ export default function Footer() {
             <Link href="/deals" className="underline hover:text-white">Find a product</Link>
             <Link href="/deal-alerts" className="underline hover:text-white">Watchlist & alerts</Link>
             <a href="https://winblackfriday.com/deal-checker" className="underline hover:text-white">Check a discount</a>
+            <Link href="/about" className="underline hover:text-white">About</Link>
+            <Link href="/how-we-pick" className="underline hover:text-white">How we pick</Link>
             <Link href="/disclosure" className="underline hover:text-white">Affiliate disclosure</Link>
             <Link href="/privacy" className="underline hover:text-white">Privacy and cookies</Link>
             <a href="https://www.amazon.com/shop/althcu" target="_blank" rel="sponsored noopener" className="underline hover:text-white">Shop BestPickZone on Amazon</a>

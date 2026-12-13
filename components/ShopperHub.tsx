@@ -15,21 +15,22 @@ export type ShopperHubContent = {
 }
 type Group = { id: string; title: string; note: string; items: GuideLink[] }
 
-export default function ShopperHub({ content, groups, children }: {
+export default function ShopperHub({ content, groups, children, parent, kicker }: {
   content: ShopperHubContent; groups: Group[]; children?: React.ReactNode
+  parent?: GuideLink; kicker?: string
 }) {
   const items = groups.flatMap(group => group.items.map(item => ({ name: item.title, path: item.href })))
   return (
     <main id="main-content" className="hub-shell">
-      <BreadcrumbJsonLd trail={[{ name: 'Home', path: '/' }, { name: content.name }]} />
+      <BreadcrumbJsonLd trail={[{ name: 'Home', path: '/' }, ...(parent ? [{ name: parent.title, path: parent.href }] : []), { name: content.name }]} />
       <ItemListJsonLd name={`${content.name} guides`} items={items} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         '@context': 'https://schema.org', '@type': 'CollectionPage',
         name: content.title, description: content.intro, url: `https://bestpickzone.com${content.path}`,
       }) }} />
-      <nav aria-label="Breadcrumb" className="hub-breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">{content.name}</span></nav>
+      <nav aria-label="Breadcrumb" className="hub-breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span>{parent ? <><Link href={parent.href}>{parent.title}</Link><span aria-hidden="true">/</span></> : null}<span aria-current="page">{content.name}</span></nav>
       <header className="hub-hero">
-        <p className="hub-kicker">{content.name} buying guides</p>
+        <p className="hub-kicker">{kicker ?? `${content.name} buying guides`}</p>
         <h1>{content.title}</h1>
         <p className="hub-lead">{content.intro}</p>
         <a className="hub-button" href="#guides">Browse all {content.name} guides <span aria-hidden="true">↓</span></a>

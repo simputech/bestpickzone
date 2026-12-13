@@ -12,7 +12,7 @@ const description = 'A clear American Mahjong beginner guide to the difference b
 
 export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: 'Mahjong Set vs. Mahjong Card: What You Need', description, alternates: { canonical: url }, openGraph: { title: 'Mahjong Set vs. Mahjong Card: What You Need', description, url, type: 'article' }, twitter: { card: 'summary_large_image', title: 'Mahjong Set vs. Mahjong Card', description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ['American Mahjong card', 'Mahjong set', 'NMJL card'] }), "/mahjong/mahjong-set-vs-mahjong-card")
 
-const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Mahjong Set vs. Mahjong Card: What You Need', description, datePublished: published, dateModified: updated, mainEntityOfPage: url, author: { '@type': 'Organization', name: 'BestPickZone Editorial Team' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
+const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Mahjong Set vs. Mahjong Card: What You Need', description, datePublished: published, dateModified: updated, mainEntityOfPage: url, author: { '@type': 'Person', name: 'Casey Rowan', url: 'https://bestpickzone.com/about' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
 
 export default function Page() { return <main className="mx-auto max-w-4xl px-4 py-10">
   <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />

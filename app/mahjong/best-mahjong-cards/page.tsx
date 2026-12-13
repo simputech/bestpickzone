@@ -15,7 +15,7 @@ const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https
 
 export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: 'Best Mahjong Cards for American Mahjong (2026)', description, alternates: { canonical: url }, openGraph: { title: 'Best Mahjong Cards for American Mahjong (2026)', description, url, type: 'article' }, twitter: { card: 'summary_large_image', title: 'Best Mahjong Cards for American Mahjong (2026)', description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ['American Mahjong', 'Mahjong cards', 'NMJL card', 'Mahjong sets'] }), "/mahjong/best-mahjong-cards")
 
-const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Best Mahjong Cards for American Mahjong (2026)', description, datePublished: published, dateModified: updated, mainEntityOfPage: url, author: { '@type': 'Organization', name: 'BestPickZone Editorial Team' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
+const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Best Mahjong Cards for American Mahjong (2026)', description, datePublished: published, dateModified: updated, mainEntityOfPage: url, author: { '@type': 'Person', name: 'Casey Rowan', url: 'https://bestpickzone.com/about' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
 
 export default function BestMahjongCardsPage() { return <main className="mx-auto max-w-5xl px-4 py-10">
   <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />

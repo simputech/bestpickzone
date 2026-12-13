@@ -1,4 +1,5 @@
 import { withSeo } from '@/lib/seo-metadata'
+import { siteAuthorSchema } from '@/lib/site-author'
 import type { Metadata } from 'next'
 import { withArticleMetadataDefaults } from '@/lib/article-metadata'
 import Link from 'next/link'
@@ -189,7 +190,7 @@ const articleSchema = {
     'Where to start with Alex Michaelides, which novel fits which reader mood, and which book to save for later.',
   datePublished: '2026-06-13',
   dateModified: '2026-06-26',
-  author: { '@type': 'Organization', name: 'BestPickZone' },
+  author: siteAuthorSchema,
   publisher: { '@type': 'Organization', name: 'BestPickZone' },
   mainEntityOfPage: 'https://bestpickzone.com/books/authors/best-alex-michaelides-books',
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { SITE_AUTHOR_NAME, siteAuthorSchema } from '@/lib/site-author'
 import Link from 'next/link'
 import Breadcrumb from '@/components/ui/Breadcrumb'
 import BookCTA from '@/components/article/BookCTA'
@@ -35,7 +36,7 @@ export function authorRankingMetadata(article: AuthorRankingArticle): Metadata {
     publishedTime: `${article.published}T00:00:00Z`,
     modifiedTime: `${article.published}T00:00:00Z`,
     category: 'authors',
-    authorName: 'BestPickZone Editorial Team',
+    authorName: SITE_AUTHOR_NAME,
   }), article.path)
 }
 
@@ -62,7 +63,7 @@ export default function AuthorRankingArticlePage({ article, bookProducts }: { ar
         description: article.description,
         datePublished: `${article.published}T00:00:00Z`,
         dateModified: `${article.published}T00:00:00Z`,
-        author: { '@type': 'Organization', name: 'BestPickZone Editorial Team' },
+        author: siteAuthorSchema,
         publisher: { '@type': 'Organization', name: 'BestPickZone', url: 'https://bestpickzone.com' },
         mainEntityOfPage: article.canonical,
         image: 'https://bestpickzone.com/og-books.png',
@@ -98,7 +99,7 @@ export default function AuthorRankingArticlePage({ article, bookProducts }: { ar
           <header className="mb-8 border-b border-slate-200 pb-7">
             <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-slate-600">Author reading guide · {Math.ceil(article.words / 220)} min read</p>
             <h1 className="mb-4 text-3xl font-extrabold leading-tight text-gray-900 sm:text-5xl">{article.title}</h1>
-            <p className="mb-4 text-sm text-gray-600">By BestPickZone Editorial Team · Published <time dateTime={article.published}>{displayDate(article.published)}</time> · Sources checked <time dateTime={article.verified}>{displayDate(article.verified)}</time></p>
+            <p className="mb-4 text-sm text-gray-600">By <Link href="/about" className="underline">{SITE_AUTHOR_NAME}</Link> · Published <time dateTime={article.published}>{displayDate(article.published)}</time> · Sources checked <time dateTime={article.verified}>{displayDate(article.verified)}</time></p>
             <p className="affiliate-disclosure">As an Amazon Associate we earn from qualifying purchases. {bookProducts ? 'Shopping links lead to the featured Amazon edition, or to an Amazon search when a matching listing is unavailable. Check the edition, language and format before buying.' : 'Shopping links below are Amazon searches for the named book and author; check the edition, language and format before buying.'}</p>
           </header>
 

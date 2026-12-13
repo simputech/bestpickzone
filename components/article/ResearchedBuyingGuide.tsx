@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { SITE_AUTHOR_NAME, siteAuthorSchema } from '@/lib/site-author'
 import ArticleAmazonProducts from './ArticleAmazonProducts'
 import QuickPicks, { QUICK_PICK_PATHS, extractQuickPicks } from './QuickPicks'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
@@ -20,7 +21,7 @@ export default function ResearchedBuyingGuide({ slug }: { slug: string }) {
     { name: 'Self-Help', path: '/books/self-help' },
   ].find(section => articlePath.startsWith(`${section.path}/`))
   const url = `https://bestpickzone.com${articlePath}`
-  const schema = { '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.description, datePublished: g.publishedDate ?? g.date ?? guideDate, dateModified: g.date ?? guideDate, mainEntityOfPage: url, author: { '@type': 'Organization', name: 'BestPickZone', url: 'https://bestpickzone.com' }, publisher: { '@type': 'Organization', name: 'BestPickZone', url: 'https://bestpickzone.com' } }
+  const schema = { '@context': 'https://schema.org', '@type': 'Article', headline: g.title, description: g.description, datePublished: g.publishedDate ?? g.date ?? guideDate, dateModified: g.date ?? guideDate, mainEntityOfPage: url, author: siteAuthorSchema, publisher: { '@type': 'Organization', name: 'BestPickZone', url: 'https://bestpickzone.com' } }
   return <main className="mx-auto max-w-5xl px-4 py-10">
     <BreadcrumbJsonLd trail={[{ name: 'Home', path: '/' }, { name: label, path: `/${g.silo}` }, ...(bookSection ? [bookSection] : []), { name: g.title }]} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
@@ -30,7 +31,7 @@ export default function ResearchedBuyingGuide({ slug }: { slug: string }) {
         <p className="text-sm font-bold uppercase tracking-widest text-amber-200">BestPickZone buying guide</p>
         <h1 className="mt-4 text-3xl font-extrabold leading-tight md:text-5xl">{g.title}</h1>
         <p className="mt-5 text-sm leading-6 text-teal-50">{g.affiliate === 'ebay' ? 'Affiliate disclosure: BestPickZone may earn a commission from qualifying purchases through eBay partner links, at no extra cost to you.' : 'Affiliate disclosure: As an Amazon Associate, BestPickZone earns from qualifying purchases. Amazon links may earn us a commission at no extra cost to you.'}</p>
-        <p className="mt-3 text-sm text-teal-100">By BestPickZone • {g.publishedDate ? 'Updated' : 'Published'} {new Date(`${g.date ?? guideDate}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })} • {g.silo === 'books' ? 'Editorial reading comparison' : 'Researched comparison; not a hands-on test'}</p>
+        <p className="mt-3 text-sm text-teal-100">By <Link href="/about" className="underline">{SITE_AUTHOR_NAME}</Link> • {g.publishedDate ? 'Updated' : 'Published'} {new Date(`${g.date ?? guideDate}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })} • {g.silo === 'books' ? 'Editorial reading comparison' : 'Researched comparison; not a hands-on test'}</p>
       </header>
       <div className="comparison-html mt-7 rounded-2xl border border-teal-100 bg-teal-50 p-6 text-lg" dangerouslySetInnerHTML={{ __html: intro }} />
       {g.affiliate !== 'ebay' && QUICK_PICK_PATHS.has(articlePath) && <QuickPicks picks={extractQuickPicks(g.bodyHtml)} slug={g.slug} />}

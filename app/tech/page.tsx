@@ -26,6 +26,14 @@ export const metadata: Metadata = withSeo(withArticleMetadataDefaults({
 
 const articles = [
   {
+    slug: 'kindle-and-e-readers',
+    title: 'Kindle and E-Reader Guide: Device, Membership and What to Read',
+    description:
+      'Choose a Kindle by how you read, decide whether Kindle Unlimited or Audible fits your habit, and find books to load on it.',
+    badge: 'Topic Hub',
+    badgeColor: 'bg-violet-100 text-violet-800',
+  },
+  {
     slug: 'which-kindle-to-buy',
     title: "Which Kindle Should You Buy? Every 2026 Model Compared",
     description:

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { SITE_AUTHOR_NAME } from './site-author'
 import { getLocalizedLanguages } from './localized-urls'
 import { getSeoTitle } from './seo-titles'
 
@@ -169,7 +170,7 @@ export function withArticleMetadataDefaults(
   const title = titleToString(seoTitle)
   const description = descriptionToString(metadata.description)
   const keywords = metadata.keywords ?? buildDefaultKeywords(title, options.category, options.keywords)
-  const authorName = options.authorName ?? 'BestPickZone Editorial Team'
+  const authorName = options.authorName ?? SITE_AUTHOR_NAME
   const modifiedTime = options.modifiedTime ?? ARTICLE_REFRESH_DATE
   const existingOpenGraphType =
     metadata.openGraph && 'type' in metadata.openGraph ? metadata.openGraph.type : undefined

@@ -23,6 +23,7 @@ export const shopperHubContent: Record<'coffee' | 'wfh' | 'home-kitchen', Shoppe
       'For used gear, ask for model-label photos, a clear condition description, included parts, and return terms.',
     ],
     related: [
+      { href: '/coffee/home-espresso-setup', title: 'Plan a full home espresso setup', description: 'Machine, grinder and accessories in the order to buy them, with every espresso guide in one place.' },
       { href: '/coffee/best-low-profile-espresso-scales', title: 'Fit a scale beneath your cup', description: 'Check drip-tray support and the clearance left after adding both scale and cup.' },
       { href: '/home-kitchen', title: 'Plan the rest of your kitchen', description: 'Compare appliances and attachments against the counter and storage space you have left.' },
     ],
@@ -49,6 +50,7 @@ export const shopperHubContent: Record<'coffee' | 'wfh' | 'home-kitchen', Shoppe
       'Read return shipping, assembly, and warranty terms for bulky furniture, especially used or refurbished listings.',
     ],
     related: [
+      { href: '/wfh/desk-setup-guide', title: 'Compare every desk setup choice', description: 'Desks, chairs, monitor arms, mice, keyboards and webcams compared head to head in one guide.' },
       { href: '/home-kitchen/best-study-desk-essentials', title: 'Set up a student study desk', description: 'Plan lighting, charging, and storage for a desk that also has to hold books and notes.' },
       { href: '/deals/desktop-controllers', title: 'Compare shortcut controllers', description: 'Decide whether programmable keys or dials fit the tasks you repeat.' },
     ],

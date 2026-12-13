@@ -71,7 +71,7 @@ const picks = [
   }
 ] as const
 
-const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Best Travel Mahjong Sets (2026)', description, datePublished: published, dateModified: modified, mainEntityOfPage: url, author: { '@type': 'Organization', name: 'BestPickZone Editorial Team' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
+const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Best Travel Mahjong Sets (2026)', description, datePublished: published, dateModified: modified, mainEntityOfPage: url, author: { '@type': 'Person', name: 'Casey Rowan', url: 'https://bestpickzone.com/about' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
 
 export default function Page() { return <main className="mx-auto max-w-5xl px-4 py-10">
   <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
