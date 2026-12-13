@@ -1,7 +1,9 @@
 'use client'
 
 import { useEffect } from 'react'
+import { track } from '@vercel/analytics'
 import { trackEvent } from '@/components/analytics/GoogleAnalyticsEvents'
+import { readAnalyticsConsent } from '@/lib/visitor-analytics'
 
 type AffiliatePlatform = 'amazon' | 'ebay' | null
 
@@ -82,6 +84,19 @@ export function subscribeToAffiliateClicks() {
       }
 
       trackEvent('affiliate_click', payload)
+
+      // Mirror the click to Vercel Web Analytics (cookieless) so clicks per page
+      // show next to page views. The page path is recorded by Vercel itself.
+      if (readAnalyticsConsent() !== 'denied') {
+        try {
+          track('affiliate_click', {
+            section: String(payload.product_category || 'home').slice(0, 60),
+            network: affiliatePlatform,
+          })
+        } catch {
+          // Analytics must never block the outbound click.
+        }
+      }
     }
 
     document.addEventListener('click', handleClick, true)

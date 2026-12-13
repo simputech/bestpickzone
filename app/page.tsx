@@ -45,7 +45,36 @@ const popularComparisons = [
   { href: '/home-kitchen/best-coffee-makers-under-100', title: 'Coffee makers around $100' },
 ]
 
+
+// Seasonal shelf near the top of the home page. The page rebuilds hourly, so the
+// gift guides show through Dec 22 and New Year picks take over until Jan 31.
+export const revalidate = 3600
+
+const giftGuides = [
+  { href: '/home-kitchen/last-minute-christmas-gifts-that-arrive-in-time', title: 'Last-minute gifts that still arrive in time' },
+  { href: '/coffee/best-gifts-for-coffee-lovers', title: 'Gifts for coffee lovers' },
+  { href: '/home-kitchen/stocking-stuffers-under-10', title: 'Stocking stuffers under $10' },
+  { href: '/home-kitchen/secret-santa-gifts', title: 'Secret Santa gifts' },
+  { href: '/home-kitchen/white-elephant-gift-ideas', title: 'White elephant gift ideas' },
+]
+
+const newYearGuides = [
+  { href: '/coffee/complete-small-kitchen-home-coffee-bar-setup', title: 'Set up a home coffee bar' },
+  { href: '/coffee/what-to-buy-with-your-breville-bambino-plus', title: 'What to buy with a Breville Bambino Plus' },
+  { href: '/wfh/best-products-for-your-home-office', title: 'Home office upgrades worth making' },
+  { href: '/tech/which-kindle-to-buy', title: 'Read more this year: which Kindle to buy' },
+]
+
+function seasonalShelf(now = new Date()) {
+  // Compare calendar dates in US Eastern time.
+  const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now)
+  if (day >= '2026-12-01' && day <= '2026-12-22') return { heading: 'Holiday gift guides', note: 'Order soon to have gifts arrive before Christmas.', items: giftGuides }
+  if (day >= '2026-12-23' && day <= '2027-01-31') return { heading: 'Start the new year with better gear', note: 'Our most useful guides for a home coffee routine, a better desk and more reading.', items: newYearGuides }
+  return null
+}
+
 export default function HomePage() {
+  const shelf = seasonalShelf()
   return (
     <main id="main-content" className="hub-shell">
       <header className="hub-hero">
@@ -57,6 +86,11 @@ export default function HomePage() {
           <a href="#shopping" className="hub-button secondary">Explore buying guides <span aria-hidden="true">↓</span></a>
         </div>
       </header>
+      {shelf && <section className="hub-section" aria-labelledby="seasonal-heading">
+        <h2 id="seasonal-heading">{shelf.heading}</h2>
+        <p className="hub-note">{shelf.note}</p>
+        <ul className="hub-directory">{shelf.items.map(item => <li key={item.href}><Link href={item.href}>{item.title} <span aria-hidden="true">→</span></Link></li>)}</ul>
+      </section>}
       <section className="hub-section" aria-labelledby="books-heading">
         <h2 id="books-heading">Choose your next book by what matters to you</h2>
         <p className="hub-note">Want to try an unfamiliar author? Start with their reading guide. For a particular mood or occasion, browse by genre or reader picks.</p>
