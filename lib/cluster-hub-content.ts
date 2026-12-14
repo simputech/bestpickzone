@@ -55,10 +55,15 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
       { id: 'grinders', title: 'Choose the grinder', note: 'Match grind range and dosing to your machine.', items: [
         { href: '/coffee/best-espresso-grinders-for-breville-bambino', title: 'Best espresso grinders for the Breville Bambino and Bambino Plus' },
         { href: '/coffee/best-espresso-grinders-gaggia-classic-pro', title: 'Best espresso grinders for the Gaggia Classic Pro' },
+        { href: '/coffee/best-grinders-for-delonghi-dedica', title: "Best grinders for a De'Longhi Dedica" },
         { href: '/coffee/baratza-encore-esp-vs-fellow-opus-2', title: 'Baratza Encore ESP vs Fellow Opus 2' },
       ] },
       { id: 'accessories', title: 'Add accessories that fit', note: 'Check basket size, drip tray clearance and milk routine.', items: [
         { href: '/coffee/what-to-buy-with-your-breville-bambino-plus', title: 'What to buy with your Breville Bambino Plus' },
+        { href: '/coffee/what-to-buy-with-breville-barista-express', title: 'What to buy with a Breville Barista Express' },
+        { href: '/coffee/breville-barista-express-impress-accessories', title: 'Breville Barista Express Impress accessories' },
+        { href: '/coffee/ninja-luxe-cafe-accessories', title: 'Ninja Luxe Café accessories' },
+        { href: '/coffee/best-dedica-upgrades', title: "De'Longhi Dedica upgrades in order" },
         { href: '/coffee/best-gaggia-classic-pro-upgrades', title: 'Best Gaggia Classic Pro upgrades' },
         { href: '/coffee/best-bottomless-portafilters-gaggia-classic-pro', title: 'Best bottomless portafilters for the Gaggia Classic Pro' },
         { href: '/coffee/best-low-profile-espresso-scales', title: 'Best low-profile espresso scales for small drip trays' },
@@ -108,6 +113,8 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
       { id: 'desks', title: 'Desks and converters', note: 'Height range, frame strength and desk depth.', items: [
         { href: '/wfh/fully-jarvis-vs-uplift-v2-standing-desk', title: 'Fully Jarvis vs Uplift V2 standing desk' },
         { href: '/wfh/vari-desk-converter-vs-vivo-desk-riser', title: 'Vari Pro Plus 36 vs VIVO desk riser' },
+        { href: '/wfh/best-standing-desks-for-tall-people', title: 'Best standing desks for tall people' },
+        { href: '/wfh/best-desks-for-49-inch-ultrawide-monitor', title: 'Desks for a 49-inch ultrawide monitor' },
         { href: '/wfh/standing-desk-setup-for-dual-monitor-ultrawide-workflow', title: 'Standing desk setup for dual monitors or an ultrawide' },
         { href: '/wfh/ultimate-kitchen-table-home-office-setup', title: 'Kitchen table home office setup' },
       ] },
@@ -122,6 +129,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
       { id: 'screens', title: 'Screens, arms and docks', note: 'Clamp fit, monitor weight and laptop ports.', items: [
         { href: '/wfh/ergotron-lx-vs-amazon-basics-monitor-arm', title: 'Ergotron LX vs Amazon Basics monitor arm' },
         { href: '/wfh/best-monitor-arms-for-shallow-desks', title: 'Best monitor arms for shallow desks' },
+        { href: '/wfh/best-monitor-arms-for-49-inch-ultrawide', title: 'Monitor arms for a 49-inch super ultrawide' },
         { href: '/wfh/best-usb-c-docks-for-two-monitors', title: 'Best USB-C docks for two monitors' },
         { href: '/tech/best-budget-monitors', title: 'Best budget monitors' },
       ] },
@@ -174,6 +182,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
     groups: [
       { id: 'devices', title: 'Choose the device', note: 'Screen, waterproofing, color and note-taking.', items: [
         { href: '/tech/which-kindle-to-buy', title: 'Which Kindle should you buy? Every 2026 model compared' },
+        { href: '/tech/kindle-scribe-accessories', title: 'Kindle Scribe accessories (2025 models)' },
         { href: '/books/reader-picks/best-gifts-for-book-lovers', title: 'Best gifts for book lovers' },
       ] },
       { id: 'memberships', title: 'Reading and listening memberships', note: 'Compare access with ownership, and check renewal dates.', items: [

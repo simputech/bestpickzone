@@ -3,6 +3,7 @@ import { getAmazonBooks, getAmazonBooksByTitle, searchAmazonProduct } from '@/li
 import AmazonProductCard from './AmazonProductCard'
 import AmazonBookCard from './AmazonBookCard'
 import AmazonContentDisclaimer from './AmazonContentDisclaimer'
+import BookFormatLinks from './BookFormatLinks'
 
 export default async function ArticleAmazonProducts({ path }: { path: string }) {
   const config = articleCommerce[path]
@@ -18,9 +19,12 @@ export default async function ArticleAmazonProducts({ path }: { path: string }) 
     <p className="mb-5 mt-3 leading-relaxed text-gray-700">These affiliate links are for the named products, not a separate ranking. Match the variant and compatibility advice above before buying. When live Amazon data is unavailable or does not pass our product checks, we show a clearly labeled search link instead. A search result is not a verified match.</p>
     <div className="grid gap-4">
       {picks.map((pick, index) => <AmazonProductCard key={pick.label} item={products[index]} label={pick.label} query={pick.query} partnerTag={partnerTag} placement={`${path.split('/').pop()}-product-${index + 1}`} note={pick.note} />)}
-      {(config.books || []).map((book, index) => bookProducts[book.title]
-        ? <AmazonBookCard key={book.title} item={bookProducts[book.title]} trackingId={`${path.split('/').pop()}-book-${index + 1}`} />
-        : <AmazonProductCard key={book.title} item={null} label={`${book.title} by ${book.author}`} query={`${book.title} ${book.author}`} partnerTag={partnerTag} placement={`${path.split('/').pop()}-book-${index + 1}`} />)}
+      {(config.books || []).map((book, index) => <div key={book.title}>
+        {bookProducts[book.title]
+          ? <AmazonBookCard item={bookProducts[book.title]} trackingId={`${path.split('/').pop()}-book-${index + 1}`} />
+          : <AmazonProductCard item={null} label={`${book.title} by ${book.author}`} query={`${book.title} ${book.author}`} partnerTag={partnerTag} placement={`${path.split('/').pop()}-book-${index + 1}`} />}
+        <BookFormatLinks title={book.title} author={book.author} partnerTag={partnerTag} placement={`${path.split('/').pop()}-book-${index + 1}`} />
+      </div>)}
     </div>
     <AmazonContentDisclaimer />
   </section>

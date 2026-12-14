@@ -1,17 +1,20 @@
 import 'server-only'
+import fs from 'node:fs'
+import nodePath from 'node:path'
 import titles from './article-link-titles.json'
 import noindexPaths from './noindex-paths.json'
 import { coffeePages, wfhPages, techSlugs } from './sitemap-data'
 import { buyingGuides } from './buying-guide-data'
 import { coffeeComparisonArticles, wfhComparisonArticles } from './comparison-html-articles'
 
-export type RelatedSection = 'coffee' | 'wfh' | 'tech'
+export type RelatedSection = 'coffee' | 'wfh' | 'tech' | 'books'
 export type RelatedLink = { href: string; title: string }
 
 const sectionHubs: Record<RelatedSection, RelatedLink> = {
   coffee: { href: '/coffee/home-espresso-setup', title: 'Home espresso setup guide' },
   wfh: { href: '/wfh/desk-setup-guide', title: 'Desk setup guide' },
   tech: { href: '/tech/kindle-and-e-readers', title: 'Kindle and e-reader guide' },
+  books: { href: '/books', title: 'All book lists' },
 }
 
 const techTitles: Record<string, string> = {
@@ -48,13 +51,31 @@ function cleanTitle(title: string) {
 
 const hidden = new Set(noindexPaths as string[])
 
+// Every book page on disk, so the related-lists box covers all of them.
+function bookPaths(): string[] {
+  const root = nodePath.join(process.cwd(), 'app/books')
+  const out: string[] = []
+  const walk = (dir: string, rel: string) => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (!e.isDirectory() || e.name.startsWith('[') || e.name.startsWith('(')) continue
+      const sub = `${rel}/${e.name}`
+      if (fs.existsSync(nodePath.join(dir, e.name, 'page.tsx'))) out.push(`/books${sub}`)
+      walk(nodePath.join(dir, e.name), sub)
+    }
+  }
+  walk(root, '')
+  return out.sort()
+}
+
 export function getSectionLinks(section: RelatedSection): { hub: RelatedLink; links: RelatedLink[] } {
   const paths =
     section === 'coffee'
       ? coffeePages.map((p) => p.url)
       : section === 'wfh'
         ? wfhPages.map((p) => p.url)
-        : techSlugs.map((s) => `/tech/${s.slug}`)
+        : section === 'tech'
+          ? techSlugs.map((s) => `/tech/${s.slug}`)
+          : bookPaths()
   const hub = sectionHubs[section]
   const seen = new Set<string>()
   const links: RelatedLink[] = []

@@ -5,7 +5,7 @@ import { usePathname } from 'next/navigation'
 
 type RelatedLink = { href: string; title: string }
 
-const STOP = new Set(['best', 'vs', 'for', 'the', 'and', 'with', 'your', 'to', 'of', 'a', 'in', 'buy', 'what', 'which', 'under', 'ebay', 'used'])
+const STOP = new Set(['best', 'vs', 'for', 'the', 'and', 'with', 'your', 'to', 'of', 'a', 'in', 'buy', 'what', 'which', 'under', 'ebay', 'used', 'books', 'book', 'novels', 'reads'])
 
 function words(path: string) {
   return (path.split('/').pop() ?? '').split('-').filter((w) => w.length > 1 && !STOP.has(w))
@@ -13,10 +13,12 @@ function words(path: string) {
 
 export default function RelatedComparisons({
   sectionName,
+  heading,
   hub,
   links,
 }: {
   sectionName: string
+  heading?: string
   hub: RelatedLink
   links: RelatedLink[]
 }) {
@@ -39,7 +41,7 @@ export default function RelatedComparisons({
     <section aria-labelledby="related-comparisons-heading" className="mx-auto w-full max-w-4xl px-4 pb-12 pt-4">
       <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
         <h2 id="related-comparisons-heading" className="text-xl font-bold text-slate-900">
-          More {sectionName} comparisons and guides
+          {heading ?? `More ${sectionName} comparisons and guides`}
         </h2>
         <ul className="mt-4 grid gap-2 sm:grid-cols-2">
           <li>

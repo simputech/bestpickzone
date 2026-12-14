@@ -72,3 +72,17 @@ export default function QuickPicks({ picks, slug }: { picks: QuickPick[]; slug: 
     <p className="mt-3 text-xs text-gray-600">Affiliate links. The reasons for each pick are in the guide below.</p>
   </section>
 }
+
+// Slim bar pinned to the bottom of the screen on phones, linking the guide's first pick.
+export function MobileBuyBar({ pick, slug }: { pick?: QuickPick; slug: string }) {
+  if (!pick) return null
+  return <>
+    <div aria-hidden="true" className="h-20 md:hidden" />
+    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-amber-300 bg-white/95 px-4 py-3 shadow-[0_-4px_12px_rgba(0,0,0,0.08)] backdrop-blur md:hidden">
+      <div className="mx-auto flex max-w-xl items-center gap-3">
+        <p className="min-w-0 flex-1 text-sm leading-tight text-slate-900"><span className="block text-xs font-bold uppercase tracking-wider text-amber-700">Top pick</span><span className="block truncate font-semibold">{pick.name}</span></p>
+        <a href={pick.href} target="_blank" rel="sponsored nofollow noopener" data-affiliate-placement={`${slug}-mobile-bar`} data-product-name={pick.name} className="shrink-0 rounded-lg bg-amber-400 px-4 py-2 text-sm font-bold text-slate-950 hover:bg-amber-300">{pick.search ? 'See on Amazon' : 'Check price'}</a>
+      </div>
+    </div>
+  </>
+}

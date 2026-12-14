@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { SITE_AUTHOR_NAME, siteAuthorSchema } from '@/lib/site-author'
 import ArticleAmazonProducts from './ArticleAmazonProducts'
-import QuickPicks, { QUICK_PICK_PATHS, extractQuickPicks } from './QuickPicks'
+import QuickPicks, { MobileBuyBar, extractQuickPicks } from './QuickPicks'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
 import { getBuyingGuide, guideDate } from '@/lib/buying-guides'
 
@@ -13,6 +13,7 @@ export default function ResearchedBuyingGuide({ slug }: { slug: string }) {
   const body = g.bodyHtml.slice(introEnd).replace(/<table>/g, '<p class="text-sm text-gray-600 sm:hidden">Swipe or scroll the table to see all columns.</p><div role="region" aria-label="Comparison table: scroll horizontally to see all columns" tabindex="0" class="mb-8 max-w-full overflow-x-auto rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-700"><table class="min-w-[36rem]">').replace(/<\/table>/g, '</table></div>')
   const label = { mahjong: 'Mahjong', coffee: 'Coffee', wfh: 'Work From Home', books: 'Books', 'home-kitchen': 'Home & Kitchen', tech: 'Tech & Electronics' }[g.silo]
   const articlePath = g.path ?? `/${g.silo}/${g.slug}`
+  const picks = g.affiliate === 'ebay' ? [] : extractQuickPicks(g.bodyHtml)
   const authorPage = articlePath.startsWith('/books/authors/')
   const genrePage = articlePath.startsWith('/books/genre-fiction/')
   const bookSection = authorPage ? { name: 'Authors', path: '/books/authors' } : genrePage ? { name: 'Genre Fiction', path: '/books/genre-fiction' } : [
@@ -34,10 +35,11 @@ export default function ResearchedBuyingGuide({ slug }: { slug: string }) {
         <p className="mt-3 text-sm text-teal-100">By <Link href="/about" className="underline">{SITE_AUTHOR_NAME}</Link> • {g.publishedDate ? 'Updated' : 'Published'} {new Date(`${g.date ?? guideDate}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })} • {g.silo === 'books' ? 'Editorial reading comparison' : 'Researched comparison; not a hands-on test'}</p>
       </header>
       <div className="comparison-html mt-7 rounded-2xl border border-teal-100 bg-teal-50 p-6 text-lg" dangerouslySetInnerHTML={{ __html: intro }} />
-      {g.affiliate !== 'ebay' && QUICK_PICK_PATHS.has(articlePath) && <QuickPicks picks={extractQuickPicks(g.bodyHtml)} slug={g.slug} />}
+      {g.affiliate !== 'ebay' && <QuickPicks picks={picks} slug={g.slug} />}
       <figure aria-label="Buying decision sequence" className="my-7 grid gap-3 sm:grid-cols-3">{g.visual.map((text, i) => <div key={text} className="rounded-2xl border border-amber-200 bg-amber-50 p-5"><span className="text-2xl font-black text-amber-700">0{i + 1}</span><p className="mt-2 font-semibold text-slate-900">{text}</p></div>)}</figure>
       <div className="comparison-html rounded-[2rem] border border-gray-200 bg-white p-5 shadow-sm md:p-8" dangerouslySetInnerHTML={{ __html: body }} />
       {g.affiliate !== 'ebay' && <ArticleAmazonProducts path={articlePath} />}
+      {g.affiliate !== 'ebay' && picks.length >= 2 && <MobileBuyBar pick={picks[0]} slug={g.slug} />}
     </article>
   </main>
 }
