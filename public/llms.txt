@@ -1,0 +1,47 @@
+# BestPickZone
+
+> BestPickZone is a buying-guide and reading-list site written by Casey Rowan. Guides are researched from manufacturers' specifications, manuals and patterns in owner reviews; they are not hands-on tests unless a page says so. As an Amazon Associate, BestPickZone earns from qualifying purchases.
+
+How picks are made: https://bestpickzone.com/how-we-pick
+About the author: https://bestpickzone.com/about
+
+## Start-here hubs
+- [Home espresso setup](https://bestpickzone.com/coffee/home-espresso-setup): choose the machine, then a grinder that can grind fine enough for it, then accessories that fit that exact machine.
+- [Desk setup guide](https://bestpickzone.com/wfh/desk-setup-guide): fix screen height first, then mouse and keyboard, then the desk and chair.
+- [Kindle and e-readers](https://bestpickzone.com/tech/kindle-and-e-readers): every Kindle model compared, plus reading trials and gifts for readers.
+
+## Most-used guides
+- [Which Kindle should you buy?](https://bestpickzone.com/tech/which-kindle-to-buy)
+- [Best books of all time](https://bestpickzone.com/books/best-books-of-all-time)
+- [Best leadership books](https://bestpickzone.com/books/best-leadership-books)
+- [Best WW2 books](https://bestpickzone.com/books/best-ww2-books)
+- [Best middle grade books](https://bestpickzone.com/books/best-middle-grade-books)
+- [Best milk frothers](https://bestpickzone.com/coffee/best-milk-frothers)
+- [Most read on BestPickZone in 2026](https://bestpickzone.com/most-read-on-bestpickzone-2026)
+
+## Owner add-on guides
+- [What to buy with a Breville Barista Express](https://bestpickzone.com/coffee/what-to-buy-with-breville-barista-express)
+- [Breville Barista Express Impress accessories](https://bestpickzone.com/coffee/breville-barista-express-impress-accessories)
+- [Ninja Luxe Café accessories](https://bestpickzone.com/coffee/ninja-luxe-cafe-accessories)
+- [Best grinders for a De'Longhi Dedica](https://bestpickzone.com/coffee/best-grinders-for-delonghi-dedica)
+- [De'Longhi Dedica upgrades](https://bestpickzone.com/coffee/best-dedica-upgrades)
+- [Monitor arms for a 49-inch ultrawide](https://bestpickzone.com/wfh/best-monitor-arms-for-49-inch-ultrawide)
+- [Desks for a 49-inch ultrawide](https://bestpickzone.com/wfh/best-desks-for-49-inch-ultrawide-monitor)
+- [Standing desks for tall people](https://bestpickzone.com/wfh/best-standing-desks-for-tall-people)
+- [Kindle Scribe accessories](https://bestpickzone.com/tech/kindle-scribe-accessories)
+- [Ooni Koda 16 accessories](https://bestpickzone.com/home-kitchen/ooni-koda-16-accessories)
+
+## Reading orders
+- [Jack Reacher books in order](https://bestpickzone.com/books/jack-reacher-books-in-order)
+- [Louise Penny books in order](https://bestpickzone.com/books/louise-penny-books-in-order)
+- [Dresden Files reading order](https://bestpickzone.com/books/dresden-files-reading-order)
+- [Wheel of Time reading order](https://bestpickzone.com/books/wheel-of-time-reading-order)
+- [Haruki Murakami reading order](https://bestpickzone.com/books/haruki-murakami-reading-order)
+
+## Sections
+- [Books](https://bestpickzone.com/books)
+- [Coffee](https://bestpickzone.com/coffee)
+- [Work from home](https://bestpickzone.com/wfh)
+- [Tech](https://bestpickzone.com/tech)
+- [Home and kitchen](https://bestpickzone.com/home-kitchen)
+- [Mahjong](https://bestpickzone.com/mahjong)

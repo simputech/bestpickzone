@@ -122,6 +122,7 @@ export const mainPages: SitemapEntry[] = [
   { url: `${baseUrl}/tech`, lastModified: '2026-12-05', changeFrequency: 'weekly', priority: 0.9 },
   { url: `${baseUrl}/tech/kindle-and-e-readers`, lastModified: '2026-12-13', changeFrequency: 'weekly', priority: 0.88 },
   { url: `${baseUrl}/about`, lastModified: '2026-12-13', changeFrequency: 'yearly', priority: 0.4 },
+  { url: `${baseUrl}/most-read-on-bestpickzone-2026`, lastModified: '2026-12-14', changeFrequency: 'monthly', priority: 0.6 },
   { url: `${baseUrl}/how-we-pick`, lastModified: '2026-12-13', changeFrequency: 'yearly', priority: 0.4 },
   { url: `${baseUrl}/home-kitchen`, lastModified: '2026-10-15', changeFrequency: 'weekly', priority: 0.8 },
   { url: `${baseUrl}/finance-software`, lastModified: contentRefreshDate, changeFrequency: 'weekly', priority: 0.75 },
