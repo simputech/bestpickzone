@@ -15,6 +15,7 @@ const sectionHubs: Record<RelatedSection, RelatedLink> = {
 }
 
 const techTitles: Record<string, string> = {
+  '/tech/valentines-day-gifts-for-kindle-readers': "Valentine's Day gifts for readers",
   '/tech/which-kindle-to-buy': 'Which Kindle to buy',
   '/tech/best-noise-cancelling-headphones': 'Best noise-cancelling headphones',
   '/tech/best-portable-power-banks': 'Best portable power banks',
