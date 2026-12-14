@@ -22,7 +22,7 @@ try{
   if(xml.includes('<sitemapindex'))for(const loc of locs)await sitemap(loc);else for(const loc of locs){const u=new URL(loc);if(u.origin!==config.origin)errors.push(`Off-origin sitemap URL: ${loc}`);else urls.add(u.pathname+u.search)}
  }
  await sitemap('/sitemap.xml');
- if(!urls.size)errors.push('No sitemap URLs were checked.');
+ if(!urls.size)errors.push('No sitemap URLs were checked.');try{fs.writeFileSync('.next/indexnow-urls.json',JSON.stringify([...urls]))}catch{}
  const pending=[...urls];let cursor=0;
  await Promise.all(Array.from({length:4},async()=>{while(cursor<pending.length){const route=pending[cursor++];try{const r=await request(route);const html=await r.text();if(r.status!==200){errors.push(`${route}: sitemap URL HTTP ${r.status}`);continue}const p=parseHtml(html);if(/noindex/i.test((p.meta.robots||'')+' '+(p.meta.googlebot||'')+' '+(r.headers.get('x-robots-tag')||'')))errors.push(`${route}: noindex URL included in sitemap`);else pages.push({route,html})}catch(e){errors.push(`${route}: fetch failed: ${e.message}`)}}}));
  const result=validatePages(pages,config.origin,config.brand);errors.push(...result.errors);

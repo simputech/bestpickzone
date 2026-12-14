@@ -26,6 +26,11 @@ async function main() {
     if ((m = /^app\/(.*)page\.tsx$/.exec(f)) && !m[1].includes('[')) paths.add('/' + m[1].replace(/\/$/, ''))
     else if ((m = /^content\/buying-guides\/(.+)\.html$/.exec(f))) { const p = guidePath(m[1]); if (p) paths.add(p) }
   }
+  // A change to scripts/indexnow-full-submit.txt submits every sitemap URL once
+  // (the list is written by validate-indexability earlier in the build).
+  if (files.includes('scripts/indexnow-full-submit.txt')) {
+    try { for (const p of JSON.parse(fs.readFileSync('.next/indexnow-urls.json', 'utf8'))) paths.add(p) } catch { console.log('IndexNow: sitemap URL list not found.') }
+  }
   const urls = [...paths].map(p => `https://${host}${p === '/' ? '/' : p}`).filter(u => !u.includes('/api/')).slice(0, 10000)
   if (!urls.length) return console.log('IndexNow: no page changes in this deploy.')
   const res = await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' }, body: JSON.stringify({ host, key, keyLocation: `https://${host}/${key}.txt`, urlList: urls }) })
