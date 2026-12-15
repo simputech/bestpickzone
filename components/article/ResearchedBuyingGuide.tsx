@@ -10,7 +10,18 @@ export default function ResearchedBuyingGuide({ slug }: { slug: string }) {
   const introEnd = g.bodyHtml.indexOf('</p>') + 4
   const intro = g.bodyHtml.slice(0, introEnd)
   // Keep wide comparison columns inside a labeled, keyboard-scrollable region.
-  const body = g.bodyHtml.slice(introEnd).replace(/<table>/g, '<p class="text-sm text-gray-600 sm:hidden">Swipe or scroll the table to see all columns.</p><div role="region" aria-label="Comparison table: scroll horizontally to see all columns" tabindex="0" class="mb-8 max-w-full overflow-x-auto rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-700"><table class="min-w-[36rem]">').replace(/<\/table>/g, '</table></div>')
+  // Give each section heading an id so readers (and Google) can jump to it.
+  const toc: { id: string; text: string }[] = []
+  const usedIds = new Set<string>()
+  const withIds = g.bodyHtml.slice(introEnd).replace(/<h2>([\s\S]*?)<\/h2>/g, (_m, inner: string) => {
+    const text = inner.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, '’').replace(/&quot;/g, '"').trim()
+    let id = text.toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || 'section'
+    while (usedIds.has(id)) id += '-2'
+    usedIds.add(id)
+    toc.push({ id, text })
+    return `<h2 id="${id}" class="scroll-mt-24">${inner}</h2>`
+  })
+  const body = withIds.replace(/<table>/g, '<p class="text-sm text-gray-600 sm:hidden">Swipe or scroll the table to see all columns.</p><div role="region" aria-label="Comparison table: scroll horizontally to see all columns" tabindex="0" class="mb-8 max-w-full overflow-x-auto rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-700"><table class="min-w-[36rem]">').replace(/<\/table>/g, '</table></div>')
   const label = { mahjong: 'Mahjong', coffee: 'Coffee', wfh: 'Work From Home', books: 'Books', 'home-kitchen': 'Home & Kitchen', tech: 'Tech & Electronics' }[g.silo]
   const articlePath = g.path ?? `/${g.silo}/${g.slug}`
   const picks = g.affiliate === 'ebay' ? [] : extractQuickPicks(g.bodyHtml)
@@ -36,6 +47,7 @@ export default function ResearchedBuyingGuide({ slug }: { slug: string }) {
       </header>
       <div className="comparison-html mt-7 rounded-2xl border border-teal-100 bg-teal-50 p-6 text-lg" dangerouslySetInnerHTML={{ __html: intro }} />
       {g.affiliate !== 'ebay' && <QuickPicks picks={picks} slug={g.slug} />}
+      {toc.length >= 4 && <nav aria-label="On this page" className="my-7 rounded-2xl border border-gray-200 bg-white p-5"><p className="text-sm font-bold uppercase tracking-wider text-teal-800">On this page</p><ol className="mt-3 grid gap-2 text-sm sm:grid-cols-2">{toc.map((t) => <li key={t.id}><a href={`#${t.id}`} className="text-teal-800 underline underline-offset-2 hover:text-teal-600">{t.text}</a></li>)}</ol></nav>}
       <figure aria-label="Buying decision sequence" className="my-7 grid gap-3 sm:grid-cols-3">{g.visual.map((text, i) => <div key={text} className="rounded-2xl border border-amber-200 bg-amber-50 p-5"><span className="text-2xl font-black text-amber-700">0{i + 1}</span><p className="mt-2 font-semibold text-slate-900">{text}</p></div>)}</figure>
       <div className="comparison-html rounded-[2rem] border border-gray-200 bg-white p-5 shadow-sm md:p-8" dangerouslySetInnerHTML={{ __html: body }} />
       {g.affiliate !== 'ebay' && <ArticleAmazonProducts path={articlePath} />}
