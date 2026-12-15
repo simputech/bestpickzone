@@ -112,6 +112,22 @@
     @apply border-b border-gray-100 px-3 py-3 align-top text-gray-700;
   }
 
+  .comparison-html .byline {
+    @apply mb-4 text-sm text-gray-600;
+  }
+
+  .comparison-html .quick-pick {
+    @apply mb-6 rounded-2xl border border-amber-200 bg-amber-50 p-5;
+  }
+
+  .comparison-html .quick-pick p {
+    @apply mb-2 text-base;
+  }
+
+  .comparison-html .quick-pick ul {
+    @apply mb-0;
+  }
+
   .comparison-html a {
     @apply font-semibold text-amber-800 underline underline-offset-2;
   }

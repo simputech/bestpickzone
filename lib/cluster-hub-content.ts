@@ -24,6 +24,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
       title: 'Home espresso setup: machine, grinder, then the gear that fits',
       intro: 'A good home espresso setup is built in order. Pick the machine for how you make drinks, budget a grinder that can grind fine enough for it, then add only the accessories your exact machine needs. These guides follow that order.',
       choices: [
+        { need: 'I am choosing between the Bambino and Bambino Plus', check: 'The espresso parts match. Decide whether you want the milk steamed for you.', href: '/coffee/breville-bambino-vs-bambino-plus', title: 'Bambino vs Bambino Plus' },
         { need: 'I am choosing between the Bambino Plus and Gaggia Classic Pro', check: 'Decide whether you want automatic milk steaming or a manual wand and room to upgrade later.', href: '/coffee/breville-bambino-plus-vs-gaggia-classic-pro', title: 'Bambino Plus vs Gaggia Classic Pro' },
         { need: 'I want a machine with a built-in grinder', check: 'Compare grinder range, dosing and cleanup on the two most common all-in-one machines.', href: '/coffee/breville-barista-express-vs-delonghi-la-specialista', title: "Barista Express vs De'Longhi La Specialista" },
         { need: 'I already own a Bambino or Bambino Plus', check: 'Match the 54 mm basket first, then add a grinder, scale and tamper that fit it.', href: '/coffee/what-to-buy-with-your-breville-bambino-plus', title: 'What to buy with a Bambino Plus' },
@@ -49,6 +50,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
     },
     groups: [
       { id: 'machines', title: 'Choose the machine', note: 'Compare workflows, milk steaming and counter space.', items: [
+        { href: '/coffee/breville-bambino-vs-bambino-plus', title: 'Breville Bambino vs Bambino Plus' },
         { href: '/coffee/breville-bambino-plus-vs-gaggia-classic-pro', title: 'Breville Bambino Plus vs Gaggia Classic Pro E24' },
         { href: '/coffee/breville-barista-express-vs-delonghi-la-specialista', title: "Breville Barista Express vs De'Longhi La Specialista" },
         { href: '/coffee/best-used-breville-espresso-machines-ebay', title: 'Used Breville espresso machines: what to check' },
