@@ -43,6 +43,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
       ],
       related: [
         { href: '/coffee', title: 'All coffee guides', description: 'Filter, pour-over, French press and batch coffee guides, plus grinder and kettle comparisons.' },
+        { href: '/coffee/best-espresso-machine-under-200', title: 'Espresso on a budget', description: 'What works under $200 and what you give up.' },
         { href: '/coffee/best-gifts-for-coffee-lovers', title: 'Gifts for coffee lovers', description: 'Gift ideas sorted by how the person already brews.' },
       ],
     },
@@ -106,6 +107,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
       ],
       related: [
         { href: '/wfh', title: 'All work-from-home guides', description: 'Webcams, lighting, docks and small-space office plans.' },
+        { href: '/wfh/desk-setup-under-300', title: 'Desk setup under $300', description: 'How to split a small budget across screen, keyboard and light.' },
         { href: '/tech', title: 'Tech guides', description: 'Monitors, keyboards, headphones and laptops.' },
       ],
     },
@@ -182,6 +184,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
     groups: [
       { id: 'devices', title: 'Choose the device', note: 'Screen, waterproofing, color and note-taking.', items: [
         { href: '/tech/which-kindle-to-buy', title: 'Which Kindle should you buy? Every 2026 model compared' },
+        { href: '/tech/kindle-on-a-budget', title: 'Kindle on a budget: the cheapest way to start' },
         { href: '/tech/kindle-scribe-accessories', title: 'Kindle Scribe accessories (2025 models)' },
         { href: '/books/reader-picks/best-gifts-for-book-lovers', title: 'Best gifts for book lovers' },
       ] },

@@ -2,6 +2,47 @@ import type { FaqPair } from '@/components/seo/FaqJsonLd'
 
 // Short answers and FAQs for pages close to page one in search (Dec 11, 2026 Search Console export).
 export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
+  '/books/lord-of-the-rings-vs-harry-potter': {
+    bestFor: 'Best for: deciding which big fantasy series to start first.',
+    faqs: [
+      { question: 'Should I read Harry Potter or The Lord of the Rings first?', answer: 'Start with Harry Potter if you want school life, friendships and a mystery each year. Start with The Lord of the Rings if you want a long journey through a world with deep history.' },
+      { question: 'Should I read The Hobbit before The Lord of the Rings?', answer: 'It helps but is not required. The Hobbit is shorter and lighter, so it is a good test of whether you enjoy Tolkien before starting The Fellowship of the Ring.' },
+      { question: 'How many books are in each series?', answer: 'The main Harry Potter series has seven novels. The Lord of the Rings is one story usually sold as three volumes: The Fellowship of the Ring, The Two Towers and The Return of the King.' },
+      { question: 'Is Harry Potter and the Sorcerer’s Stone the same as the Philosopher’s Stone?', answer: 'Yes. Sorcerer’s Stone is the US title and Philosopher’s Stone is the UK title of the same first book.' },
+    ],
+  },
+  '/wfh/fully-jarvis-vs-uplift-v2-standing-desk': {
+    bestFor: 'Best for: buyers choosing a new Jarvis or checking a used UPLIFT V2.',
+    faqs: [
+      { question: 'Is the Fully Jarvis or UPLIFT V2 better?', answer: 'For a new desk, a configured Jarvis is easier to judge because its current height ranges are published. UPLIFT now sells the V3, so a V2 is mostly a used purchase to check by its frame and controller labels.' },
+      { question: 'What height range does the Jarvis have?', answer: 'The Jarvis Bamboo configurator lists 2 Stage at 30 to 49.5 inches, 3 Stage at 25.75 to 51.25 inches and 3 Stage Low at 23 to 43.5 inches. Confirm the finished height of the top you pick.' },
+      { question: 'Is a used UPLIFT V2 worth buying?', answer: 'Only after you identify the exact frame and controller from its labels and check its condition. A seller saying it is the same as the new model does not confirm parts or range.' },
+    ],
+  },
+  '/home-kitchen/instant-pot-vs-ninja-foodi': {
+    bestFor: 'Best for: choosing a pressure cooker, after checking the Ninja recall.',
+    faqs: [
+      { question: 'Is the Ninja Foodi pressure cooker recalled?', answer: 'Ninja Foodi OP300-series pressure cookers are covered by a CPSC recall dated May 1, 2025 because the pressure lid can open during use. Owners should stop pressure cooking and contact SharkNinja for a free replacement lid.' },
+      { question: 'Should I buy an Instant Pot Duo or a Ninja Foodi?', answer: 'For pressure cooking, the Instant Pot Duo 6QT is the simpler choice. Consider a Foodi only once you know the exact model code and that it is not affected by the recall.' },
+      { question: 'Does the Instant Pot Duo air fry?', answer: 'The standard Duo does not. Some Foodi models combine pressure cooking with air crisping, so check the exact model if you want both.' },
+    ],
+  },
+  '/coffee/aeropress-original-vs-aeropress-premium': {
+    bestFor: 'Best for: deciding whether the glass-and-metal Premium is worth it.',
+    faqs: [
+      { question: 'Is the AeroPress Premium better than the Original?', answer: 'It is built from glass and metal instead of plastic, but it uses the same press-and-brew method. We have no test showing it makes better coffee.' },
+      { question: 'Which AeroPress is best for travel?', answer: 'The Original. It is plastic, light and easy to clean. The Premium uses borosilicate glass, so it needs more careful handling.' },
+      { question: 'Which AeroPress should I buy first?', answer: 'The Original is the usual first brewer: it is cheaper, simpler to clean and easy to take anywhere.' },
+    ],
+  },
+  '/coffee/baratza-virtuoso-plus-vs-fellow-ode-gen-2': {
+    bestFor: 'Best for: choosing between a hopper grinder and a single-dose grinder.',
+    faqs: [
+      { question: 'Is the Fellow Ode Gen 2 better than the Baratza Virtuoso+?', answer: 'They suit different routines. The Virtuoso+ uses a 300 g hopper and a timer for the same coffee every day. The Ode Gen 2 grinds a weighed dose each time, which suits people who switch beans.' },
+      { question: 'Can the Fellow Ode Gen 2 grind for espresso?', answer: 'No. Fellow says the Ode is not intended for espresso. For espresso, look at an espresso grinder such as the Baratza Encore ESP.' },
+      { question: 'What burrs do they use?', answer: 'The Virtuoso+ has 40 mm conical steel burrs. The Ode Gen 2 has 64 mm flat steel Gen 2 Brew Burrs.' },
+    ],
+  },
   '/books/best-leadership-books': {
     bestFor: 'Best for: managers who want one book to discuss with their team.',
     faqs: [
