@@ -23,6 +23,7 @@ export type SitemapEntry = {
 }
 
 export const techSlugs: { slug: string; date: string }[] = [
+  { slug: 'kindle-models-history', date: '2026-12-17' },
   { slug: 'is-the-kindle-paperwhite-worth-it', date: '2026-12-16' },
   { slug: 'kindle-on-a-budget', date: '2026-12-15' },
   { slug: 'kindle-scribe-accessories', date: '2026-12-14' },

@@ -191,6 +191,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
         { href: '/tech/which-kindle-to-buy', title: 'Which Kindle should you buy? Every 2026 model compared' },
         { href: '/tech/kindle-on-a-budget', title: 'Kindle on a budget: the cheapest way to start' },
         { href: '/tech/is-the-kindle-paperwhite-worth-it', title: 'Is the Kindle Paperwhite worth it?' },
+        { href: '/tech/kindle-models-history', title: 'Every Kindle model in order, 2007 to 2026' },
         { href: '/tech/kindle-scribe-accessories', title: 'Kindle Scribe accessories (2025 models)' },
         { href: '/books/reader-picks/best-gifts-for-book-lovers', title: 'Best gifts for book lovers' },
       ] },
