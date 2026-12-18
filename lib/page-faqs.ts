@@ -95,4 +95,33 @@ export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
       { question: 'Are classics better as audiobooks?', answer: 'For some readers, yes. A good narrator helps with older language. Audible and Kindle editions are linked under each pick.' },
     ],
   },
+  '/wfh/elgato-stream-deck-mk2-vs-logitech-mx-creative-console': {
+    bestFor: 'Best for: choosing between a 15-key button grid and Logitech’s keypad with a separate dialpad.',
+    faqs: [
+      { question: 'Is the MX Keypad the same as the MX Creative Console?', answer: 'No. The full MX Creative Console pairs a nine-key LCD keypad with a separate wireless dialpad. The standalone MX Keypad, announced September 8, 2026 at a $99.99 US launch price, has the keypad without the dialpad.' },
+      { question: 'How many keys does each one have?', answer: 'The Stream Deck MK.2 has 15 LCD keys. The Logitech keypad has nine, with paging controls, so you switch pages to reach more commands.' },
+      { question: 'Does Elgato make a Stream Deck with dials?', answer: 'Yes. Elgato lists the Stream Deck + with 8 keys, 4 dials and a touch strip, and the Stream Deck + XL with 36 keys and 6 dials. The MK.2 has buttons only.' },
+      { question: 'Which is better for streaming or for photo and video editing?', answer: 'For streaming scenes and audio actions, start with the Stream Deck MK.2 and check its plugins for your apps. For repeated adjustments with a dial, start with the full MX Creative Console.' },
+      { question: 'What software do they need?', answer: 'The Stream Deck uses Elgato’s Stream Deck app and its plugins. The Logitech devices use Logi Options+. Check that the actions you need are supported on your computer before you buy.' },
+    ],
+  },
+  '/wfh/secretlab-titan-evo-vs-ergotune-supreme': {
+    bestFor: 'Best for: choosing between a foam gaming-style chair and a mesh office-style chair.',
+    faqs: [
+      { question: 'Is the Secretlab TITAN Evo foam or mesh?', answer: 'Foam. TITAN Evo is an upholstered chair with cold-cure foam that Secretlab calls medium-firm. The ErgoTune Supreme uses a mesh seat and back.' },
+      { question: 'What size TITAN Evo should I get?', answer: 'Secretlab’s size guide lists Small up to 169 cm (about 5 ft 6 in), Regular from 170 to 189 cm (about 5 ft 7 in to 6 ft 2 in) and XL from 181 to 205 cm (about 5 ft 11 in to 6 ft 9 in), with weight limits for each.' },
+      { question: 'Is the TITAN Evo Lite the same chair?', answer: 'No. TITAN Evo Lite is a separately named chair. Check that the listing says TITAN Evo and the size you picked.' },
+      { question: 'Can I buy the ErgoTune Supreme in the US?', answer: 'The Supreme page we reviewed is a regional store priced in Singapore dollars. Confirm delivery, returns and warranty service for your country with ErgoTune before you order.' },
+    ],
+  },
+  '/books/agatha-christie-vs-arthur-conan-doyle': {
+    bestFor: 'Best for: deciding whether to start with Poirot or with Sherlock Holmes.',
+    faqs: [
+      { question: 'Who came first, Sherlock Holmes or Hercule Poirot?', answer: 'Sherlock Holmes. He first appeared in A Study in Scarlet in 1887. Poirot first appeared in The Mysterious Affair at Styles in 1920.' },
+      { question: 'Should I read Christie or Doyle first?', answer: 'Read Christie first if you want one novel built around suspects and a final reveal. Read Doyle first if you want short cases you can finish in one sitting.' },
+      { question: 'Which Poirot book should I start with?', answer: 'The Mysterious Affair at Styles is Poirot’s first case and a good start. Save The Murder of Roger Ackroyd until you can read it without spoilers.' },
+      { question: 'Which Sherlock Holmes book should I read first?', answer: 'Start with The Adventures of Sherlock Holmes for twelve short cases. Pick The Hound of the Baskervilles if you want a full-length Holmes novel.' },
+      { question: 'How many Sherlock Holmes stories are there?', answer: 'Doyle wrote four Holmes novels and 56 short stories.' },
+    ],
+  },
 }

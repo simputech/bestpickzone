@@ -65,7 +65,7 @@ export const SEO_TITLES: Record<string, string> = {
   '/wfh/elgato-stream-deck-mk2-vs-logitech-mx-creative-console': "MX Keypad vs. Stream Deck MK.2 vs. MX Creative Console",
   '/wfh/ergotron-lx-vs-amazon-basics-monitor-arm': 'Ergotron LX vs Amazon Basics Monitor Arm',
   '/wfh/fully-jarvis-vs-uplift-v2-standing-desk': 'Fully Jarvis vs. Uplift V2 Standing Desk (2026)',
-  '/wfh/secretlab-titan-evo-vs-ergotune-supreme': 'Secretlab Titan Evo vs. Ergotune Supreme',
+  '/wfh/secretlab-titan-evo-vs-ergotune-supreme': 'Secretlab Titan Evo vs. ErgoTune Supreme: Foam or Mesh?',
   '/wfh/standing-desk-setup-for-dual-monitor-ultrawide-workflow': 'Standing Desk Setup for Dual & Ultrawide Monitors',
 }
 

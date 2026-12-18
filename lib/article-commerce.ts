@@ -219,6 +219,9 @@ export const articleCommerce: Record<string, ArticleCommerce> = {
     { query: 'Elgato Stream Deck MK.2 15 keys', label: 'Elgato Stream Deck MK.2', asin: 'B09738CV2G', brand: 'Elgato', expectedTitle: 'Elgato Stream Deck MK 2', note: 'The 15-key MK.2, not the Mini, XL or dial-equipped Stream Deck +.' },
     { query: 'Logitech MX Creative Console', label: 'Logitech MX Creative Console', asin: 'B0D5FRQXWZ', allowAccessory: true, requiredTitleTerms: ['MX Creative Console'], brand: 'Logitech', expectedTitle: 'Logitech MX Creative Console', note: 'The full keypad-and-dial-console package, not the standalone MX Keypad.' },
   ] },
+  '/wfh/secretlab-titan-evo-vs-ergotune-supreme': { batch: 1, partnerTag: 'althcu-20', products: [
+    { query: 'Secretlab TITAN Evo gaming chair', label: 'Secretlab TITAN Evo', brand: 'Secretlab', expectedTitle: 'Secretlab TITAN Evo', requiredTitleTerms: ['TITAN Evo'], forbiddenTitleTerms: ['Lite'], note: 'Match the size (Small, Regular or XL) and upholstery to the size guide above. TITAN Evo Lite is a different chair.' },
+  ] },
   '/coffee/best-espresso-grinders-gaggia-classic-pro': { batch: 1, products: [
     { query: 'Baratza Encore ESP coffee grinder', label: 'Baratza Encore ESP', asin: 'B0BW272XCV', brand: 'Baratza', expectedTitle: 'Baratza Encore ESP', forbiddenTitleTerms: ['Pro'], note: 'Choose the ESP model for the espresso-focused adjustment range, not the standard Encore.' },
     { query: '1Zpresso J-Ultra manual coffee grinder', label: '1Zpresso J-Ultra', brand: '1Zpresso', expectedTitle: '1Zpresso J Ultra', note: 'A manual option for readers comfortable grinding each espresso dose by hand.' },
