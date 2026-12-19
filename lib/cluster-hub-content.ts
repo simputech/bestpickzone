@@ -45,6 +45,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
       related: [
         { href: '/coffee', title: 'All coffee guides', description: 'Filter, pour-over, French press and batch coffee guides, plus grinder and kettle comparisons.' },
         { href: '/coffee/best-espresso-machine-under-200', title: 'Espresso on a budget', description: 'What works under $200 and what you give up.' },
+        { href: '/home-kitchen/best-coffee-makers-under-100', title: 'Drip coffee makers around $100', description: 'Not ready for espresso? A carafe brewer or a pot-plus-pod machine.' },
         { href: '/coffee/best-coffee-beans-for-espresso', title: 'Best coffee beans for espresso', description: 'Easy blends to start with and how to read the roast date.' },
         { href: '/coffee/is-the-breville-bambino-plus-worth-it', title: 'Is the Bambino Plus worth it?', description: 'Who should buy it and who should not.' },
         { href: '/coffee/best-gifts-for-coffee-lovers', title: 'Gifts for coffee lovers', description: 'Gift ideas sorted by how the person already brews.' },

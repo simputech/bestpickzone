@@ -124,4 +124,14 @@ export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
       { question: 'How many Sherlock Holmes stories are there?', answer: 'Doyle wrote four Holmes novels and 56 short stories.' },
     ],
   },
+  '/home-kitchen/best-coffee-makers-under-100': {
+    bestFor: 'Best for: choosing a drip coffee maker for a shared pot, or for pots plus single cups, around $100.',
+    faqs: [
+      { question: 'Should I get a carafe coffee maker or one that also takes pods?', answer: 'Get a carafe machine like the Cuisinart DCC-3200NAS if your household drinks the same pot. Get a pot-plus-single-serve machine like the FlexBrew Trio 49902 if people regularly want different coffee or leave at different times.' },
+      { question: 'Can the FlexBrew Trio use ground coffee in single-serve mode?', answer: 'Yes. Hamilton Beach includes a pod holder and a single-serve grounds basket, so you can use compatible pods or your own ground coffee.' },
+      { question: 'Can I brew a small pot in the Cuisinart DCC-3200NAS?', answer: 'Yes. It has a 1 to 4 cup setting for smaller carafe batches, plus regular and bold strength and 24-hour programming.' },
+      { question: 'Is a 14-cup coffee maker too big for one person?', answer: 'Not if it has a small-batch setting, but the cup marks use a small coffee-cup measure, not a mug. Measure what you actually drink before picking a size.' },
+      { question: 'How do I keep a drip coffee maker clean?', answer: 'Follow the cleaning section of your model’s manual. Rinse the carafe, filter basket and any pod or grounds holder after use, and descale when the manual says to.' },
+    ],
+  },
 }
