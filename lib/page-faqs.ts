@@ -5,7 +5,7 @@ export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
   '/books/ap-calculus-prep-books-barrons-vs-princeton-review': {
     bestFor: "Best for: AP Calculus AB or BC students choosing one review book.",
     faqs: [
-      { question: "Which AP Calculus prep book is best?", answer: "Barron's AP Calculus Premium 2027 for BC students or anyone who wants twelve practice tests. Princeton Review AP Calculus AB Premium Prep, 13th Edition for AB students who want a shorter, strategy-led book." },
+      { question: "Which AP Calculus prep book is best?", answer: "Barron's AP Calculus Premium 2027 for BC students or anyone who wants twelve practice tests. Princeton Review AP Calculus AB Premium Prep, 13th Edition for AB students who want a strategy-led book." },
       { question: "Does Barron's AP Calculus cover both AB and BC?", answer: "Yes. The 2027 edition has six AB-style and six BC-style full-length tests, half in the book and half online." },
       { question: "Which Princeton Review AP Calculus edition is for the 2027 exam?", answer: "The 13th Edition of AP Calculus AB Premium Prep, published August 4, 2026. The 14th Edition is listed for August 3, 2027, for the 2028 exam." },
       { question: "Is the AP Calculus exam digital?", answer: "It is hybrid: multiple choice is answered in the Bluebook app and free-response answers are handwritten, so practise writing out full solutions on paper." },
@@ -50,7 +50,7 @@ export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
   '/books/best-ap-prep-books': {
     bestFor: "Best for: students taking one or more AP exams in May 2027.",
     faqs: [
-      { question: "Is Princeton Review or Barron's better for AP exams?", answer: "Princeton Review is shorter and strategy-led; Barron's is more detailed and often harder. Barron's suits students aiming for a 5; Princeton Review suits students who want an efficient review." },
+      { question: "Is Princeton Review or Barron's better for AP exams?", answer: "Princeton Review is strategy-led; Barron's is more detailed and often harder. Barron's suits students aiming for a 5; Princeton Review suits students who want an efficient review." },
       { question: "Which AP prep book edition is for May 2027?", answer: "Barron's 2027 editions and Princeton Review editions published in August 2026, such as AP Biology Premium Prep, 29th Edition." },
       { question: "Are AP prep books worth it?", answer: "They are worth it for a full review and extra practice tests. AP Classroom and past free-response questions on AP Central are free, so use those too." },
       { question: "Can I use last year's AP prep book?", answer: "Usually, yes, if the course has not changed. AP Psychology is the exception: use a book from 2025 or later." },
