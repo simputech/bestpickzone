@@ -2,6 +2,69 @@ import type { FaqPair } from '@/components/seo/FaqJsonLd'
 
 // Short answers and FAQs for pages close to page one in search (Dec 11, 2026 Search Console export).
 export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
+  '/books/best-digital-sat-prep-books': {
+    bestFor: "Best for: students who want one SAT book to work through from start to finish.",
+    faqs: [
+      { question: "What is the best SAT prep book for 2027?", answer: "Princeton Review SAT Premium Prep 2027 is the best all-round pick, with six full-length tests (three in the book, three section-adaptive online), full content review and study plans. Barron's SAT Study Guide Premium 2027 suits students aiming for 1400 or higher." },
+      { question: "Are older SAT prep books still useful?", answer: "Only books written for the Digital SAT, from 2023 on. Books for the paper SAT have longer reading passages, no adaptive modules and an older calculator policy, so they practise the wrong test." },
+      { question: "Do I need a book if Bluebook practice tests are free?", answer: "Not always. The free Bluebook tests and Khan Academy are enough for some students. A book helps when you need lessons on topics you miss, more questions of one type, or a study plan." },
+      { question: "When does the 2028 edition of Princeton Review SAT Premium Prep come out?", answer: "Penguin Random House lists the 2028 paperback for May 4, 2027. The 2027 edition is the current one for test dates through spring 2027." },
+    ],
+  },
+  '/books/princeton-review-sat-premium-prep-vs-sat-prep-2027': {
+    bestFor: "Best for: families deciding between the two 2027 Princeton Review SAT books.",
+    faqs: [
+      { question: "What is the difference between Princeton Review SAT Premium Prep and SAT Prep?", answer: "Premium Prep 2027 has six full-length tests, video lessons, 250 online flashcards, study plans and admissions extras, and lists at $37.99. SAT Prep 2027 has four tests and the same lessons for $24.99." },
+      { question: "Is Princeton Review SAT Premium Prep worth the extra money?", answer: "It is if you will use the extra practice tests and the study plans. If you plan to take the free Bluebook tests from the College Board, the regular edition covers the lessons for less." },
+      { question: "Are the Princeton Review practice tests adaptive?", answer: "The online tests are. Premium Prep 2027 has three section-adaptive online tests and SAT Prep 2027 has two adaptive online tests. The tests printed in the book are paper versions." },
+      { question: "Is the 2027 edition for the Digital SAT?", answer: "Yes. Both 2027 editions cover the digital question types, the two-module format and the on-screen calculator." },
+    ],
+  },
+  '/books/official-digital-sat-study-guide-worth-it': {
+    bestFor: "Best for: students who want the College Board's official tests on paper.",
+    faqs: [
+      { question: "Is the Official Digital SAT Study Guide worth it?", answer: "It is worth it if you want the four official practice tests on paper. As a main study book it is thin on teaching, and the same tests are free in the Bluebook app." },
+      { question: "Are the tests in the Official Digital SAT Study Guide free online?", answer: "Yes. Barnes & Noble's listing says the book's practice tests are also available in Bluebook at no charge." },
+      { question: "Is there a 2026 or 2027 edition of the Official Digital SAT Study Guide?", answer: "The current College Board guide is the 2023 edition, written for the Digital SAT. Other publishers reprint yearly, but the College Board has not." },
+      { question: "What should I buy instead of the Official SAT Study Guide?", answer: "For lessons plus practice, Princeton Review SAT Premium Prep 2027 or SAT Prep 2027. For hard drills, Barron's SAT Study Guide Premium 2027." },
+    ],
+  },
+  '/books/best-psat-prep-books': {
+    bestFor: "Best for: juniors who could qualify for National Merit.",
+    faqs: [
+      { question: "What is the best PSAT prep book?", answer: "Barron's PSAT/NMSQT Premium Study Guide 2027 is the best pick for National Merit hopefuls. Princeton Review PSAT/NMSQT Prep is the gentler guide; its 2027 paperback comes out January 19, 2027." },
+      { question: "Can I use an SAT prep book for the PSAT?", answer: "Yes. The PSAT/NMSQT and SAT share the same digital format and question types. An SAT book covers everything on the PSAT and stays useful after it." },
+      { question: "Does the PSAT count for National Merit as a sophomore?", answer: "No. National Merit uses the PSAT/NMSQT taken in the junior year. Sophomore scores are practice." },
+      { question: "When should I start studying for the PSAT?", answer: "The summer before junior year gives most students enough time before the October test." },
+    ],
+  },
+  '/books/best-act-prep-books-enhanced-act': {
+    bestFor: "Best for: students taking the shorter Enhanced ACT in 2026 or 2027.",
+    faqs: [
+      { question: "What is the best ACT prep book for the Enhanced ACT?", answer: "The Official ACT Prep Guide 2026-2027 for real practice tests, paired with Princeton Review Enhanced ACT Prep 2027 or Premium Prep 2027 for lessons and strategy." },
+      { question: "Can I use an old ACT prep book?", answer: "Not for timing. Books written before the Enhanced ACT practise a longer test with required Science. Use a 2026-2027 or 2027 edition." },
+      { question: "Is Science still on the ACT?", answer: "Science is optional on the Enhanced ACT, like Writing, and is not part of the composite score. Some colleges may still ask for it, so check the schools on your list." },
+      { question: "How many practice tests are in the Official ACT Prep Guide 2026-2027?", answer: "Four full-length tests, each with the optional writing test, according to ACT and Barnes & Noble." },
+    ],
+  },
+  '/books/princeton-review-enhanced-act-prep-vs-premium-2027': {
+    bestFor: "Best for: families choosing between the two 2027 Princeton Review ACT books.",
+    faqs: [
+      { question: "What is the difference between Princeton Review Enhanced ACT Prep and Premium Prep?", answer: "Premium Prep 2027 has seven full-length tests, video tutorials, study plans and admissions extras for $37.99 list. Enhanced ACT Prep 2027 has five tests and the same lessons for $24.99." },
+      { question: "Is Princeton Review ACT Premium Prep worth it?", answer: "It is if you will use seven practice tests. If you are also buying the Official ACT Prep Guide, the regular edition plus the official tests gives you plenty of practice." },
+      { question: "Are the 2027 Princeton Review ACT books for the Enhanced ACT?", answer: "Yes. Penguin Random House describes both as updated for the shorter Enhanced ACT, with review for the optional Science section." },
+      { question: "When did the 2027 Princeton Review ACT books come out?", answer: "Both paperbacks were published December 1, 2026." },
+    ],
+  },
+  '/books/best-isee-and-ssat-prep-books': {
+    bestFor: "Best for: families preparing a child for a private school entrance test.",
+    faqs: [
+      { question: "What is the best ISEE prep book?", answer: "Princeton Review ISEE Prep, 2nd Edition (June 2026). It covers the Lower, Middle and Upper Levels with three full-length tests and more than 700 drill questions." },
+      { question: "What is the best SSAT prep book?", answer: "For the Upper Level, 1,000 Practice Questions for the Upper Level SSAT and ISEE has an SSAT test in the book and another online, and Ivy Global's SSAT practice test books add more full tests." },
+      { question: "Is the ISEE or SSAT harder?", answer: "Neither is harder overall, but they differ. The ISEE has sentence completion and quantitative comparison questions; the SSAT has analogies and a different scoring scale. Ask each school which test it accepts." },
+      { question: "When should my child start preparing for the ISEE or SSAT?", answer: "The summer before a fall or winter test date leaves time for lessons and two or three timed practice tests." },
+    ],
+  },
   '/books/lord-of-the-rings-vs-harry-potter': {
     bestFor: 'Best for: deciding which big fantasy series to start first.',
     faqs: [
