@@ -1,0 +1,8 @@
+{
+  "updated": "2026-12-20",
+  "note": "Daily picks per category. Each pick needs a source checked that day and an expires date (the next day). No prices: Amazon prices may only be shown with Amazon's own data.",
+  "picks": {
+    "amazon-grocery-deals": [],
+    "baby-supply-deals": []
+  }
+}

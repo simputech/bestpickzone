@@ -10,7 +10,7 @@ type NavItem = {
 }
 
 const navItems: NavItem[] = [
-  { href: '/deal-agent', label: 'Deal Agent' },
+  { href: '/daily-deals', label: 'Daily Deals' },
   {
     label: 'Books',
     children: [
@@ -30,6 +30,7 @@ const navItems: NavItem[] = [
   {
     label: 'More',
     children: [
+      { href: '/deal-agent', label: 'Deal Agent' },
       { href: '/deals', label: 'Find a product' },
       { href: '/deal-alerts', label: 'Watchlist & Alerts' },
       { href: '/amazon-offers', label: 'Amazon Memberships' },

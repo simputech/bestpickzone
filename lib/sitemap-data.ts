@@ -1,3 +1,4 @@
+import { dealsUpdated, liveDealCategories } from '@/lib/daily-deals'
 import legacyRedirects from './legacy-redirects.json'
 import noindexPaths from './noindex-paths.json'
 import { getSpanishSitemapEntries } from './spanish-site-data'
@@ -107,6 +108,9 @@ export const standaloneBookPages: SitemapEntry[] = [
 ]
 
 export const mainPages: SitemapEntry[] = [
+  // Daily deals: each category joins the sitemap on its launch day; lastmod follows the daily picks update.
+  { url: `${baseUrl}/daily-deals`, lastModified: dealsUpdated, changeFrequency: 'daily', priority: 0.85 },
+  ...liveDealCategories().map(c => ({ url: `${baseUrl}/daily-deals/${c.slug}`, lastModified: dealsUpdated, changeFrequency: 'daily' as const, priority: 0.85 })),
   ...["/deals", "/deal-agent", "/deal-alerts", ...categories.map(g => `/deals/${g.slug}`)].map(path => ({url: `${baseUrl}${path}`, lastModified: path === "/deal-alerts" ? "2026-10-06" : "2026-10-13", changeFrequency: "weekly" as const, priority: 0.85})),
   ...['', ...bountyArticles.map(a => a.slug), bountyVideoSlug].map(slug => ({url: `${baseUrl}/amazon-offers${slug ? '/' + slug : ''}`, lastModified: bountyUpdatedDate, changeFrequency: 'monthly' as const, priority: slug ? 0.8 : 0.9})),
   { url: `${baseUrl}/privacy`, lastModified: '2026-10-02', changeFrequency: 'yearly', priority: 0.3 },
