@@ -67,6 +67,8 @@ const VERIFIED_ASINS: Record<string, string> = {
   "darkfever karen marie moning": "0593975936",
   "deep work cal newport": "1455586692",
   "delonghi la specialista ec9335m espresso machine": "B07QMWZ6PT",
+  "delonghi magnifica evo lattecrema ecam29084sb": "B0B38KRTV6",
+  "delonghi rivelia exam44055b automatic espresso machine": "B0F1GMCQPB",
   "diary of a wimpy kid jeff kinney": "1419741853",
   "dog man dav pilkey": "B01B3DBA4C",
   "dopesick beth macy": "0316551244",
