@@ -222,6 +222,10 @@ export const articleCommerce: Record<string, ArticleCommerce> = {
   '/wfh/secretlab-titan-evo-vs-ergotune-supreme': { batch: 1, partnerTag: 'althcu-20', products: [
     { query: 'Secretlab TITAN Evo gaming chair', label: 'Secretlab TITAN Evo', brand: 'Secretlab', expectedTitle: 'Secretlab TITAN Evo', requiredTitleTerms: ['TITAN Evo'], forbiddenTitleTerms: ['Lite'], note: 'Match the size (Small, Regular or XL) and upholstery to the size guide above. TITAN Evo Lite is a different chair.' },
   ] },
+  '/coffee/delonghi-rivelia-vs-magnifica-evo': { batch: 1, partnerTag: 'althcu-20', products: [
+    { query: "De'Longhi Rivelia EXAM44055B automatic espresso machine", label: "De'Longhi Rivelia", brand: "De'Longhi", expectedTitle: "De'Longhi Rivelia", requiredTitleTerms: ['Rivelia'], accessoryOnlyTitleTerms: ['Upgrade Set', 'LatteCrema Cool'], note: 'The machine with two bean hoppers, not the separate LatteCrema Cool upgrade set.' },
+    { query: "De'Longhi Magnifica Evo LatteCrema ECAM29084SB", label: "De'Longhi Magnifica Evo with LatteCrema", brand: "De'Longhi", expectedTitle: "De'Longhi Magnifica Evo", requiredTitleTerms: ['Magnifica Evo'], forbiddenTitleTerms: ['Next', 'ECAM29043'], note: 'The LatteCrema version with automatic milk, not the manual-wand Evo.' },
+  ] },
   '/coffee/best-espresso-grinders-gaggia-classic-pro': { batch: 1, products: [
     { query: 'Baratza Encore ESP coffee grinder', label: 'Baratza Encore ESP', asin: 'B0BW272XCV', brand: 'Baratza', expectedTitle: 'Baratza Encore ESP', forbiddenTitleTerms: ['Pro'], note: 'Choose the ESP model for the espresso-focused adjustment range, not the standard Encore.' },
     { query: '1Zpresso J-Ultra manual coffee grinder', label: '1Zpresso J-Ultra', brand: '1Zpresso', expectedTitle: '1Zpresso J Ultra', note: 'A manual option for readers comfortable grinding each espresso dose by hand.' },

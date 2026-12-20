@@ -25,7 +25,7 @@ export const metadata: Metadata = withSeo(withArticleMetadataDefaults({
   },
 }, {
   publishedTime: '2026-06-13T00:00:00Z',
-  modifiedTime: '2026-06-26T00:00:00Z',
+  modifiedTime: '2026-12-20T00:00:00Z',
   category: 'authors' }), "/books/authors/best-alex-michaelides-books")
 
 const breadcrumbItems = [
@@ -113,7 +113,10 @@ const quickAnswers = [
   },
 ]
 
+const productAsins: Record<string, string> = { 'The Silent Patient': '1250301696', 'The Fury': '125075898X' }
+
 function getAmazonSearchUrl(title: string, author: string) {
+  if (productAsins[title]) return `https://www.amazon.com/dp/${productAsins[title]}?tag=althcu-20`
   const query = encodeURIComponent(`${title} ${author}`)
   return `https://www.amazon.com/s?k=${query}&tag=althcu-20`
 }
@@ -138,6 +141,16 @@ const faqs = [
 ]
 
 const relatedGuides = [
+  {
+    href: '/books/best-psychological-thrillers',
+    title: 'Best Psychological Thrillers',
+    text: 'Compare The Silent Patient with Gone Girl, Verity and other twist-driven thrillers by the kind of suspense each one builds.',
+  },
+  {
+    href: '/books/books-like-the-housemaid',
+    title: 'Books Like The Housemaid',
+    text: 'More fast, twisty domestic thrillers for readers who finished Michaelides and want the next one.',
+  },
   {
     href: '/books/authors/best-gillian-flynn-books',
     title: 'Gillian Flynn Books Ranked',
@@ -299,6 +312,7 @@ export default function BestAlexMichaelidesBooksPage() {
           <div className="grid gap-4 md:grid-cols-2">
             <OrganicPilotProductCard query="The Silent Patient Alex Michaelides" label="The Silent Patient" asin="1250301696" author="Alex Michaelides" />
             <OrganicPilotProductCard query="The Fury Alex Michaelides" label="The Fury" asin="125075898X" author="Alex Michaelides" />
+            <OrganicPilotProductCard query="The Maidens Alex Michaelides" label="The Maidens" author="Alex Michaelides" />
           </div>
         </section>
 
@@ -320,7 +334,7 @@ export default function BestAlexMichaelidesBooksPage() {
                 rel="noopener noreferrer sponsored"
                 className="mt-4 inline-flex items-center text-sm font-bold text-amber-700 transition-colors hover:text-amber-800"
               >
-                Click here to find on Amazon
+                {productAsins[item.answer] ? 'Check price on Amazon' : 'Search on Amazon'}
               </Link>
             </div>
           ))}

@@ -56,6 +56,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
         { href: '/coffee/breville-bambino-vs-bambino-plus', title: 'Breville Bambino vs Bambino Plus' },
         { href: '/coffee/breville-bambino-plus-vs-gaggia-classic-pro', title: 'Breville Bambino Plus vs Gaggia Classic Pro E24' },
         { href: '/coffee/breville-barista-express-vs-delonghi-la-specialista', title: "Breville Barista Express vs De'Longhi La Specialista" },
+        { href: '/coffee/delonghi-rivelia-vs-magnifica-evo', title: "De'Longhi Rivelia vs Magnifica Evo" },
         { href: '/coffee/best-used-breville-espresso-machines-ebay', title: 'Used Breville espresso machines: what to check' },
       ] },
       { id: 'grinders', title: 'Choose the grinder', note: 'Match grind range and dosing to your machine.', items: [
