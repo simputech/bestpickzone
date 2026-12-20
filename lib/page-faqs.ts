@@ -2,6 +2,51 @@ import type { FaqPair } from '@/components/seo/FaqJsonLd'
 
 // Short answers and FAQs for pages close to page one in search (Dec 11, 2026 Search Console export).
 export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
+  '/books/ap-human-geography-prep-books-barrons-vs-princeton-review': {
+    bestFor: "Best for: AP Human Geography students choosing one review book.",
+    faqs: [
+      { question: "What is the best AP Human Geography prep book?", answer: "Princeton Review AP Human Geography Premium Prep, 18th Edition for a focused review, or Barron's AP Human Geography Premium 2027 for more detail. Both have six practice tests." },
+      { question: "Which APHG edition is for the May 2027 exam?", answer: "Princeton Review's 18th Edition (August 4, 2026) and Barron's AP Human Geography Premium 2027." },
+      { question: "Is AP Human Geography hard?", answer: "It is often taken as a first AP course. Most of the work is learning the models and vocabulary and applying them to examples." },
+      { question: "How many practice tests are in Princeton Review AP Human Geography Premium Prep?", answer: "Six: two in the book and four online." },
+    ],
+  },
+  '/books/ap-english-literature-prep-books-barrons-vs-princeton-review': {
+    bestFor: "Best for: AP English Literature students who want more essay practice.",
+    faqs: [
+      { question: "What is the best AP English Literature prep book?", answer: "Barron's AP English Literature and Composition Premium 2027 for eight practice tests, or Princeton Review AP English Literature and Composition Premium Prep, 27th Edition for a shorter review with six." },
+      { question: "What essays are on the AP English Literature exam?", answer: "Three: poetry analysis, prose fiction analysis and a literary argument about a work you choose." },
+      { question: "Which books should I prepare for the AP Lit open question?", answer: "Choose two or three novels or plays of literary merit that you know well, often ones read in class, so you can adapt one to any prompt." },
+      { question: "Is AP Lit or AP Lang harder?", answer: "They test different skills. AP Lit focuses on fiction and poetry; AP Lang focuses on nonfiction and argument." },
+    ],
+  },
+  '/books/ap-world-history-prep-books-barrons-vs-princeton-review': {
+    bestFor: "Best for: AP World History students who want one review book before May.",
+    faqs: [
+      { question: "What is the best AP World History prep book?", answer: "Princeton Review AP World History: Modern Premium Prep, 8th Edition for six practice tests, or Barron's AP World History: Modern Premium 2027 for fuller content review." },
+      { question: "What period does AP World History: Modern cover?", answer: "From about 1200 CE to the present." },
+      { question: "How many practice tests are in Barron's AP World History Premium 2027?", answer: "Five, according to the title, split between the book and online practice." },
+      { question: "Which edition is for the May 2027 exam?", answer: "Princeton Review's 8th Edition (August 4, 2026) and Barron's 2027 edition. Princeton Review's 9th Edition is listed for August 2027." },
+    ],
+  },
+  '/books/ap-statistics-prep-books-barrons-vs-princeton-review': {
+    bestFor: "Best for: AP Statistics students who want lots of practice tests.",
+    faqs: [
+      { question: "What is the best AP Statistics prep book?", answer: "Barron's AP Statistics Premium 2027 for nine practice tests, or Princeton Review AP Statistics Premium Prep, 22nd Edition for a strategy-led review with five." },
+      { question: "Which AP Statistics edition is for May 2027?", answer: "Princeton Review's 22nd Edition (September 8, 2026) and Barron's AP Statistics Premium 2027." },
+      { question: "Is AP Statistics hard?", answer: "It uses less algebra than calculus but asks you to explain results in words, which many students find harder than the math." },
+      { question: "Can I use a calculator on AP Statistics?", answer: "Yes, a graphing calculator is allowed. Check the College Board's approved calculator list before the exam." },
+    ],
+  },
+  '/books/ap-us-government-prep-books-barrons-vs-princeton-review': {
+    bestFor: "Best for: AP U.S. Government students choosing one review book.",
+    faqs: [
+      { question: "What is the best AP Gov prep book?", answer: "Princeton Review AP U.S. Government and Politics Premium Prep, 25th Edition for a concise review, or Barron's AP U.S. Government and Politics Premium 2027 for more depth. Both have six practice tests." },
+      { question: "Which AP Gov edition is for the May 2027 exam?", answer: "Princeton Review's 25th Edition (August 4, 2026) and Barron's 2027 edition. Princeton Review's 26th Edition is listed for August 2027." },
+      { question: "Do I need to memorize Supreme Court cases for AP Gov?", answer: "Yes. The course has a list of required cases and foundational documents, and free-response questions ask you to use them." },
+      { question: "How many practice tests are in Princeton Review AP Gov Premium Prep?", answer: "Six: three in the book and three online." },
+    ],
+  },
   '/books/ap-calculus-prep-books-barrons-vs-princeton-review': {
     bestFor: "Best for: AP Calculus AB or BC students choosing one review book.",
     faqs: [

@@ -84,7 +84,7 @@ const readingPaths = [
   { href: '/books/authors/best-patrick-radden-keefe-books', label: 'Patrick Radden Keefe: where to start', text: 'Choose an investigation by subject, from Northern Ireland to the Sackler family.' },
   { href: '/books/books-like-dune-hard-sci-fi', label: 'What to read after Dune', text: 'Find another science-fiction novel with political tension, ambitious ideas, or a large-scale setting.' },
   { href: '/books/reader-picks/best-books-like-da-vinci-code', label: 'Books like The Da Vinci Code', text: 'Follow historical clues, secret societies, and fast-moving puzzle plots.' },
-  { href: '/books/best-ap-prep-books', label: 'Best AP prep books for 2027', text: "Barron's or Princeton Review for Calculus, APUSH, Biology, Psychology and English Language." },
+  { href: '/books/best-ap-prep-books', label: 'Best AP prep books for 2027', text: "Barron's or Princeton Review for 10 AP subjects, from Calculus to Statistics and Gov." },
   { href: '/books/best-digital-sat-prep-books', label: 'Best Digital SAT prep books', text: 'Pick a 2027 SAT book by starting score, plus PSAT, ACT, ISEE and SSAT guides.' },
 ] as const;
 
