@@ -2,6 +2,60 @@ import type { FaqPair } from '@/components/seo/FaqJsonLd'
 
 // Short answers and FAQs for pages close to page one in search (Dec 11, 2026 Search Console export).
 export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
+  '/books/ap-calculus-prep-books-barrons-vs-princeton-review': {
+    bestFor: "Best for: AP Calculus AB or BC students choosing one review book.",
+    faqs: [
+      { question: "Which AP Calculus prep book is best?", answer: "Barron's AP Calculus Premium 2027 for BC students or anyone who wants twelve practice tests. Princeton Review AP Calculus AB Premium Prep, 13th Edition for AB students who want a shorter, strategy-led book." },
+      { question: "Does Barron's AP Calculus cover both AB and BC?", answer: "Yes. The 2027 edition has six AB-style and six BC-style full-length tests, half in the book and half online." },
+      { question: "Which Princeton Review AP Calculus edition is for the 2027 exam?", answer: "The 13th Edition of AP Calculus AB Premium Prep, published August 4, 2026. The 14th Edition is listed for August 3, 2027, for the 2028 exam." },
+      { question: "Is the AP Calculus exam digital?", answer: "It is hybrid: multiple choice is answered in the Bluebook app and free-response answers are handwritten, so practise writing out full solutions on paper." },
+    ],
+  },
+  '/books/apush-prep-books-barrons-vs-princeton-review': {
+    bestFor: "Best for: APUSH students who want one review book before May.",
+    faqs: [
+      { question: "What is the best APUSH prep book for 2027?", answer: "Princeton Review AP U.S. History Premium Prep, 26th Edition for its six practice tests, or Barron's AP U.S. History Premium 2027 for more detailed content review." },
+      { question: "How many practice tests are in Barron's AP U.S. History Premium 2027?", answer: "Five: two in the book and three online." },
+      { question: "Do I need a prep book for APUSH?", answer: "Not always. AP Classroom and past free-response questions on AP Central are free. A book helps when you need a full content review or more full-length practice tests." },
+      { question: "When should I start studying for the APUSH exam?", answer: "Start reviewing in early spring so you can take two or three full practice tests and several timed essays before the May exam." },
+    ],
+  },
+  '/books/ap-biology-prep-books-barrons-vs-princeton-review': {
+    bestFor: "Best for: AP Biology students choosing a review book for May 2027.",
+    faqs: [
+      { question: "What is the best AP Biology prep book?", answer: "Princeton Review AP Biology Premium Prep, 29th Edition for a concise review, or Barron's AP Biology Premium 2027 for more depth. Both have six practice tests." },
+      { question: "Which edition is for the May 2027 AP Biology exam?", answer: "Princeton Review's 29th Edition (August 4, 2026) and Barron's AP Biology Premium 2027. Princeton Review's 30th Edition is listed for August 3, 2027." },
+      { question: "Is Barron's or Princeton Review harder for AP Biology?", answer: "Barron's is usually the more detailed and demanding of the two. Princeton Review focuses on what is most often tested." },
+      { question: "Can I pass AP Biology with just a prep book?", answer: "A book is a review, not a replacement for the course. Use it with AP Classroom and your class notes." },
+    ],
+  },
+  '/books/ap-psychology-prep-books-barrons-vs-princeton-review': {
+    bestFor: "Best for: AP Psychology students taking the revised exam in May 2027.",
+    faqs: [
+      { question: "What is the best AP Psychology prep book for 2027?", answer: "Princeton Review AP Psychology Premium Prep, 24th Edition for five practice tests, or Barron's AP Psychology Premium 2027 for a fuller review aligned with the latest course framework." },
+      { question: "Can I use an old AP Psychology prep book?", answer: "Not a book from before 2025. The course and exam changed for the 2024-25 school year, including the free-response questions." },
+      { question: "How many practice tests are in Barron's AP Psychology Premium 2027?", answer: "Four: three in the book and one online." },
+      { question: "Is the AP Psychology exam digital?", answer: "Yes. Princeton Review describes the 24th Edition as preparing you for the digital AP Psychology exam, taken in the Bluebook app." },
+    ],
+  },
+  '/books/ap-english-language-prep-books-barrons-vs-princeton-review': {
+    bestFor: "Best for: AP English Language students who want to raise their essay scores.",
+    faqs: [
+      { question: "What is the best AP English Language prep book?", answer: "Princeton Review AP English Language and Composition Premium Prep, 21st Edition for a concise review, or Barron's AP English Language and Composition Premium 2027 for more passages and sample essays. Both have eight tests." },
+      { question: "How many practice tests are in Princeton Review AP English Language Premium Prep?", answer: "Eight: four in the book and four online." },
+      { question: "What essays are on the AP English Language exam?", answer: "Three: synthesis, rhetorical analysis and argument." },
+      { question: "Is AP Lang or AP Lit the one with rhetorical analysis?", answer: "AP English Language. AP English Literature focuses on poetry and fiction." },
+    ],
+  },
+  '/books/best-ap-prep-books': {
+    bestFor: "Best for: students taking one or more AP exams in May 2027.",
+    faqs: [
+      { question: "Is Princeton Review or Barron's better for AP exams?", answer: "Princeton Review is shorter and strategy-led; Barron's is more detailed and often harder. Barron's suits students aiming for a 5; Princeton Review suits students who want an efficient review." },
+      { question: "Which AP prep book edition is for May 2027?", answer: "Barron's 2027 editions and Princeton Review editions published in August 2026, such as AP Biology Premium Prep, 29th Edition." },
+      { question: "Are AP prep books worth it?", answer: "They are worth it for a full review and extra practice tests. AP Classroom and past free-response questions on AP Central are free, so use those too." },
+      { question: "Can I use last year's AP prep book?", answer: "Usually, yes, if the course has not changed. AP Psychology is the exception: use a book from 2025 or later." },
+    ],
+  },
   '/books/best-digital-sat-prep-books': {
     bestFor: "Best for: students who want one SAT book to work through from start to finish.",
     faqs: [
