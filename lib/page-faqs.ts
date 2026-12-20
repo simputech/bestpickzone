@@ -134,4 +134,13 @@ export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
       { question: 'How do I keep a drip coffee maker clean?', answer: 'Follow the cleaning section of your model’s manual. Rinse the carafe, filter basket and any pod or grounds holder after use, and descale when the manual says to.' },
     ],
   },
+  '/home-kitchen/best-solar-powered-attic-fans': {
+    bestFor: 'Best for: homeowners whose attic assessment supports a powered fan and who are comparing two documented models.',
+    faqs: [
+      { question: 'Are solar attic fans worth it?', answer: 'Only when an assessment shows your attic needs powered ventilation. ENERGY STAR and DOE guidance warn that with blocked intake vents or ceiling leaks, a fan can pull cooled air from the house. Air sealing and insulation often come first.' },
+      { question: 'Should I get a roof-mount or gable-mount solar attic fan?', answer: 'It depends on your attic and roof. A gable fan mounts on an end wall, while a roof fan needs a roof opening and flashing. Natural Light sells the SAF48 as a roof-mount model and the SAF48G as a gable-mount model, so match the model to the installer’s plan.' },
+      { question: 'Do solar attic fans run at night?', answer: 'A solar-only fan runs when its panel has enough sun. The iLiving ILG8SF301A includes an AC/DC adapter as a power option. Ask your installer whether running after sunset helps your attic.' },
+      { question: 'Is a higher CFM fan better?', answer: 'Not by itself. The Natural Light SAF48 is rated up to 1,881 CFM and the iLiving ILG8SF301A at 1,150 CFM, but the right size depends on your attic and its intake vents, not the largest number.' },
+    ],
+  },
 }
