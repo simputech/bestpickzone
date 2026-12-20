@@ -18,6 +18,7 @@ export const SEO_TITLES: Record<string, string> = {
   '/beauty/retinol-vs-bakuchiol-for-sensitive-skin': 'Retinol vs. Bakuchiol for Sensitive Skin',
   '/beauty/salicylic-acid-vs-benzoyl-peroxide': 'Salicylic Acid vs. Benzoyl Peroxide for Acne',
   '/beauty/vitamin-c-vs-niacinamide': 'Vitamin C vs. Niacinamide for Brighter Skin',
+  '/coffee/breville-barista-touch-vs-delonghi-rivelia': "Breville Barista Touch vs. De'Longhi Rivelia",
   '/coffee/delonghi-rivelia-vs-magnifica-evo': "De'Longhi Rivelia vs. Magnifica Evo: Worth $500 More?",
   '/books/agatha-christie-vs-arthur-conan-doyle': "Agatha Christie vs. Conan Doyle: Poirot or Holmes?",
   '/books/authors': 'Best Books by Author: Reading Guides',

@@ -11,7 +11,7 @@ const pageUrl = 'https://bestpickzone.com/books/hemingway-vs-fitzgerald'
 
 const article = loadRawHtmlArticle('app/books/hemingway-vs-fitzgerald/article-source.html', pageUrl)
 
-export const metadata: Metadata = withSeo(withArticleMetadataDefaults(article.metadata, { modifiedTime: '2026-10-18', url: pageUrl }), "/books/hemingway-vs-fitzgerald")
+export const metadata: Metadata = withSeo(withArticleMetadataDefaults(article.metadata, { modifiedTime: '2026-12-20', url: pageUrl }), "/books/hemingway-vs-fitzgerald")
 
 export default function Page() {
   return <RawHtmlCommerceArticle article={article} path="/books/hemingway-vs-fitzgerald" />

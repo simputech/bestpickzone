@@ -143,4 +143,44 @@ export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
       { question: 'Is a higher CFM fan better?', answer: 'Not by itself. The Natural Light SAF48 is rated up to 1,881 CFM and the iLiving ILG8SF301A at 1,150 CFM, but the right size depends on your attic and its intake vents, not the largest number.' },
     ],
   },
+  '/books/best-books-on-relationships': {
+    bestFor: 'Best for: couples or partners choosing one relationship book to read and discuss.',
+    faqs: [
+      { question: 'What is the best relationship book to read with a partner?', answer: 'The Seven Principles for Making Marriage Work has exercises to do together. Hold Me Tight is built around a series of conversations. The 5 Love Languages is the quickest to read and discuss.' },
+      { question: 'Is Attached a good book for understanding relationship patterns?', answer: 'Yes, as a way to talk about patterns like needing closeness or space. Use it to start a conversation, not to label yourself or your partner.' },
+      { question: 'Can a relationship book replace couples therapy?', answer: 'No. These books can give you shared language and exercises, but they are not a substitute for a counselor, especially if there is ongoing conflict or any safety concern.' },
+    ],
+  },
+  '/books/best-beach-reads': {
+    bestFor: 'Best for: picking one easy, absorbing book for a trip or a summer weekend.',
+    faqs: [
+      { question: 'What is a good beach read for romance fans?', answer: 'Beach Read by Emily Henry or The Unhoneymooners by Christina Lauren. Both are light and funny with a clear romantic setup.' },
+      { question: 'What is a good beach read with a mystery?', answer: 'The Guest List by Lucy Foley, a wedding on a remote island with a murder to solve.' },
+      { question: 'Should I take a paperback or a Kindle on vacation?', answer: 'A paperback is cheap to risk at the beach. A Kindle holds many books and some models are waterproof. Pick by what you would rather lose or get sandy.' },
+    ],
+  },
+  '/books/authors/best-lee-child-books': {
+    bestFor: 'Best for: choosing a first Jack Reacher novel without reading the whole series in order.',
+    faqs: [
+      { question: 'Do I need to read the Jack Reacher books in order?', answer: 'No. Most can be read alone. Publication order starts with Killing Floor (1997), and the run that begins with 61 Hours reads best in order.' },
+      { question: 'What is the best Jack Reacher book to start with?', answer: 'Killing Floor, the first book, is the simplest start. One Shot is a good choice if you want a single case with a clear premise.' },
+      { question: 'Does Lee Child still write the Reacher books?', answer: 'Recent books are credited to Lee Child and his brother Andrew Child, such as Better Off Dead from 2021.' },
+    ],
+  },
+  '/books/genre-fiction/best-spy-thriller-books': {
+    bestFor: 'Best for: finding a first spy novel by the kind of intrigue you want.',
+    faqs: [
+      { question: 'What is the best classic spy novel to start with?', answer: 'The Spy Who Came in from the Cold by John le Carré is short and focused. Tinker Tailor Soldier Spy is longer and built around finding a mole.' },
+      { question: 'What is a good modern spy thriller?', answer: 'Slow Horses by Mick Herron for wit and office politics, Red Sparrow for opposing intelligence officers, or I Am Pilgrim for a large international chase.' },
+      { question: 'Is a James Bond novel worth reading?', answer: 'Yes, if you enjoy the films. From Russia with Love is a strong choice because Bond is the target of the plot.' },
+    ],
+  },
+  '/books/hemingway-vs-fitzgerald': {
+    bestFor: 'Best for: deciding whether to start with Hemingway or Fitzgerald.',
+    faqs: [
+      { question: 'Should I read Hemingway or Fitzgerald first?', answer: 'Start with Fitzgerald’s The Great Gatsby if you want a short, lyrical novel. Start with Hemingway’s The Sun Also Rises if you want spare, plain prose.' },
+      { question: 'Were Hemingway and Fitzgerald friends?', answer: 'Yes. They knew each other in Paris in the 1920s, and Hemingway wrote about Fitzgerald in his memoir A Moveable Feast.' },
+      { question: 'What should I read after The Great Gatsby?', answer: 'Tender Is the Night is Fitzgerald’s longer next step. It is slower and more personal than Gatsby.' },
+    ],
+  },
 }
