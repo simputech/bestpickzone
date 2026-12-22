@@ -2,7 +2,7 @@
 // It reuses the Amazon links already written into the guide, in the order the
 // guide recommends them, so readers can act without scrolling.
 
-export type QuickPick = { name: string; href: string; search: boolean }
+export type QuickPick = { name: string; href: string; search: boolean; label?: string; note?: string }
 
 // Pages with the most visits (Vercel Web Analytics, Dec 5-13, 2026).
 export const QUICK_PICK_PATHS = new Set([
@@ -37,7 +37,11 @@ export function extractQuickPicks(html: string, max = 3): QuickPick[] {
     const attrs = m[1] + m[3]
     const href = decode(m[2])
     const named = /data-product-name="([^"]+)"/.exec(attrs)?.[1]
-    let name = decode(named ?? m[4])
+    // Optional editor-set label ("Best overall") and one-line reason for the box.
+    const label = /data-pick-label="([^"]+)"/.exec(attrs)?.[1]
+    const note = /data-pick-note="([^"]+)"/.exec(attrs)?.[1]
+    const shown = /data-pick-name="([^"]+)"/.exec(attrs)?.[1]
+    let name = decode(shown ?? named ?? m[4])
       .replace(/^(Search Amazon for|See|Check|Shop|Buy)\s+/i, '')
       .replace(/\s+on Amazon$/i, '')
       .replace(/,\s*translated by .*$/i, '')
@@ -48,7 +52,7 @@ export function extractQuickPicks(html: string, max = 3): QuickPick[] {
     if (!name || name.length > 90 || seen.has(key) || seen.has(href)) continue
     seen.add(key)
     seen.add(href)
-    picks.push({ name, href, search })
+    picks.push({ name, href, search, ...(label ? { label: decode(label) } : {}), ...(note ? { note: decode(note) } : {}) })
   }
   return picks
 }
@@ -61,8 +65,9 @@ export default function QuickPicks({ picks, slug }: { picks: QuickPick[]; slug: 
     <ul className="mt-4 grid gap-3 sm:grid-cols-3">
       {picks.map((p, i) => <li key={p.href} className="flex flex-col justify-between rounded-xl border border-gray-200 bg-amber-50/40 p-4">
         <div>
-          <p className="text-xs font-bold uppercase tracking-wider text-amber-700">Recommended</p>
+          <p className="text-xs font-bold uppercase tracking-wider text-amber-700">{p.label ?? 'Recommended'}</p>
           <p className="mt-1 font-semibold leading-snug text-slate-900">{p.name}</p>
+          {p.note && <p className="mt-1 text-sm leading-snug text-gray-700">{p.note}</p>}
         </div>
         <a href={p.href} target="_blank" rel="sponsored nofollow noopener" data-affiliate-placement={`${slug}-quick-pick-${i + 1}`} data-product-name={p.name} className="mt-3 inline-block rounded-lg bg-amber-400 px-4 py-2 text-center text-sm font-bold text-slate-950 hover:bg-amber-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-700">
           {p.search ? 'Search on Amazon' : 'Check price on Amazon'}

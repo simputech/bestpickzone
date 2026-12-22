@@ -53,3 +53,7 @@ Format: date | path | action | note
 2026-12-22 | /es/oficina-en-casa/mejores-escritorios-de-pie | noindexed | part of /es section
 2026-12-22 | /es/oficina-en-casa/mejores-productos-para-tu-oficina-en-casa | noindexed | part of /es section
 2026-12-22 | /tech/best-wireless-earbuds | improved | updated to current models (AirPods Pro 3, WF-1000XM6, QC Ultra Earbuds 2nd Gen, Liberty 5), answer first, spec table, older models kept with /dp/ buttons
+2026-12-22 | /books/reader-picks/best-books-for-people-who-dont-like-reading | improved | money page: direct answer, labeled quick picks (best overall, shortest, audio), 9-book comparison table, filler cut, product names on /dp/ links
+2026-12-22 | /home-kitchen/ninja-creami-containers-compatibility | improved | money page: direct answer by model, quick picks per machine family, in-the-box column, filler cut, Buy buttons
+2026-12-22 | /mahjong/best-book-to-learn-mahjong | improved | money page: /dp/ ISBN-10 links (080483878X, 0804845301) with product names, 3-book comparison table from Tuttle listings, study-plan filler cut
+2026-12-22 | /wfh/best-monitor-arms-for-shallow-desks | improved | money page: direct answer, labeled quick picks, fuller spec table, filler cut; LX Pro stays a labeled search (no confirmed ASIN)
