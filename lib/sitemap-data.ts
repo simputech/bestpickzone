@@ -208,7 +208,7 @@ export const coffeePages: SitemapEntry[] = [
 
 export const wfhPages: SitemapEntry[] = [
   { url: `${baseUrl}/wfh/best-ergonomic-chairs-for-sciatica-and-lower-back-pain`, lastModified: '2026-10-28', changeFrequency: 'monthly', priority: 0.8 },
-  { url: `${baseUrl}/wfh/standing-desk-setup-for-dual-monitor-ultrawide-workflow`, lastModified: '2026-10-28', changeFrequency: 'monthly', priority: 0.8 },
+  { url: `${baseUrl}/wfh/standing-desk-setup-for-dual-monitor-ultrawide-workflow`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
   { url: `${baseUrl}/wfh/ultimate-kitchen-table-home-office-setup`, lastModified: '2026-10-28', changeFrequency: 'monthly', priority: 0.8 },
   ...buyingGuides.filter(g => g.silo === 'wfh').map(g => ({ url: `${baseUrl}${g.path ?? `/${g.silo}/${g.slug}`}`, lastModified: g.date ?? guideDate, changeFrequency: 'monthly' as const, priority: 0.85 })),
   { url: `${baseUrl}/wfh`, lastModified: '2026-10-15', changeFrequency: 'weekly', priority: 0.92 },

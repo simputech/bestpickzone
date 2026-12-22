@@ -51,11 +51,12 @@ export const SEO_TITLES: Record<string, string> = {
   '/home-kitchen/best-pizza-peels-ooni-koda-12': 'Best Ooni Koda 12 Pizza Peels: Launching & Turning',
   '/home-kitchen/best-vintage-countertop-milkshake-machines-ebay': "Vintage Milkshake Machines on eBay: What to Check",
   '/home-kitchen/instant-pot-vs-ninja-foodi': 'Instant Pot Duo vs. Foodi: Models and Recall Check',
-  '/home-kitchen/kitchenaid-pasta-roller-vs-pasta-press': 'KitchenAid Pasta Roller vs. Pasta Press: Which Fits?',
+  '/home-kitchen/kitchenaid-pasta-roller-vs-pasta-press': 'KitchenAid Pasta Roller vs. Pasta Press: Which to Buy?',
   '/home-kitchen/ninja-creami-containers-compatibility': 'Ninja CREAMi Container Compatibility by Model',
   '/home-kitchen/ooni-vs-gozney-best-outdoor-pizza-oven': 'Ooni Koda 2 vs. Gozney Arc: Outdoor Pizza Ovens',
   '/home-kitchen/oxo-vs-chefn-corn-stripper': "OXO vs. Chef'n Corn Stripper: Collection or Twist?",
   '/mahjong/best-folding-tables-for-mahjong': 'Best Folding Tables for Mahjong: Size & Comfort',
+  '/mahjong/best-mahjong-mats-for-small-tables': 'Best Mahjong Mats for Small Card Tables: Mat or Cover?',
   '/tech/airpods-pro-vs-sony-wf-1000xm5': 'AirPods Pro 2 vs. Sony WF-1000XM5: Which Fits?',
   '/tech/best-laptops-for-college-students': 'College Laptops: Course Fit and Model Checks',
   '/tech/best-mechanical-keyboards': 'Mechanical Keyboards: Layout and Connection Choices',
@@ -68,7 +69,7 @@ export const SEO_TITLES: Record<string, string> = {
   '/wfh/ergotron-lx-vs-amazon-basics-monitor-arm': 'Ergotron LX vs Amazon Basics Monitor Arm',
   '/wfh/fully-jarvis-vs-uplift-v2-standing-desk': 'Fully Jarvis vs. Uplift V2 Standing Desk (2026)',
   '/wfh/secretlab-titan-evo-vs-ergotune-supreme': 'Secretlab Titan Evo vs. ErgoTune Supreme: Foam or Mesh?',
-  '/wfh/standing-desk-setup-for-dual-monitor-ultrawide-workflow': 'Standing Desk Setup for Dual & Ultrawide Monitors',
+  '/wfh/standing-desk-setup-for-dual-monitor-ultrawide-workflow': 'Standing Desk for Dual Monitors or Ultrawide: Setup',
 }
 
 export function getSeoTitle(canonicalUrl?: string): string | undefined {
