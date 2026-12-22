@@ -6,5 +6,5 @@ import { loadRawHtmlArticle } from '@/lib/raw-html-article'
 export const dynamic = 'force-dynamic'
 const path = '/wfh/secretlab-titan-evo-vs-ergotune-supreme'
 const article = loadRawHtmlArticle('app/wfh/secretlab-titan-evo-vs-ergotune-supreme/article-source.html', `https://bestpickzone.com${path}`)
-export const metadata: Metadata = withSeo(withArticleMetadataDefaults(article.metadata, { category: 'wfh', url: `https://bestpickzone.com${path}`, modifiedTime: '2026-12-18' }), path)
+export const metadata: Metadata = withSeo(withArticleMetadataDefaults(article.metadata, { category: 'wfh', url: `https://bestpickzone.com${path}`, modifiedTime: '2026-12-22' }), path)
 export default function Page() { return <RawHtmlCommerceArticle article={article} path={path} /> }
