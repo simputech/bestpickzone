@@ -39,6 +39,19 @@ function getAffiliateTrackingId(href: string) {
   }
 }
 
+function getAmazonItemId(href: string) {
+  try {
+    const url = new URL(href)
+    const asin = /\/(?:dp|gp\/product|gp\/aw\/d|exec\/obidos\/ASIN)\/([A-Z0-9]{10})(?:[/?]|$)/i.exec(url.pathname)?.[1]
+    if (asin) return asin.toUpperCase()
+    // Search links carry no ASIN; keep an ISBN when the search is for one.
+    const query = (url.searchParams.get('field-isbn') || url.searchParams.get('k') || '').replace(/[\s-]/g, '')
+    return /^(?:\d{9}[\dX]|\d{13})$/i.test(query) ? query.toUpperCase() : ''
+  } catch {
+    return ''
+  }
+}
+
 let subscribers = 0
 let removeListeners: (() => void) | undefined
 
@@ -86,12 +99,15 @@ export function subscribeToAffiliateClicks() {
       trackEvent('affiliate_click', payload)
 
       // Mirror the click to Vercel Web Analytics (cookieless) so clicks per page
-      // show next to page views. The page path is recorded by Vercel itself.
+      // show next to page views, with the clicked item and the page it was on.
       if (readAnalyticsConsent() !== 'denied') {
         try {
           track('affiliate_click', {
             section: String(payload.product_category || 'home').slice(0, 60),
             network: affiliatePlatform,
+            product: String(payload.product_name || '').slice(0, 200),
+            asin: affiliatePlatform === 'amazon' ? getAmazonItemId(link.href) : '',
+            page: window.location.pathname.slice(0, 200),
           })
         } catch {
           // Analytics must never block the outbound click.
