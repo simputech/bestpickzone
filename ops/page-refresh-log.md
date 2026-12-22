@@ -52,3 +52,4 @@ Format: date | path | action | note
 2026-12-22 | /es/hogar-cocina/mejores-articulos-para-dormitorio-universitario | noindexed | part of /es section
 2026-12-22 | /es/oficina-en-casa/mejores-escritorios-de-pie | noindexed | part of /es section
 2026-12-22 | /es/oficina-en-casa/mejores-productos-para-tu-oficina-en-casa | noindexed | part of /es section
+2026-12-22 | /tech/best-wireless-earbuds | improved | updated to current models (AirPods Pro 3, WF-1000XM6, QC Ultra Earbuds 2nd Gen, Liberty 5), answer first, spec table, older models kept with /dp/ buttons

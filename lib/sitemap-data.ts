@@ -38,7 +38,7 @@ export const techSlugs: { slug: string; date: string }[] = [
   { slug: 'best-laptops-for-college-students', date: '2026-10-28' },
   { slug: 'airpods-pro-vs-sony-wf-1000xm5', date: '2026-10-28' },
   { slug: 'best-budget-monitors', date: '2026-10-28' },
-  { slug: 'best-wireless-earbuds', date: '2026-10-28' },
+  { slug: 'best-wireless-earbuds', date: '2026-12-22' },
   { slug: 'best-mechanical-keyboards', date: '2026-10-28' },
 ]
 
