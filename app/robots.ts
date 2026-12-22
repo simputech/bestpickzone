@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/api/', '/preview/'],
       },
     ],
-    sitemap: 'https://bestpickzone.com/sitemap.xml',
+    sitemap: ['https://bestpickzone.com/sitemap.xml', 'https://bestpickzone.com/feed.xml'],
   };
 }

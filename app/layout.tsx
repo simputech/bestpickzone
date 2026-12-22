@@ -84,6 +84,9 @@ const websiteJsonLd = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="alternate" type="application/rss+xml" title="BestPickZone: new and updated guides" href="https://bestpickzone.com/feed.xml" />
+      </head>
       <body className="bg-white text-gray-900 flex flex-col min-h-screen">
         <AffiliateClickTracker />
         <script
