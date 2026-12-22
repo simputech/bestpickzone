@@ -67,6 +67,7 @@ const instantGiftGuides = [
 ]
 
 const newYearGuides = [
+  { href: '/books/2027-reading-challenge', title: 'Take the 2027 reading challenge' },
   { href: '/coffee/complete-small-kitchen-home-coffee-bar-setup', title: 'Set up a home coffee bar' },
   { href: '/coffee/what-to-buy-with-your-breville-bambino-plus', title: 'What to buy with a Breville Bambino Plus' },
   { href: '/wfh/best-products-for-your-home-office', title: 'Home office upgrades worth making' },
