@@ -57,3 +57,4 @@ Format: date | path | action | note
 2026-12-22 | /home-kitchen/ninja-creami-containers-compatibility | improved | money page: direct answer by model, quick picks per machine family, in-the-box column, filler cut, Buy buttons
 2026-12-22 | /mahjong/best-book-to-learn-mahjong | improved | money page: /dp/ ISBN-10 links (080483878X, 0804845301) with product names, 3-book comparison table from Tuttle listings, study-plan filler cut
 2026-12-22 | /wfh/best-monitor-arms-for-shallow-desks | improved | money page: direct answer, labeled quick picks, fuller spec table, filler cut; LX Pro stays a labeled search (no confirmed ASIN)
+2026-12-22 | /books/best-colleen-hoover-books | improved | ranked answer first, publication years, movie adaptations, /dp/ buttons per book, hedges cut, 2 internal links
