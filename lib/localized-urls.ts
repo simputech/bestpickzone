@@ -1,4 +1,5 @@
 import { spanishArticles, spanishSections } from './spanish-site-data'
+import { SPANISH_SECTION_INDEXED } from './spanish-indexing'
 
 export const SITE_ORIGIN = 'https://bestpickzone.com'
 
@@ -25,7 +26,7 @@ for (const pair of localizedUrlPairs) {
 }
 
 export function getLocalizedLanguages(urlOrPath?: string) {
-  if (!urlOrPath) return undefined
+  if (!urlOrPath || !SPANISH_SECTION_INDEXED) return undefined
   let url: URL
   try {
     url = new URL(urlOrPath, SITE_ORIGIN)

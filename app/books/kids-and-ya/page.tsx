@@ -42,11 +42,6 @@ export default function KidsYAHubPage() {
       title: 'Best 2026 Summer Reading for 12-Year-Old Girls',
       text: 'Voice-driven, adventure-ready, and honest about which readers should skip each pick.',
     },
-    {
-      href: '/books/kids-and-ya/best-2026-summer-reading-for-high-school-students',
-      title: 'Best 2026 Summer Reading for High School Students',
-      text: 'A more mature reading path for older students or advanced younger readers.',
-    },
   ]
   const shopperNotes = [
     {

@@ -3,6 +3,7 @@ import fs from 'node:fs'
 import nodePath from 'node:path'
 import titles from './article-link-titles.json'
 import noindexPaths from './noindex-paths.json'
+import legacyRedirects from './legacy-redirects.json'
 import { coffeePages, wfhPages, techSlugs } from './sitemap-data'
 import { buyingGuides } from './buying-guide-data'
 import { coffeeComparisonArticles, wfhComparisonArticles } from './comparison-html-articles'
@@ -49,7 +50,8 @@ function cleanTitle(title: string) {
   return title.replace(/\s*\((?:19|20)\d\d\)\s*$/, '').trim()
 }
 
-const hidden = new Set(noindexPaths as string[])
+// Hide noindexed pages and pages that now redirect into a stronger guide.
+const hidden = new Set([...(noindexPaths as string[]), ...Object.keys(legacyRedirects)])
 
 // Every book page on disk, so the related-lists box covers all of them.
 function bookPaths(): string[] {

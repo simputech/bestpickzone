@@ -1,0 +1,54 @@
+# Page refresh log
+
+One line per page that was improved, merged or noindexed. The page refresh routine skips any path listed here.
+
+Format: date | path | action | note
+
+2026-12-22 | /wfh/elgato-stream-deck-mk2-vs-logitech-mx-creative-console | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /coffee/baratza-virtuoso-plus-vs-fellow-ode-gen-2 | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /books/stephen-king-vs-dean-koontz | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /books/best-leadership-books | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /books/authors/best-alex-michaelides-books | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /coffee/best-vintage-coffee-grinders-ebay | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /books/authors/best-lee-child-books | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /wfh/fully-jarvis-vs-uplift-v2-standing-desk | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /coffee/timemore-chestnut-c3-vs-kingrinder-k6 | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /wfh/secretlab-titan-evo-vs-ergotune-supreme | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /home-kitchen/best-solar-powered-attic-fans | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /tech/best-budget-monitors | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /books/reader-picks/best-action-adventure-books-for-men | improved | answer-first intro, verified specs or facts, filler cut
+2026-12-22 | /books/best-books-for-couples | merged | 301 to /books/best-books-on-relationships
+2026-12-22 | /books/kids-and-ya/best-2026-summer-reading-for-high-school-students | merged | 301 to /books/best-books-for-high-school-students
+2026-12-22 | /home-kitchen/best-study-desk-essentials | merged | 301 to /home-kitchen/best-back-to-school-gadgets
+2026-12-22 | /home-kitchen/best-productivity-products-for-students | merged | 301 to /home-kitchen/best-back-to-school-gadgets
+2026-12-22 | /books/genre-fiction/best-cold-war-thriller-books | merged | 301 to /books/genre-fiction/best-spy-thriller-books
+2026-12-22 | /books/books-like-fourth-wing-fantasy-romance | merged | 301 to /books/top-fantasy-romance-novels
+2026-12-22 | /books/genre-fiction/best-world-war-ii-books | merged | already redirected to /books/best-ww2-books before this pass
+2026-12-22 | /disclosure | noindexed | lib/noindex-paths.json, out of sitemap
+2026-12-22 | /finance-software | noindexed | lib/noindex-paths.json, out of sitemap
+2026-12-22 | /health-fitness | noindexed | lib/noindex-paths.json, out of sitemap
+2026-12-22 | /books/kids-and-ya/best-books-for-12-year-old-boys-summer-2026 | noindexed | lib/noindex-paths.json, out of sitemap
+2026-12-22 | /home-kitchen/oxo-vs-chefn-corn-stripper | noindexed | lib/noindex-paths.json, out of sitemap
+2026-12-22 | /home-kitchen/best-dorm-room-essentials | noindexed | lib/noindex-paths.json, out of sitemap
+2026-12-22 | /books/best-books-about-race-and-identity | noindexed | already noindexed before this pass
+2026-12-22 | /es (whole section) | noindexed | lib/spanish-indexing.ts flag; header noindex, sitemap-es empty, hreflang off
+2026-12-22 | /es/oficina-en-casa/mejores-monitores-portatiles-economicos | noindexed | part of /es section
+2026-12-22 | /es/tecnologia/mejores-audifonos-inalambricos | noindexed | part of /es section
+2026-12-22 | /es/hogar-cocina/mejores-accesorios-de-escritorio-para-estudiar | noindexed | part of /es section
+2026-12-22 | /es/tecnologia/mejores-laptops-para-estudiantes | noindexed | part of /es section
+2026-12-22 | /es/oficina-en-casa/mejores-sillas-ergonomicas-para-home-office | noindexed | part of /es section
+2026-12-22 | /es/libros/mejores-libros-para-quien-no-le-gusta-leer | noindexed | part of /es section
+2026-12-22 | /es/libros/libros-como-el-codigo-da-vinci | noindexed | part of /es section
+2026-12-22 | /es/oficina-en-casa/oficina-en-casa-en-mesa-de-cocina | noindexed | part of /es section
+2026-12-22 | /es/oficina-en-casa/mejores-brazos-para-monitor | noindexed | part of /es section
+2026-12-22 | /es/libros/mejores-libros-de-aventura-para-hombres | noindexed | part of /es section
+2026-12-22 | /es/tecnologia/mejores-monitores-economicos | noindexed | part of /es section
+2026-12-22 | /es/tecnologia/airpods-pro-vs-sony-wf-1000xm5 | noindexed | part of /es section
+2026-12-22 | /es/hogar-cocina/mejores-cafeteras-por-menos-de-100 | noindexed | part of /es section
+2026-12-22 | /es/tecnologia/mejores-teclados-mecanicos | noindexed | part of /es section
+2026-12-22 | /es/libros/mejores-libros-de-historia-para-principiantes | noindexed | part of /es section
+2026-12-22 | /es/libros/mejores-libros-de-la-segunda-guerra-mundial | noindexed | part of /es section
+2026-12-22 | /es/hogar-cocina/mejores-freidoras-de-aire | noindexed | part of /es section
+2026-12-22 | /es/hogar-cocina/mejores-articulos-para-dormitorio-universitario | noindexed | part of /es section
+2026-12-22 | /es/oficina-en-casa/mejores-escritorios-de-pie | noindexed | part of /es section
+2026-12-22 | /es/oficina-en-casa/mejores-productos-para-tu-oficina-en-casa | noindexed | part of /es section

@@ -3,6 +3,7 @@ import type { NextRequest } from 'next/server'
 import legacyRedirects from './lib/legacy-redirects.json'
 import noindexPaths from './lib/noindex-paths.json'
 import gonePaths from './lib/gone-paths.json'
+import { SPANISH_SECTION_INDEXED, isSpanishPath } from './lib/spanish-indexing'
 
 const CANONICAL_HOST = 'bestpickzone.com'
 const redirects: Record<string, string> = legacyRedirects
@@ -32,7 +33,7 @@ export function middleware(request: NextRequest) {
   }
 
   const response = NextResponse.next()
-  if (noindex.has(path)) response.headers.set('X-Robots-Tag', 'noindex, follow')
+  if (noindex.has(path) || (!SPANISH_SECTION_INDEXED && isSpanishPath(path))) response.headers.set('X-Robots-Tag', 'noindex, follow')
   return response
 }
 

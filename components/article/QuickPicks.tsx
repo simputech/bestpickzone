@@ -23,7 +23,7 @@ export const QUICK_PICK_PATHS = new Set([
   '/books/reader-picks/best-books-like-da-vinci-code',
   '/books/reader-picks/best-action-adventure-books-for-men',
   '/books/genre-fiction/best-military-fiction-books',
-  '/books/kids-and-ya/best-2026-summer-reading-for-high-school-students',
+  '/books/best-books-for-high-school-students',
 ])
 
 const decode = (s: string) => s.replace(/&amp;/g, '&').replace(/&#39;|&rsquo;|&#8217;/g, '’').replace(/&quot;/g, '"').replace(/<[^>]+>/g, '').trim()

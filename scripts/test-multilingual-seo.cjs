@@ -7,8 +7,11 @@ const { localizedUrlPairs: pairs, getLocalizedLanguages, SITE_ORIGIN } = load('l
 const { getSpanishStaticPaths, getSpanishSitemapEntries } = load('spanish-site-data');
 const { withArticleMetadataDefaults } = load('article-metadata');
 const redirects = require('../lib/legacy-redirects.json');
+const { SPANISH_SECTION_INDEXED } = load('spanish-indexing');
+// The Spanish section is noindexed while this flag is false, so hreflang checks only run when it is on.
+const run = SPANISH_SECTION_INDEXED ? test : test.skip;
 
-test('mapping covers every Spanish route and sitemap URL exactly once', () => {
+run('mapping covers every Spanish route and sitemap URL exactly once', () => {
   const spanishPaths = getSpanishStaticPaths().map(parts => `/es${parts.length ? '/' + parts.join('/') : ''}`);
   assert.deepEqual(pairs.map(pair => pair.es).sort(), spanishPaths.sort());
   assert.deepEqual(pairs.map(pair => SITE_ORIGIN + pair.es).sort(), getSpanishSitemapEntries().map(entry => entry.url).sort());
@@ -18,7 +21,7 @@ test('mapping covers every Spanish route and sitemap URL exactly once', () => {
   }
 });
 
-test('both sides render identical en/es/x-default and retain their own canonical', () => {
+run('both sides render identical en/es/x-default and retain their own canonical', () => {
   for (const pair of pairs) {
     const expected = { en: new URL(pair.en, SITE_ORIGIN).href, es: SITE_ORIGIN + pair.es, 'x-default': new URL(pair.en, SITE_ORIGIN).href };
     for (const route of [pair.en, pair.es]) {
@@ -31,7 +34,7 @@ test('both sides render identical en/es/x-default and retain their own canonical
   }
 });
 
-test('homepage, URL objects, trailing slash and fallback URL work', () => {
+run('homepage, URL objects, trailing slash and fallback URL work', () => {
   assert.equal(getLocalizedLanguages('/es')['x-default'], SITE_ORIGIN + '/');
   assert.deepEqual(getLocalizedLanguages('/books/'), getLocalizedLanguages(SITE_ORIGIN + '/es/libros'));
   const canonical = new URL(SITE_ORIGIN + '/es');
@@ -41,7 +44,7 @@ test('homepage, URL objects, trailing slash and fallback URL work', () => {
   assert.deepEqual(withArticleMetadataDefaults({}, { url: SITE_ORIGIN + '/books' }).alternates.languages, getLocalizedLanguages('/books'));
 });
 
-test('untranslated, invalid and external URLs do not acquire Spanish alternates', () => {
+run('untranslated, invalid and external URLs do not acquire Spanish alternates', () => {
   for (const route of ['/coffee', '/books/not-translated', '/es/not-published', 'https://example.com/books', 'http://[', undefined]) {
     assert.equal(getLocalizedLanguages(route), undefined, route);
   }

@@ -289,14 +289,6 @@ export const shopperHubDirectory = {
           "title": "Best Dorm Room Essentials for College (2026)"
         },
         {
-          "href": "/home-kitchen/best-study-desk-essentials",
-          "title": "Best Study Desk Essentials for Students (2026)"
-        },
-        {
-          "href": "/home-kitchen/best-productivity-products-for-students",
-          "title": "Best Productivity Products for Students (2026)"
-        },
-        {
           "href": "/home-kitchen/best-tech-for-college-students",
           "title": "Best Tech for College Students (2026)"
         },

@@ -51,7 +51,7 @@ export const shopperHubContent: Record<'coffee' | 'wfh' | 'home-kitchen', Shoppe
     ],
     related: [
       { href: '/wfh/desk-setup-guide', title: 'Compare every desk setup choice', description: 'Desks, chairs, monitor arms, mice, keyboards and webcams compared head to head in one guide.' },
-      { href: '/home-kitchen/best-study-desk-essentials', title: 'Set up a student study desk', description: 'Plan lighting, charging, and storage for a desk that also has to hold books and notes.' },
+      { href: '/home-kitchen/best-back-to-school-gadgets', title: 'Set up a student study desk', description: 'Plan lighting, charging, and storage for a desk that also has to hold books and notes.' },
       { href: '/deals/desktop-controllers', title: 'Compare shortcut controllers', description: 'Decide whether programmable keys or dials fit the tasks you repeat.' },
     ],
   },
