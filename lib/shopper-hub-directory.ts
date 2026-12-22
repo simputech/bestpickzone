@@ -343,6 +343,10 @@ export const shopperHubDirectory = {
           "title": "Last-Minute Christmas Gifts That Still Arrive in Time"
         },
         {
+          "href": "/home-kitchen/digital-gifts-that-arrive-instantly",
+          "title": "Digital Gifts That Arrive Instantly: Audible, Kindle and eGift Cards"
+        },
+        {
           "href": "/home-kitchen/free-printable-2027-calendars",
           "title": "Free Printable 2027 Calendars: Yearly, Monthly, Weekly"
         },

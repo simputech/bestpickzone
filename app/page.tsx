@@ -47,7 +47,7 @@ const popularComparisons = [
 
 
 // Seasonal shelf near the top of the home page. The page rebuilds hourly, so the
-// gift guides show through Dec 22 and New Year picks take over until Jan 31.
+// shipped gift guides show through Dec 20, instant digital gifts Dec 21-25, and New Year picks until Jan 31.
 export const revalidate = 3600
 
 const giftGuides = [
@@ -56,6 +56,14 @@ const giftGuides = [
   { href: '/home-kitchen/stocking-stuffers-under-10', title: 'Stocking stuffers under $10' },
   { href: '/home-kitchen/secret-santa-gifts', title: 'Secret Santa gifts' },
   { href: '/home-kitchen/white-elephant-gift-ideas', title: 'White elephant gift ideas' },
+]
+
+const instantGiftGuides = [
+  { href: '/home-kitchen/digital-gifts-that-arrive-instantly', title: 'Digital gifts that arrive instantly' },
+  { href: '/amazon-offers/audible-12-month-gift-membership', title: 'Audible gift memberships' },
+  { href: '/amazon-offers/kindle-unlimited-24-month-gift', title: 'Kindle Unlimited gifts' },
+  { href: '/books/gifts-for-readers-by-budget', title: 'Gifts for readers by budget' },
+  { href: '/home-kitchen/last-minute-christmas-gifts-that-arrive-in-time', title: 'Last-minute gifts that still arrive' },
 ]
 
 const newYearGuides = [
@@ -68,8 +76,9 @@ const newYearGuides = [
 function seasonalShelf(now = new Date()) {
   // Compare calendar dates in US Eastern time.
   const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now)
-  if (day >= '2026-12-01' && day <= '2026-12-22') return { heading: 'Holiday gift guides', note: 'Order soon to have gifts arrive before Christmas.', items: giftGuides }
-  if (day >= '2026-12-23' && day <= '2027-01-31') return { heading: 'Start the new year with better gear', note: 'Our most useful guides for a home coffee routine, a better desk and more reading.', items: newYearGuides }
+  if (day >= '2026-12-01' && day <= '2026-12-20') return { heading: 'Holiday gift guides', note: 'Order soon to have gifts arrive before Christmas.', items: giftGuides }
+  if (day >= '2026-12-21' && day <= '2026-12-25') return { heading: 'Too late to ship? Gifts that arrive instantly', note: 'Send these by email, even on Christmas morning.', items: instantGiftGuides }
+  if (day >= '2026-12-26' && day <= '2027-01-31') return { heading: 'Start the new year with better gear', note: 'Our most useful guides for a home coffee routine, a better desk and more reading.', items: newYearGuides }
   return null
 }
 
