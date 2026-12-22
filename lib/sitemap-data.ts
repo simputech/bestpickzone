@@ -80,7 +80,7 @@ export const standaloneBookPages: SitemapEntry[] = [
   { url: `${baseUrl}/books/genre-fiction/best-civil-war-soldier-memoirs`, lastModified: '2026-10-29', changeFrequency: 'monthly', priority: 0.85 },
   { url: `${baseUrl}/books/genre-fiction/best-wwii-novels-2026`, lastModified: '2026-10-29', changeFrequency: 'monthly', priority: 0.85 },
   { url: `${baseUrl}/books/self-help/best-james-clear-books`, lastModified: '2026-10-18', changeFrequency: 'monthly', priority: 0.85 },
-  { url: `${baseUrl}/books/reader-picks/best-true-crime-books`, lastModified: '2026-10-18', changeFrequency: 'monthly', priority: 0.85 },
+  { url: `${baseUrl}/books/reader-picks/best-true-crime-books`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.85 },
   { url: `${baseUrl}/books/kids-and-ya/best-2026-summer-reading-for-12-year-old-girls`, lastModified: '2026-10-29', changeFrequency: 'monthly', priority: 0.85 },
   { url: `${baseUrl}/books/kids-and-ya/best-2026-summer-reading-for-high-school-students`, lastModified: '2026-10-29', changeFrequency: 'monthly', priority: 0.85 },
   { url: `${baseUrl}/books/kids-and-ya/best-books-for-12-year-old-boys-summer-2026`, lastModified: '2026-10-29', changeFrequency: 'monthly', priority: 0.85 },

@@ -59,3 +59,4 @@ Format: date | path | action | note
 2026-12-22 | /wfh/best-monitor-arms-for-shallow-desks | improved | money page: direct answer, labeled quick picks, fuller spec table, filler cut; LX Pro stays a labeled search (no confirmed ASIN)
 2026-12-22 | /books/best-colleen-hoover-books | improved | ranked answer first, publication years, movie adaptations, /dp/ buttons per book, hedges cut, 2 internal links
 2026-12-22 | /books/best-dan-brown-books | improved | ranked answer first, exact dates, film and TV section, buy links per book, hedges cut, 2 internal links
+2026-12-22 | /books/reader-picks/best-true-crime-books | improved | ranked answer first with years, tighter lede, Casey Rowan byline, 2 internal links
