@@ -9,7 +9,7 @@ const article = loadRawHtmlArticle('app/books/best-mark-manson-books/article-sou
 export const metadata: Metadata = withSeo({
   ...article.metadata,
   title: { absolute: "Mark Manson Books: What to Read First | BestPickZone" },
-  openGraph: { ...article.metadata.openGraph, type: 'article', modifiedTime: '2026-09-30T12:00:00-04:00' },
+  openGraph: { ...article.metadata.openGraph, type: 'article', modifiedTime: '2026-12-22T12:00:00-05:00' },
 }, "/books/best-mark-manson-books")
 export default function Page() {
   return <RawHtmlCommerceArticle article={article} path="/books/best-mark-manson-books" />

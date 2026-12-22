@@ -62,3 +62,4 @@ Format: date | path | action | note
 2026-12-22 | /books/reader-picks/best-true-crime-books | improved | ranked answer first with years, tighter lede, Casey Rowan byline, 2 internal links
 2026-12-22 | /books/best-beach-reads | improved | ranked answer first with authors and years, mood guide, filler cut, 2 internal links
 2026-12-22 | /books/best-malcolm-gladwell-books | improved | ranked answer first with years, filler cut, 2 internal links
+2026-12-22 | /books/best-mark-manson-books | improved | ranked answer first with years, year column, 10th-anniversary edition note (bookseller listing Jan 26 2027), filler cut, 4 internal links kept
