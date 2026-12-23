@@ -941,7 +941,7 @@ export const beautyComparisonArticles: HtmlComparisonArticle[] = [
 export const wfhComparisonArticles: HtmlComparisonArticle[] = [
   {
     slug: 'herman-miller-aeron-vs-steelcase-gesture',
-    modifiedDate: '2026-10-18',
+    modifiedDate: '2026-12-23',
     silo: 'wfh',
     title: "Herman Miller Aeron vs Steelcase Gesture: Fit and Options",
     description: "Compare current Aeron and Gesture by seat construction, size, arm configuration and desk fit. Separate used-chair condition and warranty terms from new-chair specifications.",
@@ -958,8 +958,9 @@ export const wfhComparisonArticles: HtmlComparisonArticle[] = [
     bodyHtml: `
 
 <p><em>Affiliate disclosure: As an Amazon Associate, BestPickZone earns from qualifying purchases. This is manufacturer-source research and editorial buying guidance, not a hands-on chair test.</em></p>
-<p><strong>Start with Aeron if you prefer a suspension seat and can choose the correct frame size. Start with Gesture if you prefer an upholstered foam seat and want to investigate its seat-depth and arm adjustments.</strong> Neither chair wins for every body or desk. The meaningful purchase is a particular configuration that you can try or return, not a brand name with an assumed set of features.</p>
-<p>This comparison covers the current Aeron design and the Gesture office chair. Older Aeron Classic units, stools and replacement parts are separate purchases. A used chair's condition and support route also deserve their own assessment; they should not inherit every promise made for a new chair sold through an authorized channel.</p>
+<p><strong>Start with Aeron if you prefer a suspension seat and can choose the correct frame size. Start with Gesture if you prefer an upholstered foam seat and want to investigate its seat-depth and arm adjustments.</strong></p>
+<ul><li><strong>Aeron:</strong> mesh seat and back, sold in three frame sizes (A, B, C); pick the size that fits you.</li><li><strong>Gesture:</strong> padded foam seat with adjustable seat depth and arms that pivot for phones and tablets.</li><li><strong>Buying used:</strong> confirm the Aeron generation and size, and who backs the warranty.</li></ul>
+<p>This comparison covers the current Aeron design and the Gesture office chair. Older Aeron Classic units, stools and replacement parts are separate purchases.</p>
 <table><thead><tr><th>Decision</th><th>Current Aeron</th><th>Gesture office chair</th></tr></thead><tbody>
 <tr><td>Seat approach</td><td>Suspension seat and back</td><td>Upholstered foam seat</td></tr>
 <tr><td>Fit strategy</td><td>Choose A, B or C frame size</td><td>Adjust the seat depth within the chair's range</td></tr>
@@ -968,34 +969,34 @@ export const wfhComparisonArticles: HtmlComparisonArticle[] = [
 <tr><td>Buying priority</td><td>Generation, size and configuration</td><td>Office chair versus stool, options and fit</td></tr>
 </tbody></table>
 <h2>Why would you choose Aeron?</h2>
-<p>Choose Aeron when you like its suspension surface and a specific size fits your seated working position. Its three-size approach is useful because it gives you different chair dimensions to try. It does not mean a height-and-weight chart can guarantee comfort without checking the seat edge, backrest and desk relationship.</p>
+<p>Choose Aeron when you like its suspension surface and a specific size fits your seated working position. Its three-size approach is useful because it gives you different chair dimensions to try.</p>
 <p>The <a href="https://www.amazon.com/s?k=Herman+Miller+Aeron+Remastered+Size+B+office+chair&tag=althcu-20" target="_blank" rel="sponsored noopener">current Aeron office chair</a> is documented through <a href="https://www.hermanmiller.com/products/seating/office-chairs/aeron-chair/specs/" target="_blank" rel="noopener">Herman Miller's specifications</a>. The brand identifies sizes A, B and C, a suspension seat and back, several arm options, and different back-support and tilt choices. PostureFit SL and fully adjustable arms should not be assumed present on every listing.</p>
-<p>During a trial, sit back into the chair and check the usable seat depth. Then move into your normal keyboard position without perching forward just to reach the desk. Notice how the front and side edges contact you. Choosing a larger frame to gain width also changes other dimensions; it is not simply an upgrade from the smaller size.</p>
+<p>During a trial, sit back into the chair and check the usable seat depth. Then move into your normal keyboard position without perching forward just to reach the desk. Notice how the front and side edges contact you. A bigger size changes depth and height too, not just width.</p>
 <p>Aeron deserves particular care when buying secondhand because “fully loaded” is a seller's shorthand, not a complete configuration record. Ask for the generation, size label, adjustment photographs and the actual support mechanism. A familiar silhouette does not confirm that an older chair has current controls, replacement parts or the same warranty eligibility.</p>
 <ul><li><strong>Pros:</strong> several frame sizes and defined support options; a suspension surface for buyers who prefer it.</li><li><strong>Cons:</strong> size and options need careful matching; the seat-edge feel may not suit you; used listings can obscure generation and configuration.</li></ul>
-<p><strong>Skip this if</strong> you want a padded foam seat, cannot find a size that works at your desk, or need one chair to suit users whose fit requirements differ substantially. Trying a nearby size is sensible; assuming all three will feel equivalent is not.</p>
-<p><a href="https://www.amazon.com/s?k=Herman+Miller+Aeron+Remastered+office+chair&tag=althcu-20" target="_blank" rel="sponsored noopener">Click Here to Buy on Amazon</a></p>
+<p><strong>Skip this if</strong> you want a padded foam seat, cannot find a size that works at your desk, or need one chair to suit users whose fit requirements differ substantially.</p>
+<p><a href="https://www.amazon.com/s?k=Herman+Miller+Aeron+Remastered+office+chair&tag=althcu-20" target="_blank" rel="sponsored noopener">Search Amazon for the Aeron</a> (a search: check the size and seller). Buying secondhand? See our <a href="/wfh/best-used-herman-miller-aeron-chairs-ebay">used Aeron buying guide</a>.</p>
 <h2>Why would you choose Gesture?</h2>
 <p>Choose Gesture when an upholstered seat and adjustable depth suit your preferences, and its arm movement helps with the tasks you actually perform. Try those controls with your desk, keyboard and mouse. A broad range of motion is useful only if you can reach a comfortable setting and keep the chair close enough.</p>
 <p>The <a href="https://www.amazon.com/dp/B016OIF2JU?tag=althcu-20" target="_blank" rel="sponsored noopener">Steelcase Gesture</a> has manufacturer-documented seat-height and depth controls, back-tension and stop settings, and articulating arms. <a href="https://www.steelcase.com/products/office-chairs/gesture/" target="_blank" rel="noopener">Steelcase's current product page</a> lists an upright back lock and optional headrest and additional lumbar support.</p>
-<p>For a mixed-device desk, test the arms while using the keyboard, then a tablet or controller if those are part of your routine. Avoid judging the range only by moving an empty chair's controls through their extremes. What matters is whether the pads remain useful when you are seated and whether they interfere with the desk apron.</p>
-<p>Seat-depth adjustment can help you find a position within the chair's design range, but it does not make the chair fit every person. Check the front edge with your back supported, and try the back-tension setting rather than assuming the showroom position is correct. If you are considering a headrest, evaluate that exact version instead of treating an aftermarket attachment as equivalent.</p>
+<p>For a mixed-device desk, test the arms while using the keyboard, then a tablet or controller if those are part of your routine. What matters is whether the pads remain useful when you are seated and whether they interfere with the desk apron.</p>
+<p>Seat-depth adjustment can help you find a position within the chair's design range, but it does not make the chair fit every person. Check the front edge with your back supported, and try the back-tension setting rather than assuming the showroom position is correct.</p>
 <ul><li><strong>Pros:</strong> an upholstered seat, adjustable seat depth and articulating arms to evaluate for varied tasks.</li><li><strong>Cons:</strong> the adjustments still have finite ranges; optional features change the order; a showroom configuration may differ from the listing.</li></ul>
-<p><strong>Skip this if</strong> you dislike the seat or cannot make the arm position work at your desk. Do not keep it solely because someone called its arms the most adjustable on the market; we have not tested that ranking.</p>
-<p><a href="https://www.amazon.com/dp/B016OIF2JU?tag=althcu-20" target="_blank" rel="sponsored noopener">Click Here to Buy on Amazon</a></p>
+<p><strong>Skip this if</strong> you dislike the seat or cannot make the arm position work at your desk.</p>
+<p><a href="https://www.amazon.com/dp/B016OIF2JU?tag=althcu-20" target="_blank" rel="sponsored noopener">See the Steelcase Gesture on Amazon</a></p>
 <h2>How do you run a useful chair trial?</h2>
-<p>Use a repeatable task and a realistic desk height. Adjust the chair according to its instructions, then type, use the mouse and read the screen in your usual way. Compare the resulting position and ease of adjustment, rather than assigning a numerical comfort score after a brief sit.</p>
+<p>Use a repeatable task and a realistic desk height. Adjust the chair according to its instructions, then type, use the mouse and read the screen in your usual way.</p>
 <p>Bring measurements from your own desk: underside clearance, keyboard height and the space available for the chair base. A chair can feel excellent in an open showroom while being blocked by a drawer pedestal at home. Include the route for moving away from the desk, especially if a large base would obstruct a narrow room.</p>
-<p>If two people share the chair, have each person try it separately and practice changing settings. Aeron's size selection and Gesture's adjustable depth are different approaches, but neither automatically solves a shared-desk problem. Record which settings need changing so that the second person is not judging the chair in the first person's position.</p>
+<p>If two people share the chair, have each person try it separately and practice changing settings. Aeron's size selection and Gesture's adjustable depth are different approaches, but neither automatically solves a shared-desk problem.</p>
 <h2>What should you check before buying refurbished or used?</h2>
 <p>Identify who refurbished the chair, what work was done and who provides the warranty. A reseller's warranty is not automatically the manufacturer's warranty. Ask about replacement components, adjustment operation and return transport, and inspect photographs of the actual unit rather than a stock image.</p>
 <p>For Aeron, confirm Classic versus the current design and the frame size. For Gesture, confirm the chair rather than stool form and any advertised headrest or lumbar option. Request a written description of cosmetic wear and functional defects. An unexplained missing lever, damaged suspension surface or unstable component should be resolved before payment.</p>
-<p>For a new chair, verify the seller and the policy applicable to your region and use. Warranty length alone does not explain coverage, exclusions, transferability or how a claim is handled. Save the configured order and proof of purchase. Compare that support route separately from the possibility of returning a chair whose fit you simply dislike.</p>
+<p>For a new chair, verify the seller and the policy applicable to your region and use. Save the order and proof of purchase, and check the return window separately from the warranty.</p>
 <h2>Which should you start with?</h2>
-<p><strong>Start here:</strong> try Aeron when its suspension surface and one of its frame sizes appeal to you; try Gesture when you prefer foam and want to evaluate seat-depth and arm adjustment. Use the exact configuration in the comparison. A product card or search result is a shopping lead, not a substitute for that fit check.</p>
-<p><strong>Skip this first:</strong> claims that one chair cures discomfort, always runs cooler or guarantees all-day productivity. We have not established those outcomes. A chair you can configure and try is a stronger purchase than a familiar premium name bought with unresolved size or condition questions.</p>
-<p>For a different price and design shortlist, read <a href="/wfh/autonomous-ergochair-pro-vs-hinomi-h1-pro">ErgoChair Pro vs an identified H1 Pro</a>. The <a href="/wfh">WFH hub</a> connects the chair decision with desk and input-device choices.</p>
-<p><em>Research checked October 18, 2026 against the linked manufacturer specifications. No hands-on comfort, temperature, durability or medical-outcome measurements are claimed.</em></p>
+<p><strong>Start here:</strong> try Aeron when its suspension surface and one of its frame sizes appeal to you; try Gesture when you prefer foam and want to evaluate seat-depth and arm adjustment.</p>
+<p><strong>Skip this first:</strong> claims that one chair cures discomfort, always runs cooler or guarantees all-day productivity.</p>
+<p>For lower-priced options, read <a href="/wfh/autonomous-ergochair-pro-vs-hinomi-h1-pro">ErgoChair Pro vs an identified H1 Pro</a> or <a href="/wfh/secretlab-titan-evo-vs-ergotune-supreme">Secretlab Titan Evo vs ErgoTune Supreme</a>. The <a href="/wfh">WFH hub</a> connects the chair decision with desk and input-device choices.</p>
+<p><em>Specs first checked October 18, 2026 against the linked manufacturer pages; reviewed December 23, 2026 by Casey Rowan. No hands-on comfort, temperature, durability or medical-outcome measurements are claimed.</em></p>
 
 `,
   },

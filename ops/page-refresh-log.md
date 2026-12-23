@@ -74,3 +74,4 @@ Format: date | path | action | note
 2026-12-23 | /wfh/ergotron-lx-vs-amazon-basics-monitor-arm | improved | direct answer with specs first, Casey Rowan byline, filler cut, Basics /dp/ button added; LX stays a labeled search (no confirmed ASIN); home-office link added
 2026-12-23 | /books/best-picture-books-for-toddlers | improved | ranked answer first with years, year column, /dp/ buttons for all 5 (3 added: Wild Things, Dragons Love Tacos, Pigeon), filler cut, early chapter books link added
 2026-12-23 | /beauty/dyson-airstrait-vs-ghd-duet-style | improved | 3-line quick answer under the verdict, product-named buy buttons, filler cut, fine-hair Airwrap link added (2 related links kept)
+2026-12-23 | /wfh/herman-miller-aeron-vs-steelcase-gesture | improved | 3-line quick answer, product-named buy buttons (Gesture /dp/, Aeron stays labeled search), filler cut, used-Aeron and Secretlab links added
