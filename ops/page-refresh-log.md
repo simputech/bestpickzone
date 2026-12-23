@@ -67,3 +67,4 @@ Format: date | path | action | note
 2026-12-23 | /books/best-action-adventure-books | improved | ranked answer first with years, year column, hedging filler cut, Lee Child link added (spy thriller + war novels kept)
 2026-12-23 | /wfh/best-products-for-your-home-office | improved | direct answer first (3 buys first + named picks), hedging and legacy-model filler cut; E7 and Ergotron LX stay labeled searches (no confirmed ASIN); 6 internal links kept
 2026-12-23 | /books/best-ww2-books | improved | ranked answer first with years for all 10, year column, hedging filler cut, history-books link added in body (war novels, military fiction kept)
+2026-12-23 | /books/best-books-about-space-and-astronomy | improved | ranked answer first with years, year column, filler cut, noindexed nature link swapped for space opera guide (audiobooks link kept)
