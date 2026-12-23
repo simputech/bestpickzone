@@ -7,4 +7,9 @@ export const cheaperAlternativesNav: { href: string; label: string }[] = [
   { href: '/cheaper-alternatives/tide-pods', label: 'Instead of Tide PODS' },
   { href: '/cheaper-alternatives/duracell-aa-batteries', label: 'Instead of Duracell' },
   { href: '/cheaper-alternatives/dove-body-wash', label: 'Instead of Dove' },
+  { href: '/cheaper-alternatives/glad-forceflex-trash-bags', label: 'Instead of Glad' },
+  { href: '/cheaper-alternatives/brita-water-filters', label: 'Instead of Brita' },
+  { href: '/cheaper-alternatives/pampers-diapers', label: 'Instead of Pampers' },
+  { href: '/cheaper-alternatives/cascade-dishwasher-pods', label: 'Instead of Cascade' },
+  { href: '/cheaper-alternatives/ziploc-storage-bags', label: 'Instead of Ziploc' },
 ]
