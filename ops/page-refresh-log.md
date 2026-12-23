@@ -64,3 +64,4 @@ Format: date | path | action | note
 2026-12-22 | /books/best-malcolm-gladwell-books | improved | ranked answer first with years, filler cut, 2 internal links
 2026-12-22 | /books/best-mark-manson-books | improved | ranked answer first with years, year column, 10th-anniversary edition note (bookseller listing Jan 26 2027), filler cut, 4 internal links kept
 2026-12-23 | /books/genre-fiction/best-spy-thriller-books | improved | ranked answer first with years, all 9 books in the table with years, hedging filler cut, 2 internal links added (action-adventure, Lee Child)
+2026-12-23 | /books/best-action-adventure-books | improved | ranked answer first with years, year column, hedging filler cut, Lee Child link added (spy thriller + war novels kept)
