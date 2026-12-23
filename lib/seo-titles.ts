@@ -70,6 +70,9 @@ export const SEO_TITLES: Record<string, string> = {
   '/wfh/fully-jarvis-vs-uplift-v2-standing-desk': 'Fully Jarvis vs. Uplift V2 Standing Desk (2026)',
   '/wfh/secretlab-titan-evo-vs-ergotune-supreme': 'Secretlab Titan Evo vs. ErgoTune Supreme: Foam or Mesh?',
   '/wfh/standing-desk-setup-for-dual-monitor-ultrawide-workflow': 'Standing Desk for Dual Monitors or Ultrawide: Setup',
+  '/mahjong/best-mahjong-racks-pushers-oversized-tiles': 'Mahjong Racks for Oversized Tiles: 20-Inch Sets',
+  '/wfh/best-portable-monitors-under-100-ebay': 'Portable Monitors Under $100 on eBay: What Works',
+  '/wfh/best-used-herman-miller-aeron-chairs-ebay': 'Used Aeron on eBay: Size, Condition, Warranty',
 }
 
 export function getSeoTitle(canonicalUrl?: string): string | undefined {
