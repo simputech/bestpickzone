@@ -12,6 +12,7 @@ export const metadata: Metadata = withSeo(withArticleMetadataDefaults({
 }, { category: 'shopping', metadataType: 'website' }), '/')
 
 const shoppingPaths = [
+  { href: '/cheaper-alternatives', title: 'Cheaper Alternatives', need: 'Pay less for the staples you restock', description: 'Swap name-brand paper towels, detergent and batteries for cheaper picks, with the cost per unit and the quality gap spelled out.' },
   { href: '/coffee', title: 'Coffee', need: 'Make room for your daily brew', description: 'Choose a brewing method, then check counter height, grinder needs, and whether accessories fit your machine.' },
   { href: '/wfh', title: 'Work from home', need: 'Fix the part of your desk that gets in the way', description: 'Start with screen placement, laptop connections, chair fit, or call lighting before adding more equipment.' },
   { href: '/home-kitchen', title: 'Home & Kitchen', need: 'Buy for the meals and spaces you use', description: 'Compare appliances, compatible attachments, dorm essentials, and outdoor gear by use, cleanup, and storage.' },

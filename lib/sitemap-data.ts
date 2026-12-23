@@ -7,6 +7,7 @@ import { authorRankingGuides } from './author-ranking-guides'
 import { categories } from './deals/recommend'
 import { bountyArticles, bountyUpdatedDate, bountyVideoSlug } from './bounty-data'
 import { buyingGuides, guideDate } from './buying-guide-data'
+import { swaps, swapPath, CHEAPER_ALTERNATIVES_PATH } from './cheaper-alternatives'
 import { articlesData, getBookPath } from '@/lib/books-data'
 import { beautyComparisonArticles, coffeeComparisonArticles, wfhComparisonArticles } from '@/lib/comparison-html-articles'
 
@@ -127,6 +128,8 @@ export const mainPages: SitemapEntry[] = [
   { url: `${baseUrl}/home-kitchen/best-picnic-essentials`, lastModified: '2026-10-28', changeFrequency: 'monthly', priority: 0.8 },
   ...buyingGuides.filter(g => (g.silo === 'mahjong' || g.silo === 'home-kitchen')).map(g => ({ url: `${baseUrl}${g.path ?? `/${g.silo}/${g.slug}`}`, lastModified: g.date ?? guideDate, changeFrequency: 'monthly' as const, priority: 0.85 })),
   { url: `${baseUrl}/`, lastModified: '2026-12-22', changeFrequency: 'weekly', priority: 1.0 },
+  { url: `${baseUrl}${CHEAPER_ALTERNATIVES_PATH}`, lastModified: swaps.reduce((d, s) => (s.updated > d ? s.updated : d), '2026-12-23'), changeFrequency: 'weekly', priority: 0.9 },
+  ...swaps.map(s => ({ url: `${baseUrl}${swapPath(s.slug)}`, lastModified: s.updated, changeFrequency: 'monthly' as const, priority: 0.85 })),
   { url: `${baseUrl}/tech`, lastModified: '2026-12-13', changeFrequency: 'weekly', priority: 0.9 },
   { url: `${baseUrl}/tech/kindle-and-e-readers`, lastModified: '2026-12-13', changeFrequency: 'weekly', priority: 0.88 },
   { url: `${baseUrl}/about`, lastModified: '2026-12-13', changeFrequency: 'yearly', priority: 0.4 },

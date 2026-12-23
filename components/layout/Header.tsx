@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
+import { cheaperAlternativesNav } from '@/lib/cheaper-alternatives-nav'
 
 type NavItem = {
   label: string
@@ -11,6 +12,7 @@ type NavItem = {
 
 const navItems: NavItem[] = [
   { href: '/daily-deals', label: 'Daily Deals' },
+  { label: 'Cheaper Alternatives', children: cheaperAlternativesNav },
   {
     label: 'Books',
     children: [
