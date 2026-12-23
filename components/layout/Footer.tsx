@@ -8,21 +8,21 @@ const authorLinks = [
   { href: '/books/best-stephen-king-books', label: 'Stephen King' },
   { href: '/books/best-colleen-hoover-books', label: 'Colleen Hoover' },
   { href: '/books/best-malcolm-gladwell-books', label: 'Malcolm Gladwell' },
-  { href: '/books/best-neil-gaiman-books', label: 'Neil Gaiman' },
-  { href: '/books/best-haruki-murakami-books', label: 'Haruki Murakami' },
+  { href: '/books/best-dan-brown-books', label: 'Dan Brown' },
+  { href: '/books/best-jk-rowling-books', label: 'J.K. Rowling' },
 ]
 
 const genreLinks = [
-  { href: '/books/best-psychological-thrillers', label: 'Psychological Thrillers' },
-  { href: '/books/best-fantasy-series-for-adults', label: 'Fantasy Series' },
+  { href: '/books/genre-fiction/best-spy-thriller-books', label: 'Spy Thrillers' },
+  { href: '/books/best-action-adventure-books', label: 'Action and Adventure' },
   { href: '/books/best-horror-novels', label: 'Horror Novels' },
-  { href: '/books/best-romantasy-books', label: 'Romantasy' },
+  { href: '/books/top-fantasy-romance-novels', label: 'Fantasy Romance' },
   { href: '/books/genre-fiction/best-historical-fiction-books', label: 'Historical Fiction' },
 ]
 
 const popularLinks = [
   { href: '/books/best-beach-reads', label: 'Best Beach Reads' },
-  { href: '/books/best-book-club-books', label: 'Best Book Club Books' },
+  { href: '/books/reader-picks/best-true-crime-books', label: 'Best True Crime Books' },
   { href: '/books/best-audiobooks-on-audible', label: 'Best Audiobooks' },
   { href: '/books/best-feel-good-books', label: 'Best Feel-Good Books' },
   { href: '/books/best-books-of-all-time', label: 'Best Books of All Time' },
@@ -161,7 +161,6 @@ export default function Footer() {
           <p className="flex flex-wrap gap-4 text-sm text-gray-300">
             <Link href="/deals" className="underline hover:text-white">Find a product</Link>
             <Link href="/deal-alerts" className="underline hover:text-white">Watchlist & alerts</Link>
-            <a href="https://winblackfriday.com/deal-checker" className="underline hover:text-white">Check a discount</a>
             <Link href="/about" className="underline hover:text-white">About</Link>
             <Link href="/how-we-pick" className="underline hover:text-white">How we pick</Link>
             <Link href="/disclosure" className="underline hover:text-white">Affiliate disclosure</Link>
