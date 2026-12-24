@@ -108,3 +108,4 @@ Format: date | path | action | note
 2026-12-24 | /books/self-help/best-self-help-books-2026 | improved | answer first with years by goal, hedging filler cut, James Clear and leadership links added (personal finance link kept)
 2026-12-24 | /books/best-books-for-high-school-students | checked | already rewritten Dec 23 in 49ff83d (answer first, /dp/ buttons, links indexable); no change needed
 2026-12-24 | /beauty/laneige-lip-sleeping-mask-vs-rhode-peptide | improved | quick answer with brand prices checked today (Laneige $25/20 g, Rhode $20/10 ml), Casey Rowan byline, filler cut, acne guide link added
+2026-12-24 | /coffee/best-used-breville-espresso-machines-ebay | improved | direct answer first, hedging filler cut, Bambino Plus vs Gaggia link added; eBay search links kept (eBay affiliate page, no Amazon buttons)
