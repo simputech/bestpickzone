@@ -78,3 +78,23 @@ Format: date | path | action | note
 2026-12-24 | /books/best-cozy-mystery-series-to-read | improved | ranked answer first with years, year column, Thursday Murder Club search swapped for /dp/ (ISBN 9781984880987 at PRH), filler cut, Christie vs Doyle link added
 2026-12-24 | /books/genre-fiction/best-historical-fiction-books | improved | answer first with years, years on all 13 timeline entries, Casey Rowan byline, /dp/ for Underground Railroad and Outlander (were searches), filler cut, WW2 books link added
 2026-12-24 | /books/self-help/best-james-clear-books | improved | direct answer first (2 Clear books with dates + best next reads), stale correction note cut, Casey Rowan byline, filler cut, self-help 2026 link added
+2026-12-23 | /books/best-books-of-all-time | improved | new search title and description; ranked answer first with years, plot and difficulty table, plain-English rewrite, hedging cut, buy links moved under each book
+2026-12-23 | /books/best-history-books | improved | new search title and description; ranked answer first with years, year column, plain-English rewrite, hedging cut, buy links moved under each book
+2026-12-23 | /books/best-books-for-reluctant-readers | improved | new search title and description; ranked answer first, page-format table, plain-English rewrite for parents, hedging cut
+2026-12-23 | /books/best-books-if-you-loved-harry-potter | improved | new search title and description; ranked answer first with years and ages, kids vs adults split, plain-English rewrite, unfinished-series warning kept
+2026-12-23 | /home-kitchen/kitchenaid-pasta-roller-vs-pasta-press | improved | new search title and description; plain-English rewrite, how each attachment works, filler cut; all model numbers, /dp/ links and sources kept
+2026-12-23 | /books/best-self-help-books | improved | new search title and description; ranked answer first with years, year column, plain-English rewrite, hedging cut
+2026-12-23 | /books/best-stephen-king-books | improved | new search title and description; ranked answer first, plain-English rewrite, which-first section, hedging cut
+2026-12-23 | /books/best-science-fiction-books | improved | new search title and description; ranked answer first with years, year column, plain-English rewrite, hedging cut
+2026-12-23 | /books/best-horror-novels | improved | new search title and description; ranked answer first with years, kind-of-scary table, plain-English rewrite, noindexed gothic link swapped for psychological thrillers
+2026-12-23 | /books/best-classic-novels | improved | new search title and description; ranked answer first with years, plain-English rewrite, edition advice, hedging cut
+2026-12-23 | /books/best-dystopian-novels | improved | new search title and description; ranked answer first with years, plain-English rewrite, hedging cut
+2026-12-23 | /books/best-business-books | improved | new search title and description; ranked answer first with years, pick-by-problem framing, plain-English rewrite, hedging cut
+2026-12-23 | /books/best-personal-finance-books | improved | new search title and description; ranked answer first with years, plain-English rewrite, not-financial-advice note, CFPB worksheet link kept
+2026-12-23 | /books/best-biographies-and-memoirs | improved | new search title and description; ranked answer first with years, plain-English rewrite, noindexed book-club link swapped for history books
+2026-12-23 | /books/best-war-novels | improved | new search title and description; ranked answer first with years, war column, plain-English rewrite, hedging cut
+2026-12-23 | /books/best-books-for-high-school-students | improved | new search title and description; ranked answer first with grade fit, parents-should-know column, plain-English rewrite, test-prep links kept
+2026-12-23 | /books/best-audiobooks-on-audible | improved | new search title and description; ranked answer first with narrators, plain-English rewrite, no-listening-test note kept, runtimes kept
+2026-12-23 | /books/best-literary-fiction | improved | new search title and description; ranked answer first with years, plain-English rewrite, content warnings kept, noindexed book-club link swapped for genre fiction hub
+2026-12-23 | /books/best-feel-good-books | improved | new search title and description; ranked answer first with years, sad-part column, plain-English rewrite, content notes kept, crisis-line note added
+2026-12-23 | /books/best-romantic-comedy-books | improved | new search title and description; ranked answer first by trope, heat-level column, plain-English rewrite, noindexed Nora Roberts link swapped for Hoover vs Henry

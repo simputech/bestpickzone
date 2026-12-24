@@ -51,7 +51,7 @@ export const standaloneBookPages: SitemapEntry[] = [
   { url: `${baseUrl}/books/self-help`, lastModified: '2026-10-03', changeFrequency: 'weekly', priority: 0.9 },
   { url: `${baseUrl}/books/kids-and-ya`, lastModified: '2026-12-07', changeFrequency: 'weekly', priority: 0.9 },
   { url: `${baseUrl}/books/reader-picks`, lastModified: '2026-10-03', changeFrequency: 'weekly', priority: 0.9 },
-  { url: `${baseUrl}/books/best-stephen-king-books`, lastModified: '2026-10-29', changeFrequency: 'monthly', priority: 0.88 },
+  { url: `${baseUrl}/books/best-stephen-king-books`, lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.88 },
   { url: `${baseUrl}/books/haruki-murakami-reading-order`, lastModified: '2026-10-29', changeFrequency: 'monthly', priority: 0.88 },
   { url: `${baseUrl}/books/books-like-it-ends-with-us`, lastModified: '2026-10-29', changeFrequency: 'monthly', priority: 0.88 },
   { url: `${baseUrl}/books/best-spy-thrillers-realistic`, lastModified: '2026-10-29', changeFrequency: 'monthly', priority: 0.88 },
