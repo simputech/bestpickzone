@@ -128,7 +128,7 @@ export default function Page({ params }: { params: { slug: string } }) {
         <section id="before-buying" className="shopping-guide-prose">
           <h2>Before you buy</h2>
           <ul className="shopping-checklist">{guide.checks.map((check) => <li key={check}>{check}</li>)}</ul>
-          <p>Live prices, stock and price history are not checked here. If you already have an offer, <a href="https://winblackfriday.com/deal-checker">check your offer on WinBlackFriday</a>; its result depends on the information you enter.</p>
+          <p>Live prices, stock and price history are not checked here, so compare the current listing and return terms yourself before you buy. <Link href="/how-we-pick">How we pick</Link> explains what our guides check and what they leave out.</p>
         </section>
         <section id="shopping-questions" className="shopping-guide-prose">
           <h2>Questions about {c.title.toLowerCase()}</h2>
@@ -161,7 +161,7 @@ export default function Page({ params }: { params: { slug: string } }) {
           <Link href="/deals">Explore all shopping categories →</Link>
           <p>
             <Link href="/deal-alerts">Save a product target</Link> ·{" "}
-            <a href="https://winblackfriday.com/deal-checker">Check an offer</a>
+            <Link href="/how-we-pick">How we pick</Link>
           </p>
         </div>
       </section>
