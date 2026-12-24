@@ -76,3 +76,4 @@ Format: date | path | action | note
 2026-12-23 | /beauty/dyson-airstrait-vs-ghd-duet-style | improved | 3-line quick answer under the verdict, product-named buy buttons, filler cut, fine-hair Airwrap link added (2 related links kept)
 2026-12-23 | /wfh/herman-miller-aeron-vs-steelcase-gesture | improved | 3-line quick answer, product-named buy buttons (Gesture /dp/, Aeron stays labeled search), filler cut, used-Aeron and Secretlab links added
 2026-12-24 | /books/best-cozy-mystery-series-to-read | improved | ranked answer first with years, year column, Thursday Murder Club search swapped for /dp/ (ISBN 9781984880987 at PRH), filler cut, Christie vs Doyle link added
+2026-12-24 | /books/genre-fiction/best-historical-fiction-books | improved | answer first with years, years on all 13 timeline entries, Casey Rowan byline, /dp/ for Underground Railroad and Outlander (were searches), filler cut, WW2 books link added

@@ -11,7 +11,7 @@ const pageUrl = 'https://bestpickzone.com/books/genre-fiction/best-historical-fi
 
 const article = loadRawHtmlArticle('app/books/genre-fiction/best-historical-fiction-books/article-source.html', pageUrl)
 
-export const metadata: Metadata = withSeo(withArticleMetadataDefaults(article.metadata, { modifiedTime: '2026-10-18', url: pageUrl }), "/books/genre-fiction/best-historical-fiction-books")
+export const metadata: Metadata = withSeo(withArticleMetadataDefaults(article.metadata, { modifiedTime: '2026-12-24', url: pageUrl }), "/books/genre-fiction/best-historical-fiction-books")
 
 export default function Page() {
   return <RawHtmlCommerceArticle article={article} path="/books/genre-fiction/best-historical-fiction-books" />
