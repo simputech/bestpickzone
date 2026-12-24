@@ -96,6 +96,10 @@
     @apply mb-5 ml-6 list-disc space-y-2 text-base leading-relaxed text-gray-700;
   }
 
+  .comparison-html ol {
+    @apply mb-5 ml-6 list-decimal space-y-2 text-base leading-relaxed text-gray-700;
+  }
+
   .comparison-html table {
     @apply mb-8 w-full border-collapse overflow-hidden rounded-2xl border border-gray-200 text-left text-sm;
   }

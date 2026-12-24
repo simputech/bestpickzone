@@ -75,12 +75,12 @@ export const authorRankingGuides = [
     "author": "Tana French",
     "title": "Best Tana French Books: Six Picks and Where to Start",
     "seoTitle": "Best Tana French Books Ranked: Where to Start",
-    "description": "Find the best Tana French books for family secrets, dark academia and rural suspense, with clear starting points and Dublin Murder Squad reading order.",
+    "description": "The best Tana French books ranked, with where to start, the Dublin Murder Squad in order, and the Cal Hooper trilogy that ends with The Keeper (2026).",
     "path": "/books/authors/best-tana-french-books",
     "canonical": "https://bestpickzone.com/books/authors/best-tana-french-books",
     "published": "2026-10-14",
-    "verified": "2026-10-14",
-    "words": 1535,
+    "verified": "2026-12-24",
+    "words": 1617,
     "topPick": "Faithful Place"
   },
   {
@@ -111,12 +111,12 @@ export const authorRankingGuides = [
     "author": "Anthony Horowitz",
     "title": "Best Anthony Horowitz Books: Seven Adult Mysteries Ranked",
     "seoTitle": "Best Anthony Horowitz Books: Adult Mysteries Ranked",
-    "description": "Choose the best Anthony Horowitz mysteries, from Magpie Murders to Hawthorne, with seven ranked picks, clear reader fit and separate series reading orders.",
+    "description": "The best Anthony Horowitz mysteries ranked, from Magpie Murders to Hawthorne, with both series in order and the 2027 release, The Vanishing Jury.",
     "path": "/books/authors/best-anthony-horowitz-books",
     "canonical": "https://bestpickzone.com/books/authors/best-anthony-horowitz-books",
     "published": "2026-10-14",
-    "verified": "2026-10-14",
-    "words": 1680,
+    "verified": "2026-12-24",
+    "words": 1822,
     "topPick": "Magpie Murders"
   }
 ] as const

@@ -147,3 +147,28 @@ Format: date | path | action | note
 2026-12-24 | /home-kitchen/secret-santa-gifts | checked | seasonal page written without fixed dates or prices, so it stays accurate after Dec 25; answer-first already; no change needed
 2026-12-24 | /home-kitchen/stocking-stuffers-under-10 | checked | seasonal page written without fixed dates or prices, so it stays accurate after Dec 25; answer-first already; no change needed
 2026-12-24 | /home-kitchen/white-elephant-gift-ideas | checked | seasonal page written without fixed dates or prices, so it stays accurate after Dec 25; answer-first already; no change needed
+2026-12-24 | /books/self-help/best-personal-finance-books-young-adults | improved | rewritten in plain English with a direct answer, ranked list and years, comparison table, and pick it if / skip it if for each book
+2026-12-24 | /books/authors/best-patrick-radden-keefe-books | improved | rewritten in plain English with a direct answer, ranked list and years, comparison table, and pick it if / skip it if for each book
+2026-12-24 | /books/genre-fiction/best-civil-war-soldier-memoirs | improved | rewritten in plain English with a direct answer, ranked list and years, comparison table, and pick it if / skip it if for each book
+2026-12-24 | /mahjong/mahjong-set-vs-mahjong-card | improved | added 2026 or 2027 card advice with the pre-order date; review date updated
+2026-12-24 | /coffee/best-espresso-grinders-for-breville-bambino | improved | direct answer first, current prices, Encore ESP Pro added, filler cut
+2026-12-24 | /books/authors/best-anthony-horowitz-books | improved | ranked list with years, series years, The Vanishing Jury (2027) added
+2026-12-24 | /books/authors/best-tana-french-books | improved | ranked list with years, series years, The Keeper (2026) update
+2026-12-24 | /books/best-books-for-girls-ages-8-12 | improved | rewritten in plain English with a direct answer, ranked list and years, comparison table, and pick it if / skip it if for each book
+2026-12-24 | /coffee/best-dedica-upgrades | improved | direct answer first; table of which Dedica models need a steam wand change
+2026-12-24 | /books/best-dark-romance-novels | improved | rewritten in plain English with a direct answer, ranked list and years, comparison table, and pick it if / skip it if for each book
+2026-12-24 | /books/best-fantasy-books-for-teens | improved | rewritten in plain English with a direct answer, ranked list and years, comparison table, and pick it if / skip it if for each book
+2026-12-24 | /books/best-nora-roberts-books | improved | rewritten in plain English with a direct answer, ranked list and years, comparison table, and pick it if / skip it if for each book
+2026-12-24 | /books/best-psat-prep-books | improved | National Merit score section with recent cutoffs, 2026 test window, book details corrected
+2026-12-24 | /books/reader-picks/best-book-lights-for-reading-in-bed | checked | picks and tradeoffs still make sense; Glocusent details compared with its manual and retailer listings; no change needed
+2026-12-24 | /tech/kindle-models-history | improved | missing models added, 2026 line and launch prices, how to tell which Kindle you have
+2026-12-24 | /about | checked | read in full; accurate and the pen name is disclosed; no change needed
+2026-12-24 | /books/2027-reading-challenge | improved | exact book links, months sorted by length, content notes, links to better lists
+2026-12-24 | /books/ap-biology-prep-books-barrons-vs-princeton-review | improved | verdict, page counts, prices and test counts rechecked at the publishers; May 2027 exam format from the College Board
+2026-12-24 | /books/ap-calculus-prep-books-barrons-vs-princeton-review | improved | added the new 42-question multiple-choice timing for May 2027; page counts and verdict corrected
+2026-12-24 | /books/ap-english-language-prep-books-barrons-vs-princeton-review | improved | verdict, page counts, prices and test counts rechecked at the publishers; May 2027 exam format from the College Board
+2026-12-24 | /books/ap-english-literature-prep-books-barrons-vs-princeton-review | improved | verdict, page counts, prices and test counts rechecked at the publishers; May 2027 exam format from the College Board
+2026-12-24 | /books/ap-human-geography-prep-books-barrons-vs-princeton-review | improved | verdict, page counts, prices and test counts rechecked at the publishers; May 2027 exam format from the College Board
+2026-12-24 | /books/ap-psychology-prep-books-barrons-vs-princeton-review | improved | verdict, page counts, prices and test counts rechecked at the publishers; May 2027 exam format from the College Board
+2026-12-24 | /books/ap-statistics-prep-books-barrons-vs-princeton-review | improved | corrected: May 2027 exam is new and fully digital (old page said handwritten); topics removed, new question counts, verdict and FAQ updated
+2026-12-24 | /books/ap-us-government-prep-books-barrons-vs-princeton-review | improved | added the four new required documents; verdict changed to the book that covers them

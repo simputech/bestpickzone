@@ -18,6 +18,7 @@ export type AuthorRankingArticle = {
   path: string
   canonical: string
   published: string
+  updated?: string
   verified: string
   words: number
   topPick: string
@@ -34,7 +35,7 @@ export function authorRankingMetadata(article: AuthorRankingArticle): Metadata {
     alternates: { canonical: article.canonical },
   }, {
     publishedTime: `${article.published}T00:00:00Z`,
-    modifiedTime: `${article.published}T00:00:00Z`,
+    modifiedTime: `${article.updated ?? article.published}T00:00:00Z`,
     category: 'authors',
     authorName: SITE_AUTHOR_NAME,
   }), article.path)
@@ -62,7 +63,7 @@ export default function AuthorRankingArticlePage({ article, bookProducts }: { ar
         headline: article.title,
         description: article.description,
         datePublished: `${article.published}T00:00:00Z`,
-        dateModified: `${article.published}T00:00:00Z`,
+        dateModified: `${article.updated ?? article.published}T00:00:00Z`,
         author: siteAuthorSchema,
         publisher: { '@type': 'Organization', name: 'BestPickZone', url: 'https://bestpickzone.com' },
         mainEntityOfPage: article.canonical,
@@ -99,7 +100,7 @@ export default function AuthorRankingArticlePage({ article, bookProducts }: { ar
           <header className="mb-8 border-b border-slate-200 pb-7">
             <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-slate-600">Author reading guide · {Math.ceil(article.words / 220)} min read</p>
             <h1 className="mb-4 text-3xl font-extrabold leading-tight text-gray-900 sm:text-5xl">{article.title}</h1>
-            <p className="mb-4 text-sm text-gray-600">By <Link href="/about" className="underline">{SITE_AUTHOR_NAME}</Link> · Published <time dateTime={article.published}>{displayDate(article.published)}</time> · Sources checked <time dateTime={article.verified}>{displayDate(article.verified)}</time></p>
+            <p className="mb-4 text-sm text-gray-600">By <Link href="/about" className="underline">{SITE_AUTHOR_NAME}</Link> · Published <time dateTime={article.published}>{displayDate(article.published)}</time>{article.updated && <> · Updated <time dateTime={article.updated}>{displayDate(article.updated)}</time></>} · Sources checked <time dateTime={article.verified}>{displayDate(article.verified)}</time></p>
             <p className="affiliate-disclosure">As an Amazon Associate we earn from qualifying purchases. {bookProducts ? 'Shopping links lead to the featured Amazon edition, or to an Amazon search when a matching listing is unavailable. Check the edition, language and format before buying.' : 'Shopping links below are Amazon searches for the named book and author; check the edition, language and format before buying.'}</p>
           </header>
 
