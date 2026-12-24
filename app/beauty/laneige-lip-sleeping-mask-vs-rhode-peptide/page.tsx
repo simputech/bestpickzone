@@ -14,7 +14,7 @@ const article = loadRawHtmlArticle(
   pageUrl
 )
 
-export const metadata: Metadata = withSeo(withArticleMetadataDefaults(article.metadata, { modifiedTime: '2026-12-20', url: pageUrl }), "/beauty/laneige-lip-sleeping-mask-vs-rhode-peptide")
+export const metadata: Metadata = withSeo(withArticleMetadataDefaults(article.metadata, { modifiedTime: '2026-12-24', url: pageUrl }), "/beauty/laneige-lip-sleeping-mask-vs-rhode-peptide")
 
 export default function Page() {
   return <RawHtmlCommerceArticle article={article} path="/beauty/laneige-lip-sleeping-mask-vs-rhode-peptide" />

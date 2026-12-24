@@ -106,3 +106,5 @@ Format: date | path | action | note
 2026-12-24 | /books/best-books-for-entrepreneurs | improved | new search title and description; ranked answer first with years, plain-English rewrite, hedging cut, original source-review date kept
 2026-12-24 | /coffee/breville-bambino-plus-vs-gaggia-classic-pro | improved | quick-facts paragraph after the verdict, hedging filler cut, used-Breville link added; Bambino Plus button now /dp/B07JVD78TT via verified-ASIN table (Gaggia stays a search, no confirmed ASIN)
 2026-12-24 | /books/self-help/best-self-help-books-2026 | improved | answer first with years by goal, hedging filler cut, James Clear and leadership links added (personal finance link kept)
+2026-12-24 | /books/best-books-for-high-school-students | checked | already rewritten Dec 23 in 49ff83d (answer first, /dp/ buttons, links indexable); no change needed
+2026-12-24 | /beauty/laneige-lip-sleeping-mask-vs-rhode-peptide | improved | quick answer with brand prices checked today (Laneige $25/20 g, Rhode $20/10 ml), Casey Rowan byline, filler cut, acne guide link added
