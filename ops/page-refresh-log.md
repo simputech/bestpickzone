@@ -109,3 +109,29 @@ Format: date | path | action | note
 2026-12-24 | /books/best-books-for-high-school-students | checked | already rewritten Dec 23 in 49ff83d (answer first, /dp/ buttons, links indexable); no change needed
 2026-12-24 | /beauty/laneige-lip-sleeping-mask-vs-rhode-peptide | improved | quick answer with brand prices checked today (Laneige $25/20 g, Rhode $20/10 ml), Casey Rowan byline, filler cut, acne guide link added
 2026-12-24 | /coffee/best-used-breville-espresso-machines-ebay | improved | direct answer first, hedging filler cut, Bambino Plus vs Gaggia link added; eBay search links kept (eBay affiliate page, no Amazon buttons)
+2026-12-24 | /books/best-books-on-habits-and-productivity | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-books-on-psychology | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-books-about-money-and-wealth | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-books-for-introverts | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-books-on-creativity | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/reader-picks/best-books-like-da-vinci-code | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-cozy-mystery-books | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/genre-fiction/best-legal-thriller-books | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-psychological-thrillers-with-mind-bending-twists | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-cyberpunk-novels-all-time | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-classic-childrens-books | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-short-classic-books-for-a-flight | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-short-story-collections | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-toni-morrison-books | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-ya-fantasy-series | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-ya-coming-of-age-books | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/books-like-project-hail-mary | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/books-like-the-housemaid | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/books-like-where-the-crawdads-sing | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/books-like-lessons-in-chemistry | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/books-like-the-seven-husbands-of-evelyn-hugo | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/agatha-christie-hercule-poirot-in-order | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-sports-books | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-travel-books | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-ya-romance-books | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-books-set-in-paris | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick

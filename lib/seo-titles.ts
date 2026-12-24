@@ -36,7 +36,7 @@ export const SEO_TITLES: Record<string, string> = {
   '/books/reader-picks': 'Book Lists for Beach Reads, Book Clubs & More',
   '/books/reader-picks/best-action-adventure-books-for-men': "Action-Adventure Books for Men: Six Starting Points",
   '/books/reader-picks/best-books-for-people-who-dont-like-reading': "Books for People Who Don\u2019t Like Reading: 9 Choices",
-  '/books/reader-picks/best-books-like-da-vinci-code': "Books Like The Da Vinci Code: Six Puzzle Picks",
+  '/books/reader-picks/best-books-like-da-vinci-code': "Books Like The Da Vinci Code: 6 Thrillers to Read Next",
   '/books/reader-picks/best-new-books-april-2026': "Best New Books of April 2026: Releases and Editions",
   '/books/reader-picks/best-new-books-june-2026': "Best New Books of June 2026: Six Reading Choices",
   '/books/self-help/best-james-clear-books': 'Best James Clear Books: Atomic Habits & Next Reads',
