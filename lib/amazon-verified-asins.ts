@@ -70,6 +70,7 @@ const VERIFIED_ASINS: Record<string, string> = {
   "delonghi magnifica evo lattecrema ecam29084sb": "B0B38KRTV6",
   "delonghi rivelia exam44055b automatic espresso machine": "B0F1GMCQPB",
   "breville barista touch bes880bss espresso machine": "B078WMLXXG",
+  "breville bambino plus espresso machine bes500bss": "B07JVD78TT",
   "diary of a wimpy kid jeff kinney": "1419741853",
   "dog man dav pilkey": "B01B3DBA4C",
   "dopesick beth macy": "0316551244",
