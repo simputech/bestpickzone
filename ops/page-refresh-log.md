@@ -98,3 +98,9 @@ Format: date | path | action | note
 2026-12-23 | /books/best-literary-fiction | improved | new search title and description; ranked answer first with years, plain-English rewrite, content warnings kept, noindexed book-club link swapped for genre fiction hub
 2026-12-23 | /books/best-feel-good-books | improved | new search title and description; ranked answer first with years, sad-part column, plain-English rewrite, content notes kept, crisis-line note added
 2026-12-23 | /books/best-romantic-comedy-books | improved | new search title and description; ranked answer first by trope, heat-level column, plain-English rewrite, noindexed Nora Roberts link swapped for Hoover vs Henry
+2026-12-24 | /books/fredrik-backman-books-ranked | improved | new search title and description; ranked answer first with years, plain-English rewrite, hedging cut, original source-review date kept
+2026-12-24 | /books/haruki-murakami-reading-order | improved | new search title and description; ranked answer first with years, plain-English rewrite, hedging cut, original source-review date kept
+2026-12-24 | /books/cormac-mccarthy-where-to-start | improved | new search title and description; ranked answer first with years, plain-English rewrite, hedging cut, original source-review date kept
+2026-12-24 | /books/best-christmas-and-holiday-books | improved | new search title and description; ranked answer first with years, plain-English rewrite, hedging cut, original source-review date kept
+2026-12-24 | /books/books-like-dune-hard-sci-fi | improved | new search title and description; ranked answer first with years, plain-English rewrite, hedging cut, original source-review date kept
+2026-12-24 | /books/best-books-for-entrepreneurs | improved | new search title and description; ranked answer first with years, plain-English rewrite, hedging cut, original source-review date kept
