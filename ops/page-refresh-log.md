@@ -77,3 +77,4 @@ Format: date | path | action | note
 2026-12-23 | /wfh/herman-miller-aeron-vs-steelcase-gesture | improved | 3-line quick answer, product-named buy buttons (Gesture /dp/, Aeron stays labeled search), filler cut, used-Aeron and Secretlab links added
 2026-12-24 | /books/best-cozy-mystery-series-to-read | improved | ranked answer first with years, year column, Thursday Murder Club search swapped for /dp/ (ISBN 9781984880987 at PRH), filler cut, Christie vs Doyle link added
 2026-12-24 | /books/genre-fiction/best-historical-fiction-books | improved | answer first with years, years on all 13 timeline entries, Casey Rowan byline, /dp/ for Underground Railroad and Outlander (were searches), filler cut, WW2 books link added
+2026-12-24 | /books/self-help/best-james-clear-books | improved | direct answer first (2 Clear books with dates + best next reads), stale correction note cut, Casey Rowan byline, filler cut, self-help 2026 link added
