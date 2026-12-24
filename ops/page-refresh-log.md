@@ -104,3 +104,4 @@ Format: date | path | action | note
 2026-12-24 | /books/best-christmas-and-holiday-books | improved | new search title and description; ranked answer first with years, plain-English rewrite, hedging cut, original source-review date kept
 2026-12-24 | /books/books-like-dune-hard-sci-fi | improved | new search title and description; ranked answer first with years, plain-English rewrite, hedging cut, original source-review date kept
 2026-12-24 | /books/best-books-for-entrepreneurs | improved | new search title and description; ranked answer first with years, plain-English rewrite, hedging cut, original source-review date kept
+2026-12-24 | /coffee/breville-bambino-plus-vs-gaggia-classic-pro | improved | quick-facts paragraph after the verdict, hedging filler cut, used-Breville link added; buy buttons come from the page's Amazon resolver (unchanged)
