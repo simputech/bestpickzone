@@ -142,3 +142,8 @@ Format: date | path | action | note
 2026-12-24 | /books/genre-fiction/best-historical-epics-2026 | checked | already answer-first with a specific title and description; series facts consistent; no change needed
 2026-12-24 | /wfh/purple-royal-seat-cushion-vs-cushion-lab | checked | already answer-first, specific title, clear no-testing disclosure; no change needed
 2026-12-24 | /books/genre-fiction/best-historical-fiction-series-2026 | checked | already answer-first with ranked picks; series lengths (Kingsbridge 5, Last Kingdom 13, Poldark 12, Cromwell 3) correct; no change needed
+2026-12-24 | /home-kitchen/how-much-does-it-cost-to-run-christmas-lights | checked | seasonal page written without fixed dates or prices, so it stays accurate after Dec 25; answer-first already; no change needed
+2026-12-24 | /home-kitchen/last-minute-christmas-gifts-that-arrive-in-time | checked | seasonal page written without fixed dates or prices, so it stays accurate after Dec 25; answer-first already; no change needed
+2026-12-24 | /home-kitchen/secret-santa-gifts | checked | seasonal page written without fixed dates or prices, so it stays accurate after Dec 25; answer-first already; no change needed
+2026-12-24 | /home-kitchen/stocking-stuffers-under-10 | checked | seasonal page written without fixed dates or prices, so it stays accurate after Dec 25; answer-first already; no change needed
+2026-12-24 | /home-kitchen/white-elephant-gift-ideas | checked | seasonal page written without fixed dates or prices, so it stays accurate after Dec 25; answer-first already; no change needed
