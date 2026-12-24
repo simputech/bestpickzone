@@ -135,3 +135,4 @@ Format: date | path | action | note
 2026-12-24 | /books/best-travel-books | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
 2026-12-24 | /books/best-ya-romance-books | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
 2026-12-24 | /books/best-books-set-in-paris | improved | new search title and description; ranked answer first, story-led rewrite, buy link under every pick
+2026-12-24 | /books/best-books-on-relationships | improved | ranked answer first with years, year column, hedging filler cut, Mark Manson and self-help 2026 links added
