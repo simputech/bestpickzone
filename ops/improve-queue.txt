@@ -1,7 +1,4 @@
-/books/ap-world-history-prep-books-barrons-vs-princeton-review
-/books/apush-prep-books-barrons-vs-princeton-review
 /books/best-act-prep-books-enhanced-act
-/books/best-ap-prep-books
 /books/best-bedtime-books-for-toddlers
 /books/best-book-club-books
 /books/best-books-about-addiction-and-recovery
@@ -85,7 +82,6 @@
 /coffee/home-espresso-setup
 /coffee/is-the-breville-bambino-plus-worth-it
 /coffee/ninja-luxe-cafe-accessories
-/coffee/valentines-day-gifts-for-coffee-lovers
 /coffee/what-to-buy-with-breville-barista-express
 /daily-deals
 /home-kitchen/best-cordless-stick-vacuums
@@ -124,7 +120,6 @@
 /tech/kindle-and-e-readers
 /tech/kindle-on-a-budget
 /tech/kindle-scribe-accessories
-/tech/valentines-day-gifts-for-kindle-readers
 /tech/which-kindle-to-buy
 /wfh/best-desk-upgrades-of-2026
 /wfh/best-desks-for-49-inch-ultrawide-monitor
@@ -136,4 +131,3 @@
 /wfh/desk-setup-under-300
 /wfh/is-a-standing-desk-worth-it
 /wfh/monitor-light-bars-for-curved-ultrawide-monitors
-/wfh/valentines-day-desk-gifts

@@ -172,3 +172,9 @@ Format: date | path | action | note
 2026-12-24 | /books/ap-psychology-prep-books-barrons-vs-princeton-review | improved | verdict, page counts, prices and test counts rechecked at the publishers; May 2027 exam format from the College Board
 2026-12-24 | /books/ap-statistics-prep-books-barrons-vs-princeton-review | improved | corrected: May 2027 exam is new and fully digital (old page said handwritten); topics removed, new question counts, verdict and FAQ updated
 2026-12-24 | /books/ap-us-government-prep-books-barrons-vs-princeton-review | improved | added the four new required documents; verdict changed to the book that covers them
+2026-12-24 | /books/apush-prep-books-barrons-vs-princeton-review | improved | May 2027 short-answer and long essay changes added; verdict changed to Barron's, whose 2027 edition already matches them
+2026-12-24 | /books/ap-world-history-prep-books-barrons-vs-princeton-review | improved | May 2027 short-answer and long essay changes added; Barron's page count and price added; verdict changed to Barron's
+2026-12-24 | /books/best-ap-prep-books | improved | list of exams that changed for 2027; used-copy advice corrected; picks match each subject page
+2026-12-24 | /coffee/valentines-day-gifts-for-coffee-lovers | checked | recently written and current; no change needed
+2026-12-24 | /tech/valentines-day-gifts-for-kindle-readers | checked | recently written and current; no change needed
+2026-12-24 | /wfh/valentines-day-desk-gifts | checked | recently written and current; no change needed
