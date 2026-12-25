@@ -23,9 +23,9 @@ export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
   '/books/ap-world-history-prep-books-barrons-vs-princeton-review': {
     bestFor: "Best for: AP World History students who want one review book before May.",
     faqs: [
-      { question: "What is the best AP World History prep book?", answer: "Princeton Review AP World History: Modern Premium Prep, 8th Edition for six practice tests, or Barron's AP World History: Modern Premium 2027 for fuller content review." },
+      { question: "What is the best AP World History prep book?", answer: "Barron's AP World History: Modern Premium 2027, because its publisher says it already matches the May 2027 short-answer and long essay changes. Princeton Review's 8th Edition has one more practice test and posts its updated questions online." },
       { question: "What period does AP World History: Modern cover?", answer: "From about 1200 CE to the present." },
-      { question: "How many practice tests are in Barron's AP World History Premium 2027?", answer: "Five, according to the title, split between the book and online practice." },
+      { question: "How many practice tests are in Barron's AP World History Premium 2027?", answer: "Five: two in the book and three online." },
       { question: "Which edition is for the May 2027 exam?", answer: "Princeton Review's 8th Edition (August 4, 2026) and Barron's 2027 edition. Princeton Review's 9th Edition is listed for August 2027." },
     ],
   },
@@ -59,7 +59,7 @@ export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
   '/books/apush-prep-books-barrons-vs-princeton-review': {
     bestFor: "Best for: APUSH students who want one review book before May.",
     faqs: [
-      { question: "What is the best APUSH prep book for 2027?", answer: "Princeton Review AP U.S. History Premium Prep, 26th Edition for its six practice tests, or Barron's AP U.S. History Premium 2027 for more detailed content review." },
+      { question: "What is the best APUSH prep book for 2027?", answer: "Barron's AP U.S. History Premium 2027, because its publisher says it already matches the May 2027 short-answer and long essay changes. Princeton Review's 26th Edition has one more practice test and posts its updated questions online." },
       { question: "How many practice tests are in Barron's AP U.S. History Premium 2027?", answer: "Five: two in the book and three online." },
       { question: "Do I need a prep book for APUSH?", answer: "Not always. AP Classroom and past free-response questions on AP Central are free. A book helps when you need a full content review or more full-length practice tests." },
       { question: "When should I start studying for the APUSH exam?", answer: "Start reviewing in early spring so you can take two or three full practice tests and several timed essays before the May exam." },
@@ -95,10 +95,10 @@ export const pageFaqs: Record<string, { bestFor: string; faqs: FaqPair[] }> = {
   '/books/best-ap-prep-books': {
     bestFor: "Best for: students taking one or more AP exams in May 2027.",
     faqs: [
-      { question: "Is Princeton Review or Barron's better for AP exams?", answer: "Princeton Review is strategy-led; Barron's is more detailed and often harder. Barron's suits students aiming for a 5; Princeton Review suits students who want an efficient review." },
+      { question: "Is Princeton Review or Barron's better for AP exams?", answer: "It depends on the subject. For May 2027 we pick Barron's for Calculus, U.S. History, World History, Statistics, U.S. Government, Human Geography and English Literature, and Princeton Review for Biology, Psychology and English Language." },
       { question: "Which AP prep book edition is for May 2027?", answer: "Barron's 2027 editions and Princeton Review editions published in August 2026, such as AP Biology Premium Prep, 29th Edition." },
       { question: "Are AP prep books worth it?", answer: "They are worth it for a full review and extra practice tests. AP Classroom and past free-response questions on AP Central are free, so use those too." },
-      { question: "Can I use last year's AP prep book?", answer: "It depends on the subject. Don't for AP Statistics, which was redesigned for May 2027. AP Gov added four required documents, and AP Calculus changed its multiple-choice timing. For AP Psychology, use a book from 2025 or later." },
+      { question: "Can I use last year's AP prep book?", answer: "It depends on the subject. Don't for AP Statistics, which was redesigned for May 2027. AP U.S., World and European History changed their short-answer and long essay questions, AP Gov added four required documents, and AP Calculus changed its multiple-choice timing. For AP Psychology, use a book from 2025 or later." },
     ],
   },
   '/books/best-digital-sat-prep-books': {
