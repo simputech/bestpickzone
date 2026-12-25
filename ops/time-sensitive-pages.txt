@@ -1,8 +1,1 @@
-/books/best-haruki-murakami-books
-/daily-deals
-/home-kitchen/how-much-does-it-cost-to-run-christmas-lights
-/home-kitchen/last-minute-christmas-gifts-that-arrive-in-time
-/home-kitchen/secret-santa-gifts
-/home-kitchen/stocking-stuffers-under-10
-/home-kitchen/white-elephant-gift-ideas
-/wfh/valentines-day-desk-gifts
+
