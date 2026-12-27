@@ -96,6 +96,10 @@ const readerCareNotes: Record<string, string> = {
     'Books can support conversation, but they are not a substitute for qualified help in unsafe, coercive, or abusive situations. Put immediate safety first.',
 };
 
+// Every book page is built ahead of time. An unknown address must return 404: rendering it on
+// request fails, because the books layout lists app/books, which isn't deployed with the server.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   // Dedicated guides must not also be generated here: build order can swap their content.
   return getAllSlugs()
