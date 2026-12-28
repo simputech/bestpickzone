@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { isAmazonSearchUrl } from '@/lib/amazon-link-labels'
 import { getAffiliateUrlWithTracking } from '@/lib/affiliate-links'
+import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 
 interface BookCTAProps {
   title: string
@@ -22,7 +23,8 @@ export default function BookCTA({
   ctaLabel,
 }: BookCTAProps) {
   const query = encodeURIComponent(`${title} ${author}`)
-  const baseUrl = affiliateUrl ?? `https://www.amazon.com/s?k=${query}&tag=althcu-20`
+  const verifiedUrl = affiliateUrl ? undefined : verifiedAmazonProductUrl(`${title} ${author}`, 'althcu-20')
+  const baseUrl = affiliateUrl ?? verifiedUrl ?? `https://www.amazon.com/s?k=${query}&tag=althcu-20`
   const url = trackingId
     ? getAffiliateUrlWithTracking(baseUrl, affiliatePlatform, trackingId)
     : baseUrl
@@ -32,7 +34,11 @@ export default function BookCTA({
     (affiliatePlatform === 'ebay'
       ? `Check current eBay listings for ${title}`
       : `See formats and current price for ${title} on Amazon`)
-  const label = isAmazonSearchUrl(url) ? `Search Amazon for ${title} editions` : requestedLabel
+  const label = isAmazonSearchUrl(url)
+    ? `Search Amazon for ${title} editions`
+    : verifiedUrl
+      ? `See ${title} on Amazon`
+      : requestedLabel
   const className =
     affiliatePlatform === 'ebay'
       ? 'inline-flex items-center justify-center gap-2 rounded-xl bg-sky-600 px-6 py-3 text-base font-bold text-white transition-colors min-h-[44px] w-full hover:bg-sky-500 sm:w-auto'

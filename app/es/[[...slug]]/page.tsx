@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { isAmazonSearchUrl } from '@/lib/amazon-link-labels'
+import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 import { withSeo } from '@/lib/seo-metadata'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -56,6 +57,12 @@ function withAmazonSubtag(url: string, trackingId: string) {
   }
 }
 
+// Confirmed product page for a recommendation that has no link of its own.
+function verifiedProductUrl(recommendation: SpanishRecommendationItem) {
+  if (recommendation.affiliateUrl) return undefined
+  return verifiedAmazonProductUrl(recommendation.query ?? recommendation.title, AMAZON_TAG)
+}
+
 function buildRecommendationLink(
   article: NonNullable<ReturnType<typeof getSpanishArticle>>,
   recommendation: SpanishRecommendationItem,
@@ -78,6 +85,9 @@ function buildRecommendationLink(
     return { href: withAmazonSubtag(withPlatformTracking, trackingId), trackingId }
   }
 
+  const productUrl = verifiedProductUrl(recommendation)
+  if (productUrl) return { href: withAmazonSubtag(productUrl, trackingId), trackingId }
+
   const search = new URL('https://www.amazon.com/s')
   search.searchParams.set('k', recommendation.query ?? recommendation.title)
   search.searchParams.set('tag', AMAZON_TAG)
@@ -86,6 +96,7 @@ function buildRecommendationLink(
 }
 
 function defaultAffiliateLabel(recommendation: SpanishRecommendationItem) {
+  if (verifiedProductUrl(recommendation)) return 'Ver en Amazon'
   if (!recommendation.affiliateUrl || isAmazonSearchUrl(recommendation.affiliateUrl)) return 'Buscar en Amazon'
   if (recommendation.affiliatePlatform === 'ebay' && recommendation.affiliateUrl.includes('/sch/')) return 'Buscar en eBay'
   return (
