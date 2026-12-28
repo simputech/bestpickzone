@@ -5,7 +5,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 const ts = require('typescript');
 
-function product(asin = 'B000TEST01', tag = 'althcu-20') {
+function product(asin = 'B000TEST01', tag = 'bpzmaq-20') {
   return {
     asin, detailPageURL: `https://www.amazon.com/dp/${asin}?tag=${tag}&linkCode=ogi&th=1&psc=1`,
     images: { primary: { large: { url: 'https://m.media-amazon.com/images/I/example.jpg', width: 300, height: 500 } } },
@@ -16,7 +16,7 @@ function product(asin = 'B000TEST01', tag = 'althcu-20') {
     },
   };
 }
-function book(asin, title = 'Example Book', author = 'Sample Author', tag = 'althcu-20') {
+function book(asin, title = 'Example Book', author = 'Sample Author', tag = 'bpzmaq-20') {
   const result = product(asin, tag);
   result.itemInfo = {
     title: { displayValue: `${title}: A Novel` },
@@ -101,7 +101,7 @@ test('partner tags are sent to Amazon, isolated in the cache and never rewritten
   const request = { asin: 'B000TEST01', brand: 'Example', requiredTitleTerms: ['Aero 2'] };
   const normal = await state.api.searchAmazonProduct('coffee grinder', request);
   const pilot = await state.api.searchAmazonProduct('coffee grinder', { ...request, partnerTag: 'grandparentsgift-20' });
-  assert.ok(normal.detailPageURL.includes('tag=althcu-20&linkCode=ogi&th=1&psc=1'));
+  assert.ok(normal.detailPageURL.includes('tag=bpzmaq-20&linkCode=ogi&th=1&psc=1'));
   assert.ok(pilot.detailPageURL.includes('tag=grandparentsgift-20&linkCode=ogi&th=1&psc=1'));
   assert.equal(catalogCalls(state).length, 2);
   assert.ok(catalogCalls(state).every(call => call.url.endsWith('/getItems')));
@@ -190,7 +190,7 @@ test('blank optional default tag environment does not disable valid API credenti
   const state = harness(call => response({ searchResult: { items: [product('B000TEST01', call.body.partnerTag)] } }), { AMAZON_ASSOCIATE_TAG: '', NEXT_PUBLIC_AMAZON_TRACKING_ID: '' });
   assert.equal(state.api.isAmazonCreatorsApiConfigured(), true);
   assert.ok(await state.api.searchAmazonProduct('Example Aero 2 coffee grinder'));
-  assert.equal(catalogCalls(state)[0].body.partnerTag, 'althcu-20');
+  assert.equal(catalogCalls(state)[0].body.partnerTag, 'bpzmaq-20');
   assert.equal(await state.api.searchAmazonProduct('Example Aero 2 coffee grinder', { partnerTag: '' }), null);
 });
 
@@ -212,14 +212,14 @@ test('known Gillian edition mapping preserves baseline GetItems authentication a
   assert.deepEqual(catalog.body, {
     itemIds: requests.map(request => request.asin), itemIdType: 'ASIN',
     resources: ['images.primary.large', 'itemInfo.title', 'itemInfo.byLineInfo', 'itemInfo.classifications', 'itemInfo.contentInfo'],
-    marketplace: 'www.amazon.com', partnerTag: 'althcu-20',
+    marketplace: 'www.amazon.com', partnerTag: 'bpzmaq-20',
   });
   assert.equal(catalog.options.headers.Authorization, 'Bearer test-token');
   assert.equal(catalog.options.headers['x-marketplace'], 'www.amazon.com');
 });
 
 test('pilot book requests use their exact tag and do not accept differently tagged responses', async () => {
-  for (const returnedTag of ['grandparentsgift-20', 'althcu-20']) {
+  for (const returnedTag of ['grandparentsgift-20', 'bpzmaq-20']) {
     const state = harness(() => response({ itemsResult: { items: [book('1250301696', 'The Silent Patient', 'Alex Michaelides', returnedTag)] } }));
     const result = await state.api.getAmazonBooks([{ asin: '1250301696', title: 'The Silent Patient', author: 'Alex Michaelides' }], { partnerTag: 'grandparentsgift-20' });
     assert.equal(catalogCalls(state)[0].body.partnerTag, 'grandparentsgift-20');

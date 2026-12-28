@@ -8,13 +8,13 @@ import BookFormatLinks from './BookFormatLinks'
 export default async function ArticleAmazonProducts({ path }: { path: string }) {
   const config = articleCommerce[path]
   if (!config || !(config.products?.length || config.books?.length)) return null
-  const partnerTag = config.partnerTag || process.env.AMAZON_ASSOCIATE_TAG?.trim() || process.env.NEXT_PUBLIC_AMAZON_TRACKING_ID?.trim() || 'althcu-20'
+  const partnerTag = config.partnerTag || process.env.AMAZON_ASSOCIATE_TAG?.trim() || process.env.NEXT_PUBLIC_AMAZON_TRACKING_ID?.trim() || 'bpzmaq-20'
   const picks = config.products || []
   const products = await Promise.all(picks.map(({ query, ...expected }) => searchAmazonProduct(query, { ...expected, partnerTag })))
   const exactBooks = (config.books || []).flatMap(book => book.asin ? [{ ...book, asin: book.asin }] : [])
   const searchedBooks = (config.books || []).filter(book => !book.asin)
   const bookProducts = { ...(exactBooks.length ? await getAmazonBooks(exactBooks, { partnerTag }) : {}), ...(searchedBooks.length ? await getAmazonBooksByTitle(searchedBooks, { partnerTag }) : {}) }
-  return <section className="my-8 rounded-[2rem] border border-amber-200 bg-white p-5 md:p-7" aria-label="Amazon options for this guide" data-creator-rollout-batch={config.batch} data-creator-article-path={path} data-organic-pilot={config.partnerTag === 'grandparentsgift-20' ? config.partnerTag : undefined}>
+  return <section className="my-8 rounded-[2rem] border border-amber-200 bg-white p-5 md:p-7" aria-label="Amazon options for this guide" data-creator-rollout-batch={config.batch} data-creator-article-path={path}>
     <h2 className="text-2xl font-bold text-gray-900">Check the options discussed in this guide</h2>
     <p className="mb-5 mt-3 leading-relaxed text-gray-700">These affiliate links are for the named products, not a separate ranking. Match the variant and compatibility advice above before buying. When live Amazon data is unavailable or does not pass our product checks, we show a clearly labeled search link instead. A search result is not a verified match.</p>
     <div className="grid gap-4">

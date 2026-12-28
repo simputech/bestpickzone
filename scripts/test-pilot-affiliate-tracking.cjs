@@ -8,7 +8,7 @@ const compile = source => ts.transpileModule(source, { compilerOptions: { module
 const analyticsSource = compile(fs.readFileSync('lib/visitor-analytics.ts', 'utf8'))
 const trackerSource = compile(fs.readFileSync('components/analytics/AffiliateClickTracker.tsx', 'utf8')
   .replace(/^import .*$/mg, '').replace(/export default function AffiliateClickTracker[\s\S]*/, ''))
-const pilotHref = 'https://www.amazon.com/s?k=The+Silent+Patient&tag=grandparentsgift-20'
+const pilotHref = 'https://www.amazon.com/s?k=The+Silent+Patient&tag=bpzmaq-20'
 
 function setup({ consent = 'granted', blocked = false, production = true, webdriver = false } = {}) {
   const storage = new Map(consent ? [['bpz_analytics_consent', consent]] : [])
@@ -52,7 +52,7 @@ function setup({ consent = 'granted', blocked = false, production = true, webdri
 }
 
 test('pilot search and product links emit one affiliate_click with their original URL and article context', () => {
-  for (const href of [pilotHref, 'https://www.amazon.com/dp/125030170X?tag=grandparentsgift-20']) {
+  for (const href of [pilotHref, 'https://www.amazon.com/dp/125030170X?tag=bpzmaq-20']) {
     const state = setup(); state.activate(href, 0, 'click', true)
     assert.equal(state.events().length, 1)
     const [, name, payload] = state.events()[0]
@@ -92,12 +92,12 @@ test('multiple subscribers and cleanup cannot duplicate events', () => {
   releaseSecond(); state.activate(); assert.equal(state.events().length, 2)
 })
 test('existing Amazon tags, storefront and eBay remain recognized', () => {
-  for (const href of ['https://www.amazon.com/s?k=book&tag=althcu-20', 'https://business.amazon.com/prime?tag=fitnessbankd-20', 'https://www.amazon.com/shop/althcu', 'https://www.ebay.com/itm/123?campid=5339164184']) {
+  for (const href of ['https://www.amazon.com/s?k=book&tag=bpzmaq-20', 'https://business.amazon.com/prime?tag=bpzmaq-20', 'https://www.amazon.com/shop/althcu', 'https://www.ebay.com/itm/123?campid=5339164184']) {
     const state = setup(); state.activate(href); assert.equal(state.events().length, 1)
   }
 })
 test('unrecognized tags, untagged links and lookalike hosts remain ignored', () => {
-  for (const href of ['https://www.amazon.com/s?k=book&tag=unrecognized-20', 'https://www.amazon.com/s?k=book', 'https://amazon.com.evil.test/?tag=grandparentsgift-20', 'https://evilamazon.com/?tag=grandparentsgift-20', 'https://example.com/?tag=grandparentsgift-20']) {
+  for (const href of ['https://www.amazon.com/s?k=book&tag=unrecognized-20', 'https://www.amazon.com/s?k=book', 'https://amazon.com.evil.test/?tag=bpzmaq-20', 'https://evilamazon.com/?tag=bpzmaq-20', 'https://example.com/?tag=bpzmaq-20']) {
     const state = setup(); state.activate(href); assert.equal(state.events().length, 0)
   }
 })

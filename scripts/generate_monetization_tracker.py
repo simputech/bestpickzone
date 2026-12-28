@@ -263,7 +263,7 @@ def monetize_method(url: str, record: RouteRecord, ebay_book_slugs: set[str]) ->
     text = "\n".join(path.read_text() for path in record.content_files if path.exists())
     if "campid=5339164184" in text or 'affiliatePlatform: "ebay"' in text:
         return "eBay"
-    if "tag=althcu-20" in text or "amazonQuery" in text or "amazon.com" in text:
+    if "tag=bpzmaq-20" in text or "amazonQuery" in text or "amazon.com" in text:
         return "Amazon"
     return "None / editorial"
 

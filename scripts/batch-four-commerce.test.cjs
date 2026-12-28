@@ -7,10 +7,10 @@ const { matchAmazonProduct } = loadSeoModule(path.join(__dirname, '../lib/amazon
 const at = '2026-10-18T22:30:00Z';
 const asin = 'B000000001';
 function candidate(title, brand, model) {
-  return { asin, detailPageURL: `https://www.amazon.com/dp/${asin}?tag=althcu-20`, images: { primary: { large: { url: 'https://m.media-amazon.com/images/I/SYNTHETIC-NOT-A-PRODUCT.jpg', width: 400, height: 300 } } }, itemInfo: { title: { displayValue: title }, byLineInfo: { brand: { displayValue: brand } }, manufactureInfo: { model: { displayValue: model } } } };
+  return { asin, detailPageURL: `https://www.amazon.com/dp/${asin}?tag=bpzmaq-20`, images: { primary: { large: { url: 'https://m.media-amazon.com/images/I/SYNTHETIC-NOT-A-PRODUCT.jpg', width: 400, height: 300 } } }, itemInfo: { title: { displayValue: title }, byLineInfo: { brand: { displayValue: brand } }, manufactureInfo: { model: { displayValue: model } } } };
 }
 function request(route, index=0) { return articleCommerce[`/home-kitchen/${route}`].products[index]; }
-function match(source, req) { return matchAmazonProduct(source, req, 'althcu-20', 'www.amazon.com', at); }
+function match(source, req) { return matchAmazonProduct(source, req, 'bpzmaq-20', 'www.amazon.com', at); }
 // Synthetic response titles exercise actual catalog constraints. No remote image is loaded.
 test('coffee makers: complete exact models pass; replacement carafes and adjacent models fail', () => {
   for (const [index,title,brand,model] of [[0,'Cuisinart 14 Cup Coffee Maker with Glass Carafe','Cuisinart','DCC-3200NAS'],[1,'Hamilton Beach FlexBrew Trio Coffee Maker with Glass Carafe','Hamilton Beach','49902']]) {
@@ -56,7 +56,7 @@ test('original monitor arms: exact LX kit and Basics identity pass; newer LX Pro
   assert.equal(match(candidate('Ergotron LX Desk Monitor Arm Extension Accessory','Ergotron','45-241-026'),lx),null);
   assert.equal(match(candidate('Ergotron LX Desk Monitor Arm','Ergotron','45-682'),lx),null);
   const full=candidate('Amazon Basics Single Monitor Stand Lift Engine Arm Mount','Amazon Basics','');
-  full.asin='B00MIBN16O'; full.detailPageURL='https://www.amazon.com/dp/B00MIBN16O?tag=althcu-20';
+  full.asin='B00MIBN16O'; full.detailPageURL='https://www.amazon.com/dp/B00MIBN16O?tag=bpzmaq-20';
   assert.ok(match(full,basics));
   full.itemInfo.title.displayValue='Amazon Basics Single Monitor Stand Pole Mount';
   assert.equal(match(full,basics),null);
@@ -107,7 +107,7 @@ test('microcurrent: intended Starter and standard facial BEAR pass; adjacent pac
 });
 test('coffee station: exact pinned candidates pass; adjacent variants, import voltage and accessories fail', () => {
  const [machine,grinder,scale]=articleCommerce['/coffee/complete-small-kitchen-home-coffee-bar-setup'].products;
- function pinned(title,brand,req) {const item=candidate(title,brand,'');item.asin=req.asin;item.detailPageURL=`https://www.amazon.com/dp/${req.asin}?tag=althcu-20`;return item;}
+ function pinned(title,brand,req) {const item=candidate(title,brand,'');item.asin=req.asin;item.detailPageURL=`https://www.amazon.com/dp/${req.asin}?tag=bpzmaq-20`;return item;}
  for(const [req,title,brand,bad] of [
   [machine,'Breville Bambino Plus Espresso Machine','Breville',['Breville Bambino BES450 Espresso Machine','Breville Bambino Plus Espresso Machine 240 V','Breville Bambino Plus replacement water tank']],
   [grinder,'Baratza Encore ESP Coffee Grinder','Baratza',['Baratza Encore ESP Pro Coffee Grinder','Baratza Encore ESP Coffee Grinder 220V','Baratza Encore ESP replacement burr']],
@@ -131,7 +131,7 @@ test('independent review: bare accessory nouns cannot become complete products, 
  ];
  for(const [route,index,title,part] of cases){
   const req=articleCommerce[route].products[index];
-  function item(t){const i=candidate(t,req.brand,req.model||'');if(req.asin){i.asin=req.asin;i.detailPageURL=`https://www.amazon.com/dp/${req.asin}?tag=althcu-20`;}return i;}
+  function item(t){const i=candidate(t,req.brand,req.model||'');if(req.asin){i.asin=req.asin;i.detailPageURL=`https://www.amazon.com/dp/${req.asin}?tag=bpzmaq-20`;}return i;}
   assert.equal(match(item(`${title} ${part}`),req),null,`${title} ${part}`);
   assert.equal(match(item(`${title} ${part} only`),req),null);
   assert.ok(match(item(`${title} with ${part}`),req),`${title} with ${part}`);

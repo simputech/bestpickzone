@@ -36,7 +36,7 @@ const results = []
         const wrongLinks = links.filter(link => {
           const u = new URL(link.href)
           const pilotTag = link.closest('[data-organic-pilot]')?.getAttribute('data-organic-pilot')
-          return (pilotTag && u.searchParams.get('tag') !== pilotTag) || u.protocol !== 'https:' || u.hostname !== 'www.amazon.com' || Boolean(u.port || u.username || u.password) || u.searchParams.getAll('tag').length !== 1 || !['althcu-20','grandparentsgift-20'].includes(u.searchParams.get('tag')) || !link.rel.includes('sponsored')
+          return (pilotTag && u.searchParams.get('tag') !== pilotTag) || u.protocol !== 'https:' || u.hostname !== 'www.amazon.com' || Boolean(u.port || u.username || u.password) || u.searchParams.getAll('tag').length !== 1 || u.searchParams.get('tag') !== 'bpzmaq-20' || !link.rel.includes('sponsored')
         })
         return {
           canonical: metadata, h1Count: document.querySelectorAll('h1').length,

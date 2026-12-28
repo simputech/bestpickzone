@@ -5,7 +5,7 @@ const {recommend}=load('lib/deals/recommend.ts');
 const {verifyBudget}=load('lib/deals/budget-recommendation.ts');
 const {matchBudgetOffer}=load('lib/amazon-budget-offer.ts');
 const now=Date.parse('2026-10-17T00:00:00Z');
-const offer=amount=>({asin:'B000TEST01',url:'https://www.amazon.com/dp/B000TEST01?tag=althcu-20',amount,currency:'USD',displayAmount:`$${amount.toFixed(2)}`,checkedAt:new Date(now-1000).toISOString(),expiresAt:new Date(now+299000).toISOString()});
+const offer=amount=>({asin:'B000TEST01',url:'https://www.amazon.com/dp/B000TEST01?tag=bpzmaq-20',amount,currency:'USD',displayAmount:`$${amount.toFixed(2)}`,checkedAt:new Date(now-1000).toISOString(),expiresAt:new Date(now+299000).toISOString()});
 test('budget parsing retains, replaces, removes and rejects invalid or foreign amounts',()=>{
  for(const [text,amount] of [['under $20',20],['20 dollars',20],['budget is 30',30],['up to $1,200',1200],['$1.5k',1500],['$0',0],['was $30, now $20',20]])assert.equal(readBudget([text]).budget,amount,text);
  const state=readBudget(['coffee grinder under $20']);
@@ -42,15 +42,15 @@ test('impossible budgets terminate clearly and vague requests return direct opti
  assert.equal(recommend('a telescope under $20').products.length,0);
 });
 const request={query:'Example Aero coffee grinder',brand:'Example'};
-const item=()=>({asin:'B000TEST01',detailPageURL:'https://www.amazon.com/dp/B000TEST01?tag=althcu-20&linkCode=ogi',images:{primary:{large:{url:'https://m.media-amazon.com/images/I/example.jpg',width:300,height:300}}},itemInfo:{title:{displayValue:'Example Aero coffee grinder'},byLineInfo:{brand:{displayValue:'Example'}}},offersV2:{listings:[{price:{money:{amount:19.99,currency:'USD',displayAmount:'$19.99'}},availability:{type:'IN_STOCK',minOrderQuantity:1},condition:{value:'New'},isBuyBoxWinner:true,violatesMAP:false}]}});
-const parse=x=>matchBudgetOffer([x],request,'althcu-20',new Date(now).toISOString());
+const item=()=>({asin:'B000TEST01',detailPageURL:'https://www.amazon.com/dp/B000TEST01?tag=bpzmaq-20&linkCode=ogi',images:{primary:{large:{url:'https://m.media-amazon.com/images/I/example.jpg',width:300,height:300}}},itemInfo:{title:{displayValue:'Example Aero coffee grinder'},byLineInfo:{brand:{displayValue:'Example'}}},offersV2:{listings:[{price:{money:{amount:19.99,currency:'USD',displayAmount:'$19.99'}},availability:{type:'IN_STOCK',minOrderQuantity:1},condition:{value:'New'},isBuyBoxWinner:true,violatesMAP:false}]}});
+const parse=x=>matchBudgetOffer([x],request,'bpzmaq-20',new Date(now).toISOString());
 test('offer parser only accepts exact unrestricted new in-stock offers and preserves returned attribution',()=>{
  assert.equal(parse(item()).amount,19.99);assert.equal(parse(item()).url,item().detailPageURL);
  for(const patch of [{violatesMAP:true},{violatesMAP:undefined},{isBuyBoxWinner:false},{condition:{value:'Used'}},{availability:{type:'OUTOFSTOCK'}},{availability:{type:'IN_STOCK',minOrderQuantity:2}},{type:'SUBSCRIBEAND_SAVE'},{dealDetails:{accessType:'PRIME_EXCLUSIVE'}},{price:{money:{amount:9,currency:'CAD',displayAmount:'$9.00'}}},{price:{money:{amount:9,currency:'USD',displayAmount:'$19.99'}}}]){
   const x=item();Object.assign(x.offersV2.listings[0],patch);assert.equal(parse(x),null,JSON.stringify(patch));
  }
  const wrong=item();wrong.itemInfo.title.displayValue='Example Aero replacement burr';assert.equal(parse(wrong),null);
- const wrongTag=item();wrongTag.detailPageURL=wrongTag.detailPageURL.replace('althcu-20','wrong-20');assert.equal(parse(wrongTag),null);
+ const wrongTag=item();wrongTag.detailPageURL=wrongTag.detailPageURL.replace('bpzmaq-20','wrong-20');assert.equal(parse(wrongTag),null);
 });
 test('unsupported grinder types survive budget-only follow-ups',()=>{
  const first='manual coffee grinder under $20';

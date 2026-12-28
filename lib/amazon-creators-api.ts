@@ -27,7 +27,7 @@ type CatalogResponse = {
 
 const API_BASE_URL = 'https://creatorsapi.amazon'
 const DEFAULT_MARKETPLACE = 'www.amazon.com'
-const DEFAULT_PARTNER_TAG = 'althcu-20'
+const DEFAULT_PARTNER_TAG = 'bpzmaq-20'
 const TOKEN_EXPIRY_SAFETY_MS = 60_000
 const PRODUCT_CACHE_MS = 6 * 60 * 60 * 1000
 const NEGATIVE_CACHE_MS = 60_000
@@ -306,7 +306,7 @@ const BUDGET_RESOURCES = [...PRODUCT_RESOURCES, 'offersV2.listings.price', 'offe
 /** Only source-authored product requests belong here; never pass a user's shopping message. */
 export async function lookupAmazonBudgetOffer(expected: AmazonProductRequest): Promise<AmazonBudgetOffer | null> {
   noStore()
-  const config = creatorsApiConfig({ partnerTag: 'althcu-20' })
+  const config = creatorsApiConfig({ partnerTag: 'bpzmaq-20' })
   if (!config || config.marketplace !== 'www.amazon.com') return null
   const key = requestKey(config, 'budget-offer-v1', expected)
   const cached = budgetOfferCache.get(key)

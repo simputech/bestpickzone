@@ -40,7 +40,7 @@ function titleCaseDate(dateString: string) {
 
 type SpanishRecommendationItem = ReturnType<typeof getSpanishArticleRecommendations>[number]
 
-const AMAZON_TAG = 'althcu-20'
+const AMAZON_TAG = 'bpzmaq-20'
 
 // Amazon Associates reads `ascsubtag` back into the Associates dashboard, so the
 // same id we send to GA is the one that shows up on Amazon's side.

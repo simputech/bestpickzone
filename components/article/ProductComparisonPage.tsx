@@ -60,7 +60,7 @@ function ProductBlock({
       <p className="mb-4 leading-relaxed text-amber-900">
         <strong>Skip this if:</strong> {product.skipIf}
       </p>
-      <AmazonProductCard item={amazonItem} label={product.name} query={query} partnerTag={new URL(amazonUrl).searchParams.get('tag') || 'althcu-20'} placement={`comparison-${product.shortName}`} />
+      <AmazonProductCard item={amazonItem} label={product.name} query={query} partnerTag={new URL(amazonUrl).searchParams.get('tag') || 'bpzmaq-20'} placement={`comparison-${product.shortName}`} />
     </section>
   )
 }
@@ -76,8 +76,8 @@ export default async function ProductComparisonPage({ data, path }: { data: Comp
     searchAmazonProduct(queryB, { ...pickB, partnerTag: commerce?.partnerTag }),
   ])
 
-  const productAUrl = productAItem?.detailPageURL ?? verifiedAmazonProductUrl(queryA, commerce?.partnerTag || 'althcu-20') ?? amazonSearchUrl(queryA, commerce?.partnerTag)
-  const productBUrl = productBItem?.detailPageURL ?? verifiedAmazonProductUrl(queryB, commerce?.partnerTag || 'althcu-20') ?? amazonSearchUrl(queryB, commerce?.partnerTag)
+  const productAUrl = productAItem?.detailPageURL ?? verifiedAmazonProductUrl(queryA, commerce?.partnerTag || 'bpzmaq-20') ?? amazonSearchUrl(queryA, commerce?.partnerTag)
+  const productBUrl = productBItem?.detailPageURL ?? verifiedAmazonProductUrl(queryB, commerce?.partnerTag || 'bpzmaq-20') ?? amazonSearchUrl(queryB, commerce?.partnerTag)
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-10">

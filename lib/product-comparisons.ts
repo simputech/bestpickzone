@@ -60,7 +60,7 @@ export type ComparisonPageData = {
 // - Hero and section images live under /public/images/{silo}/ to avoid hotlinking.
 export function amazonSearchUrl(query: string, partnerTag?: string) {
   const trackingId =
-    partnerTag?.trim() || process.env.NEXT_PUBLIC_AMAZON_TRACKING_ID?.trim() || 'althcu-20'
+    partnerTag?.trim() || process.env.NEXT_PUBLIC_AMAZON_TRACKING_ID?.trim() || 'bpzmaq-20'
 
   return `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${encodeURIComponent(trackingId)}`
 }

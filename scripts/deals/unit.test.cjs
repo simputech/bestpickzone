@@ -41,7 +41,7 @@ test("ten unique routes and affiliate destinations retain the exact tag", () => 
   assert.equal(new Set(c.dealGuides.map((g) => g.slug)).size, 10);
   for (const g of c.dealGuides) {
     const u = new URL(c.retailerSearches(g.product)[0].url);
-    assert.equal(u.searchParams.get("tag"), "althcu-20");
+    assert.equal(u.searchParams.get("tag"), "bpzmaq-20");
     assert.equal(u.searchParams.get("k"), g.product);
   }
 });

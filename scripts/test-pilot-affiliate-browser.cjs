@@ -59,10 +59,10 @@ const hrefs = page => page.locator('a[href*="amazon."]').evaluateAll(links => li
       for (const [name,consent,blocked] of [['unknown',null,false],['denied','denied',false],['granted','granted',false],['blocked','granted',true]]) {
         const {context,page,google} = await setup(path,consent,blocked)
         const before = await hrefs(page)
-        const pilot = page.locator('[data-organic-pilot="grandparentsgift-20"] a').first()
+        const pilot = page.locator('[data-organic-pilot="bpzmaq-20"] a').first()
         const destination = await pilot.getAttribute('href')
-        assert.equal(new URL(destination).searchParams.get('tag'),'grandparentsgift-20')
-        assert.equal(await page.locator('[data-organic-pilot="grandparentsgift-20"] a').count(),2)
+        assert.equal(new URL(destination).searchParams.get('tag'),'bpzmaq-20')
+        assert.equal(await page.locator('[data-organic-pilot="bpzmaq-20"] a').count(),2)
         {
           const count = (await readEvents(page)).length
           await activate(page,pilot)
@@ -87,7 +87,7 @@ const hrefs = page => page.locator('a[href*="amazon."]').evaluateAll(links => li
     const before = await hrefs(page)
     await page.getByRole('region',{name:'Cookie preferences'}).getByRole('button',{name:'Accept',exact:true}).click()
     await page.waitForFunction(()=>window.__bpzAnalyticsInitialized)
-    const pilot = page.locator('[data-organic-pilot="grandparentsgift-20"] a').first()
+    const pilot = page.locator('[data-organic-pilot="bpzmaq-20"] a').first()
     await activate(page,pilot)
     assert.equal((await readEvents(page)).filter(e=>e[1]==='affiliate_click').length,1)
     await page.getByRole('button',{name:'Cookie preferences',exact:true}).click()

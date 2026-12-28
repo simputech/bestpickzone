@@ -20,7 +20,7 @@ for url in paths:
   h=a['href']
   if h.startswith('/'):links.add(h.split('#')[0])
   if 'tag=' in h:
-   assert 'tag=fitnessbankd-20' in h,(url,h)
+   assert 'tag=bpzmaq-20' in h,(url,h)
    assert {'sponsored','noopener'}.issubset(set(a.get('rel',[]))),(url,h)
    assert a.get('target')=='_blank',(url,h)
  schema=[]

@@ -15,7 +15,7 @@ test('every category returns immediate options and answers starter prompts with 
    assert.ok(r.products.length,c.slug+': '+q);
    assert.ok(r.products[0].reason && r.products[0].tradeoff);
    assert.equal(new URL(r.products[0].source).protocol,'https:');
-   assert.equal(new URL(r.products[0].search).searchParams.get('tag'),'althcu-20');
+   assert.equal(new URL(r.products[0].search).searchParams.get('tag'),'bpzmaq-20');
    assert.equal(r.livePrices,false);
   }
  }

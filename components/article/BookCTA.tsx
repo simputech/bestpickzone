@@ -23,8 +23,8 @@ export default function BookCTA({
   ctaLabel,
 }: BookCTAProps) {
   const query = encodeURIComponent(`${title} ${author}`)
-  const verifiedUrl = affiliateUrl ? undefined : verifiedAmazonProductUrl(`${title} ${author}`, 'althcu-20')
-  const baseUrl = affiliateUrl ?? verifiedUrl ?? `https://www.amazon.com/s?k=${query}&tag=althcu-20`
+  const verifiedUrl = affiliateUrl ? undefined : verifiedAmazonProductUrl(`${title} ${author}`, 'bpzmaq-20')
+  const baseUrl = affiliateUrl ?? verifiedUrl ?? `https://www.amazon.com/s?k=${query}&tag=bpzmaq-20`
   const url = trackingId
     ? getAffiliateUrlWithTracking(baseUrl, affiliatePlatform, trackingId)
     : baseUrl

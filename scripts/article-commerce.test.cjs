@@ -25,7 +25,7 @@ const fetchedAt = '2026-10-16T23:20:00.000Z';
 
 function entry(fixture) {
   const found = Object.entries(articleCommerce).flatMap(([route, config]) =>
-    (config.batch === 1 ? config.products || [] : []).filter(pick => pick.asin === fixture.asin).map(request => ({ route, request, tag: config.partnerTag || 'althcu-20' }))
+    (config.batch === 1 ? config.products || [] : []).filter(pick => pick.asin === fixture.asin).map(request => ({ route, request, tag: config.partnerTag || 'bpzmaq-20' }))
   );
   assert.equal(found.length, 1, `one curated entry for ${fixture.asin}`);
   return found[0];
@@ -164,7 +164,7 @@ test('My Fair Mahjong stays unpinned and generic racks remain an honest fallback
     const source = item(fixtures[0], 'B000WRONG1');
     source.itemInfo.title.displayValue = 'Generic 18 inch mahjong racks with pushers';
     source.itemInfo.byLineInfo.brand.displayValue = 'Generic';
-    assert.equal(matchAmazonProduct(source, request, 'althcu-20', 'www.amazon.com', fetchedAt), null);
-    assert.equal(selectAmazonProduct([], request, 'althcu-20', 'www.amazon.com', fetchedAt), null);
+    assert.equal(matchAmazonProduct(source, request, 'bpzmaq-20', 'www.amazon.com', fetchedAt), null);
+    assert.equal(selectAmazonProduct([], request, 'bpzmaq-20', 'www.amazon.com', fetchedAt), null);
   }
 });

@@ -5,6 +5,9 @@ import { track } from '@vercel/analytics'
 import { trackEvent } from '@/components/analytics/GoogleAnalyticsEvents'
 import { readAnalyticsConsent } from '@/lib/visitor-analytics'
 
+// BestPickZone's own Amazon tracking ID. No other site may use it, so Amazon's report for it is this site's alone.
+const AMAZON_TAG = 'bpzmaq-20'
+
 type AffiliatePlatform = 'amazon' | 'ebay' | null
 
 function getAffiliatePlatform(href: string): AffiliatePlatform {
@@ -15,7 +18,7 @@ function getAffiliatePlatform(href: string): AffiliatePlatform {
     // Recognize the site, disclosed partner placements, and the branded storefront.
     if (
       (host === 'amazon.com' || host.endsWith('.amazon.com')) &&
-      (['althcu-20', 'fitnessbankd-20', 'grandparentsgift-20'].includes(url.searchParams.get('tag') ?? '') || url.pathname === '/shop/althcu')
+      (url.searchParams.get('tag') === AMAZON_TAG || url.pathname === '/shop/althcu')
     ) {
       return 'amazon'
     }
@@ -105,6 +108,7 @@ export function subscribeToAffiliateClicks() {
           track('affiliate_click', {
             section: String(payload.product_category || 'home').slice(0, 60),
             network: affiliatePlatform,
+            tag: affiliatePlatform === 'amazon' ? new URL(link.href).searchParams.get('tag') || '' : '',
             product: String(payload.product_name || '').slice(0, 200),
             asin: affiliatePlatform === 'amazon' ? getAmazonItemId(link.href) : '',
             page: window.location.pathname.slice(0, 200),

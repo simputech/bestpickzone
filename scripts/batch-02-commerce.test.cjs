@@ -10,7 +10,7 @@ const now = '2026-10-16T23:42:00.000Z';
 function item(pick, asin = pick.asin || 'B000TEST01') {
   return {
     asin,
-    detailPageURL: `https://www.amazon.com/dp/${asin}?tag=althcu-20`,
+    detailPageURL: `https://www.amazon.com/dp/${asin}?tag=bpzmaq-20`,
     images: { primary: { large: { url: 'https://m.media-amazon.com/images/I/SYNTHETIC-NOT-A-PRODUCT.jpg', width: 320, height: 240 } } },
     itemInfo: {
       title: { displayValue: [pick.expectedTitle || pick.query, ...(pick.requiredTitleTerms || [])].join(' ') },
@@ -19,7 +19,7 @@ function item(pick, asin = pick.asin || 'B000TEST01') {
     },
   };
 }
-function match(pick, source = item(pick)) { return matchAmazonProduct(source, pick, 'althcu-20', 'www.amazon.com', now); }
+function match(pick, source = item(pick)) { return matchAmazonProduct(source, pick, 'bpzmaq-20', 'www.amazon.com', now); }
 for (const [route, config] of entries) {
   test(`${route}: curated identities match synthetic responses and reject unsafe substitutes`, () => {
     assert.ok(config.products.length > 0 && config.products.length <= 3);
@@ -35,7 +35,7 @@ for (const [route, config] of entries) {
       delete missingBrand.itemInfo.byLineInfo;
       assert.equal(match(pick, missingBrand), null);
       if (pick.asin) assert.equal(match(pick, item(pick, 'B000WRONG1')), null);
-      else assert.equal(selectAmazonProduct([item(pick), item(pick, 'B000TEST02')], pick, 'althcu-20', 'www.amazon.com', now), null, 'ambiguous discovery fails closed');
+      else assert.equal(selectAmazonProduct([item(pick), item(pick, 'B000TEST02')], pick, 'bpzmaq-20', 'www.amazon.com', now), null, 'ambiguous discovery fails closed');
       if (pick.model || pick.modelPrefix) {
         const wrongModel = item(pick);
         wrongModel.itemInfo.manufactureInfo.model.displayValue = 'OTHER-VARIANT';
@@ -54,7 +54,7 @@ for (const [route, config] of entries) {
         assert.equal(match(pick, replacement), null);
       }
       const wrongTag = item(pick);
-      wrongTag.detailPageURL = wrongTag.detailPageURL.replace('althcu-20', 'wrong-20');
+      wrongTag.detailPageURL = wrongTag.detailPageURL.replace('bpzmaq-20', 'wrong-20');
       assert.equal(match(pick, wrongTag), null);
     }
   });

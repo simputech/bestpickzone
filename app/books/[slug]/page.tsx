@@ -187,7 +187,7 @@ export default function ArticlePage({ params }: Props) {
     const platform = book.affiliatePlatform ?? defaultAffiliatePlatform;
     const baseUrl =
       book.affiliateUrl ??
-      `https://www.amazon.com/s?k=${encodeURIComponent(book.amazonSearchQuery)}&tag=althcu-20`;
+      `https://www.amazon.com/s?k=${encodeURIComponent(book.amazonSearchQuery)}&tag=bpzmaq-20`;
 
     return getAffiliateUrlWithTracking(
       baseUrl,

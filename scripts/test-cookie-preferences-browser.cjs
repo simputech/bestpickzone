@@ -103,8 +103,7 @@ fs.mkdirSync(screenshots, { recursive: true })
       for (const path of ['/books/authors/best-alex-michaelides-books','/wfh/elgato-stream-deck-mk2-vs-logitech-mx-creative-console']) {
         await page.goto(origin+path)
         const before = await hrefs(page)
-        assert.ok(before.some(h => h.includes('grandparentsgift-20')))
-        assert.ok(before.some(h => h.includes('althcu-20')))
+        assert.ok(before.some(h => h.includes('bpzmaq-20')))
         if (await banner(page).isVisible()) await banner(page).getByRole('button',{name:'Reject',exact:true}).click()
         else {
           await page.getByRole('button',{name:'Cookie preferences',exact:true}).click()

@@ -25,7 +25,7 @@ function load(relative, mocks) {
 }
 const component = name => `components/article/${name}.tsx`;
 const empty = { __esModule: true, default: () => null };
-const search = (query, tag = 'althcu-20') => `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`;
+const search = (query, tag = 'bpzmaq-20') => `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`;
 const product = name => ({ name, shortName: name, amazonQuery: `${name} legacy query`, question: `${name} fit`, snippetAnswer: 'Specific answer', verdict: 'For this use', paragraphs: ['Specific context.'], pros: ['Specific strength'], cons: ['Specific limit'], skipIf: 'The fit is wrong.' });
 const data = () => ({ title: 'A versus B', disclosure: 'Affiliate disclosure', lastVerified: 'Historical date', intro: ['Answer first.'], heroImage: { src: '/fixture.svg', alt: 'Fixture', width: 800, height: 400 }, specsQuestion: 'Which specs matter?', specsAnswer: 'These specs.', specs: [], productA: product('A'), productB: product('B'), faqQuestion: 'Legacy FAQ', faqAnswer: 'Legacy answer', faq: [], relatedLinks: [], closing: { title: 'Start here', paragraphs: ['Choose by use.'] } });
 function comparisonHarness(registry, response = null) {

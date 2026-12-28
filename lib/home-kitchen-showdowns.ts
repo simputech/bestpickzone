@@ -91,7 +91,7 @@ export const avocadoShowdownArticle: ShowdownArticle = {
         'Still a single-purpose drawer tool for some households',
         'The value gap matters less if you rarely eat avocados',
       ],
-      amazonUrl: 'https://www.amazon.com/OXO-Good-Grips-Avocado-Slicer/dp/B0088LR592?tag=althcu-20',
+      amazonUrl: 'https://www.amazon.com/OXO-Good-Grips-Avocado-Slicer/dp/B0088LR592?tag=bpzmaq-20',
       primeNote: 'Direct Amazon product link with our affiliate tag.',
     },
     {
@@ -117,7 +117,7 @@ export const avocadoShowdownArticle: ShowdownArticle = {
         'Harder to recommend as the nicer long-term option',
         'The savings are real but small in absolute dollars',
       ],
-      amazonUrl: 'https://www.amazon.com/Fullstar-Avocado-Slicer-Fruit-Cutter/dp/B07GPMH74S?tag=althcu-20',
+      amazonUrl: 'https://www.amazon.com/Fullstar-Avocado-Slicer-Fruit-Cutter/dp/B07GPMH74S?tag=bpzmaq-20',
       primeNote: 'Direct Amazon product link with our affiliate tag.',
     },
   ],

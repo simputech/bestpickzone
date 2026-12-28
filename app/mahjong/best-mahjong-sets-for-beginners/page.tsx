@@ -11,7 +11,7 @@ import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 const url = 'https://bestpickzone.com/mahjong/best-mahjong-sets-for-beginners'
 const published = '2026-09-19T00:00:00Z'
 const modified = '2026-10-28T00:00:00Z'
-const tag = 'althcu-20'
+const tag = 'bpzmaq-20'
 const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
 const description = "Choose a beginner Mahjong set by rules, readable tiles, included racks and pushers. Compare exact Linda Li and YMI kits without invented testing."
 

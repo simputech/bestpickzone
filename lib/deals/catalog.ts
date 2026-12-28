@@ -41,7 +41,7 @@ export function retailerSearches(product: string) {
   return [
     {
       name: "Amazon",
-      url: `https://www.amazon.com/s?k=${q}&tag=althcu-20`,
+      url: `https://www.amazon.com/s?k=${q}&tag=bpzmaq-20`,
       affiliate: true,
     },
     {

@@ -6,7 +6,7 @@
 // and picks tied to a limited-time promotion must come off when it ends (picks expire daily).
 import picksFile from '@/content/daily-deals/picks.json'
 
-export const AMAZON_TAG = 'althcu-20'
+export const AMAZON_TAG = 'bpzmaq-20'
 
 export type DealShortcut = { label: string; query: string; note: string }
 export type DealPick = {

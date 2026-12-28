@@ -10,7 +10,7 @@ const fetchedAt = '2026-10-16T22:00:00.000Z';
 function item(asin = 'B000TEST01') {
   return {
     asin,
-    detailPageURL: `https://www.amazon.com/dp/${asin}?tag=althcu-20&linkCode=ogi&th=1&psc=1`,
+    detailPageURL: `https://www.amazon.com/dp/${asin}?tag=bpzmaq-20&linkCode=ogi&th=1&psc=1`,
     images: { primary: { large: { url: 'https://m.media-amazon.com/images/I/example.jpg', width: 300, height: 500 } } },
     itemInfo: {
       title: { displayValue: 'Example Aero 2 Coffee Grinder, Stainless Steel' },
@@ -19,7 +19,7 @@ function item(asin = 'B000TEST01') {
     },
   };
 }
-const match = (source, request = expected) => matchAmazonProduct(source, request, 'althcu-20', 'www.amazon.com', fetchedAt);
+const match = (source, request = expected) => matchAmazonProduct(source, request, 'bpzmaq-20', 'www.amazon.com', fetchedAt);
 
 test('exact product identity preserves all returned URLs and dimensions, without offers', () => {
   const source = item();
@@ -58,24 +58,24 @@ test('accessories, bundles, refurbished items and unrequested variants cannot be
 });
 
 test('ambiguous search results never silently select the first product', () => {
-  assert.equal(selectAmazonProduct([item(), item('B000TEST02')], expected, 'althcu-20', 'www.amazon.com', fetchedAt), null);
-  assert.equal(selectAmazonProduct([null, { itemInfo: { title: { displayValue: 17 } } }, item()], expected, 'althcu-20', 'www.amazon.com', fetchedAt).asin, 'B000TEST01');
-  assert.equal(selectAmazonProduct([item(), item()], expected, 'althcu-20', 'www.amazon.com', fetchedAt).asin, 'B000TEST01');
-  assert.equal(selectAmazonProduct([item(), item('B000TEST02')], { ...expected, asin: 'B000TEST02' }, 'althcu-20', 'www.amazon.com', fetchedAt).asin, 'B000TEST02');
+  assert.equal(selectAmazonProduct([item(), item('B000TEST02')], expected, 'bpzmaq-20', 'www.amazon.com', fetchedAt), null);
+  assert.equal(selectAmazonProduct([null, { itemInfo: { title: { displayValue: 17 } } }, item()], expected, 'bpzmaq-20', 'www.amazon.com', fetchedAt).asin, 'B000TEST01');
+  assert.equal(selectAmazonProduct([item(), item()], expected, 'bpzmaq-20', 'www.amazon.com', fetchedAt).asin, 'B000TEST01');
+  assert.equal(selectAmazonProduct([item(), item('B000TEST02')], { ...expected, asin: 'B000TEST02' }, 'bpzmaq-20', 'www.amazon.com', fetchedAt).asin, 'B000TEST02');
 });
 
 test('direct-link validation rejects spoofed hosts, mismatched ASINs, duplicate tags and credentials', () => {
   for (const url of [
-    'https://www.amazon.com.evil.example/dp/B000TEST01?tag=althcu-20',
-    'https://www.amazon.com/dp/B000OTHER1?tag=althcu-20',
+    'https://www.amazon.com.evil.example/dp/B000TEST01?tag=bpzmaq-20',
+    'https://www.amazon.com/dp/B000OTHER1?tag=bpzmaq-20',
     'https://www.amazon.com/dp/B000TEST01?tag=other-20',
-    'https://www.amazon.com/dp/B000TEST01?tag=althcu-20&tag=other-20',
-    'http://www.amazon.com/dp/B000TEST01?tag=althcu-20',
+    'https://www.amazon.com/dp/B000TEST01?tag=bpzmaq-20&tag=other-20',
+    'http://www.amazon.com/dp/B000TEST01?tag=bpzmaq-20',
     'javascript:alert(1)',
-    'https://user:pass@www.amazon.com/dp/B000TEST01?tag=althcu-20',
-    'https://www.amazon.com:8443/dp/B000TEST01?tag=althcu-20',
+    'https://user:pass@www.amazon.com/dp/B000TEST01?tag=bpzmaq-20',
+    'https://www.amazon.com:8443/dp/B000TEST01?tag=bpzmaq-20',
   ]) { const source = item(); source.detailPageURL = url; assert.equal(match(source), null, url); }
-  const slugged = item(); slugged.detailPageURL = 'https://www.amazon.com/example/dp/B000TEST01/?tag=althcu-20&th=1';
+  const slugged = item(); slugged.detailPageURL = 'https://www.amazon.com/example/dp/B000TEST01/?tag=bpzmaq-20&th=1';
   assert.ok(match(slugged));
 });
 
@@ -195,14 +195,14 @@ test('optional mismatch reporting emits only fixed reason codes and preserves fa
   ];
   for (const [code, alter, request] of checks) {
     const source = item(); alter(source); const reasons = [];
-    const result = matchAmazonProduct(source, request, 'althcu-20', 'www.amazon.com', fetchedAt, (...args) => reasons.push(args));
+    const result = matchAmazonProduct(source, request, 'bpzmaq-20', 'www.amazon.com', fetchedAt, (...args) => reasons.push(args));
     assert.equal(result, null, code);
     assert.deepEqual(reasons, [[code]], code);
   }
   const successReasons = [];
-  assert.ok(matchAmazonProduct(item(), expected, 'althcu-20', 'www.amazon.com', fetchedAt, reason => successReasons.push(reason)));
+  assert.ok(matchAmazonProduct(item(), expected, 'bpzmaq-20', 'www.amazon.com', fetchedAt, reason => successReasons.push(reason)));
   assert.deepEqual(successReasons, []);
-  assert.equal(matchAmazonProduct(null, expected, 'althcu-20', 'www.amazon.com', fetchedAt, () => { throw Error('diagnostic error'); }), null);
+  assert.equal(matchAmazonProduct(null, expected, 'bpzmaq-20', 'www.amazon.com', fetchedAt, () => { throw Error('diagnostic error'); }), null);
 });
 
 test('selection diagnostics distinguish absent, invalid and ambiguous candidates without exposing content', () => {
@@ -212,7 +212,7 @@ test('selection diagnostics distinguish absent, invalid and ambiguous candidates
     [[item(), item('B000TEST02')], 'ambiguous_candidates'],
   ]) {
     const reasons = [];
-    assert.equal(selectAmazonProduct(items, expected, 'althcu-20', 'www.amazon.com', fetchedAt, reason => reasons.push(reason)), null);
+    assert.equal(selectAmazonProduct(items, expected, 'bpzmaq-20', 'www.amazon.com', fetchedAt, reason => reasons.push(reason)), null);
     assert.deepEqual(reasons, [expectedReason]);
   }
 });

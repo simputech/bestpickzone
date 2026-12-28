@@ -1,6 +1,6 @@
 export const bountyUpdatedDate = '2026-10-31'
 export const bountyDate = '2026-10-03'
-export const bountyTag = 'fitnessbankd-20'
+export const bountyTag = 'bpzmaq-20'
 export const bountyBase = 'https://bestpickzone.com'
 export const bountyVideoSlug = 'prime-day-trial-video'
 export type BountyArticle = { slug: string; title: string; description: string; program: string; rate: number; reason: string; destination: string; cta: string; group: 'Prime' | 'Reading' | 'Business'; visualTitle: string; steps: [string,string,string]; caution: string }

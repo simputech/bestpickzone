@@ -10,7 +10,7 @@ const url = 'https://bestpickzone.com/mahjong/best-book-to-learn-mahjong'
 const published = '2026-09-19T00:00:00Z'
 const modified = '2026-12-22T00:00:00Z'
 const description = "The best book to learn American Mahjong is Elaine Sandberg's beginner guide. Compare it with the NMJL rulebook and Amy Lo's multi-style guide."
-const tag = 'althcu-20'
+const tag = 'bpzmaq-20'
 // Print paperbacks: Amazon's ASIN is the ISBN-10 (Tuttle ISBN-13s 9780804838788 and 9780804845304).
 const sandbergUrl = `https://www.amazon.com/dp/080483878X?tag=${tag}`
 const loUrl = `https://www.amazon.com/dp/0804845301?tag=${tag}`

@@ -55,7 +55,7 @@ export function recommend(
     ...budgetState,
     status: "no-match" as "recommendation" | "no-match" | "verification-unavailable" | "invalid-budget",
     candidateIds: [] as string[],
-    retailerSearch: category ? `https://www.amazon.com/s?k=${encodeURIComponent(category.title)}&tag=althcu-20` : null,
+    retailerSearch: category ? `https://www.amazon.com/s?k=${encodeURIComponent(category.title)}&tag=bpzmaq-20` : null,
     livePrices: false,
     priceCheckExpiresAt: null as string | null,
     products: [] as Array<{
@@ -173,7 +173,7 @@ export function recommend(
     products: matches.map(product => ({
       ...product,
       offer: undefined as AmazonBudgetOffer | undefined,
-      search: `https://www.amazon.com/s?k=${encodeURIComponent(product.name)}&tag=althcu-20`,
+      search: `https://www.amazon.com/s?k=${encodeURIComponent(product.name)}&tag=bpzmaq-20`,
     })),
     suggestions: [] as string[],
   };

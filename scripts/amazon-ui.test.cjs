@@ -79,10 +79,10 @@ test('book CTA search labels override purchase wording without rewriting destina
  const props={title:'Example Book',author:'Author',trackingId:'test'};
  const search=renderToStaticMarkup(React.createElement(CTA,{...props,ctaLabel:'Buy now'}));
  assert.match(search,/Search Amazon for Example Book editions/);
- assert.match(search,/tag=althcu-20/);
+ assert.match(search,/tag=bpzmaq-20/);
  assert.doesNotMatch(search,/Buy now/);
  const verified=renderToStaticMarkup(React.createElement(CTA,{title:'The Silent Patient',author:'Alex Michaelides',trackingId:'test'}));
- assert.match(verified,/amazon\.com\/dp\/125030170X\?tag=althcu-20/);
+ assert.match(verified,/amazon\.com\/dp\/125030170X\?tag=bpzmaq-20/);
  assert.match(verified,/See The Silent Patient on Amazon/);
  for(const [url,platform,label] of [['https://www.amazon.com/dp/B000TEST01?tag=grandparentsgift-20','amazon','View this edition'],['https://www.ebay.com/itm/123','ebay','See current eBay listings']]) {
   const html=renderToStaticMarkup(React.createElement(CTA,{...props,affiliateUrl:url,affiliatePlatform:platform,ctaLabel:label}));

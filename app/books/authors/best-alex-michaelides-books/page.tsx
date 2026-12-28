@@ -116,9 +116,9 @@ const quickAnswers = [
 const productAsins: Record<string, string> = { 'The Silent Patient': '1250301696', 'The Fury': '125075898X' }
 
 function getAmazonSearchUrl(title: string, author: string) {
-  if (productAsins[title]) return `https://www.amazon.com/dp/${productAsins[title]}?tag=althcu-20`
+  if (productAsins[title]) return `https://www.amazon.com/dp/${productAsins[title]}?tag=bpzmaq-20`
   const query = encodeURIComponent(`${title} ${author}`)
-  return `https://www.amazon.com/s?k=${query}&tag=althcu-20`
+  return `https://www.amazon.com/s?k=${query}&tag=bpzmaq-20`
 }
 
 const faqs = [

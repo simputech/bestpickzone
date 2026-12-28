@@ -7,13 +7,13 @@ const { matchAmazonProduct, selectAmazonProduct } = loadSeoModule(path.join(__di
 const picks = articleCommerce['/beauty/dyson-airwrap-vs-shark-flexstyle'].products;
 // Fictional fixtures exercise identity boundaries; they are not catalog evidence.
 function candidate(title, brand, model, asin = 'B000TEST01') {
- return { asin, detailPageURL: `https://www.amazon.com/dp/${asin}?tag=althcu-20`,
+ return { asin, detailPageURL: `https://www.amazon.com/dp/${asin}?tag=bpzmaq-20`,
  images: {primary: {large: {url: 'https://m.media-amazon.com/images/I/SYNTHETIC.jpg', width: 300, height: 300}}},
  itemInfo: {title: {displayValue: title}, byLineInfo: {brand: {displayValue: brand}}, manufactureInfo: {model: {displayValue: model}}} };
 }
 const goodDyson = () => candidate('Dyson Airwrap i.d. Multi-Styler and Dryer Straight+Wavy', 'Dyson', 'SYNTHETIC');
 const goodShark = () => candidate('Shark FlexStyle HD430 Air Styling & Drying System', 'Shark', 'HD430');
-const match = (item, pick) => matchAmazonProduct(item, pick, 'althcu-20', 'www.amazon.com', '2026-10-17T00:00:00Z');
+const match = (item, pick) => matchAmazonProduct(item, pick, 'bpzmaq-20', 'www.amazon.com', '2026-10-17T00:00:00Z');
 test('Airwrap mapping accepts i.d. Straight+Wavy and rejects other generations and accessories', () => {
  assert.ok(match(goodDyson(), picks[0]));
  for (const title of [
@@ -41,7 +41,7 @@ test('complete device names cannot disguise accessory-only listings; explicit in
   for (const suffix of ['Storage Case','Travel Case','Stand','Charging Stand','Charger','USB Charging Cable','Holder','Protective Cover','Travel Pouch','Storage Bag','Charging Dock','Power Adapter','Travel Case with Strap']) {
    const source=structuredClone(base);source.itemInfo.title.displayValue=`${fullTitle} ${suffix}`;
    const reasons=[];
-   assert.equal(matchAmazonProduct(source,pick,'althcu-20','www.amazon.com','2026-10-18',r=>reasons.push(r)),null,source.itemInfo.title.displayValue);
+   assert.equal(matchAmazonProduct(source,pick,'bpzmaq-20','www.amazon.com','2026-10-18',r=>reasons.push(r)),null,source.itemInfo.title.displayValue);
    assert.ok(reasons.includes('unrequested_accessory'),`${suffix} must fail at the accessory guard, not missing product identity`);
   }
   for (const title of [`Storage Case for ${fullTitle}`,`${fullTitle} with Travel Case Only`,`${fullTitle} with Case, Device Not Included`]) {
@@ -65,9 +65,9 @@ test('FlexStyle mapping requires original HD430 title and returned model', () =>
 });
 test('ambiguous air-styler discovery and wrong affiliate tags fail closed', () => {
  for (const [i, make] of [goodDyson, goodShark].entries()) {
-  const a = make(), b = make(); b.asin = 'B000TEST02'; b.detailPageURL = 'https://www.amazon.com/dp/B000TEST02?tag=althcu-20';
-  assert.equal(selectAmazonProduct([a,b], picks[i], 'althcu-20', 'www.amazon.com', '2026-10-17'), null);
-  a.detailPageURL = a.detailPageURL.replace('althcu-20','wrong-20');
+  const a = make(), b = make(); b.asin = 'B000TEST02'; b.detailPageURL = 'https://www.amazon.com/dp/B000TEST02?tag=bpzmaq-20';
+  assert.equal(selectAmazonProduct([a,b], picks[i], 'bpzmaq-20', 'www.amazon.com', '2026-10-17'), null);
+  a.detailPageURL = a.detailPageURL.replace('bpzmaq-20','wrong-20');
   assert.equal(match(a, picks[i]), null);
  }
 });
@@ -77,7 +77,7 @@ test('US air-styler mappings reject overseas voltage even when every product ide
   for (const voltage of ['220V','240V','220 V','240 V','220-volt','240-volt']) {
    const source=structuredClone(base);source.itemInfo.title.displayValue+=` ${voltage}`;
    const reasons=[];
-   assert.equal(matchAmazonProduct(source,pick,'althcu-20','www.amazon.com','2026-10-18',r=>reasons.push(r)),null,source.itemInfo.title.displayValue);
+   assert.equal(matchAmazonProduct(source,pick,'bpzmaq-20','www.amazon.com','2026-10-18',r=>reasons.push(r)),null,source.itemInfo.title.displayValue);
    assert.ok(reasons.includes('forbidden_title_term'));
   }
   const us=structuredClone(base);us.itemInfo.title.displayValue+=' 120V';assert.ok(match(us,pick));

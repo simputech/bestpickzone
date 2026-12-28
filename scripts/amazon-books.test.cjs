@@ -9,7 +9,7 @@ const fetchedAt = '2026-10-14T22:00:00.000Z';
 function item() {
   return {
     asin: expected.asin,
-    detailPageURL: 'https://www.amazon.com/dp/B000TEST01?tag=althcu-20&linkCode=osi&th=1&psc=1',
+    detailPageURL: 'https://www.amazon.com/dp/B000TEST01?tag=bpzmaq-20&linkCode=osi&th=1&psc=1',
     images: { primary: { large: { url: 'https://m.media-amazon.com/images/I/example.jpg', width: 325, height: 500 } } },
     itemInfo: {
       title: { displayValue: 'Example Book: A Novel' },
@@ -19,7 +19,7 @@ function item() {
     },
   };
 }
-const match = value => matchAmazonBook(value, expected, 'althcu-20', fetchedAt);
+const match = value => matchAmazonBook(value, expected, 'bpzmaq-20', fetchedAt);
 
 test('matching English edition preserves Amazon link, image and proportions without prices or reviews', () => {
   const source = item();
@@ -84,7 +84,7 @@ test('only verified print formats and exact returned ASIN are accepted', () => {
 });
 
 test('product links require HTTPS, exact Amazon host/ASIN and authorized affiliate tag', () => {
-  for (const url of ['https://www.amazon.com.evil.example/dp/B000TEST01?tag=althcu-20', 'https://www.amazon.com/dp/B000OTHER1?tag=althcu-20', 'https://www.amazon.com/dp/B000TEST01?tag=other-20', 'http://www.amazon.com/dp/B000TEST01?tag=althcu-20', 'javascript:alert(1)', 'https://user:pass@www.amazon.com/dp/B000TEST01?tag=althcu-20']) {
+  for (const url of ['https://www.amazon.com.evil.example/dp/B000TEST01?tag=bpzmaq-20', 'https://www.amazon.com/dp/B000OTHER1?tag=bpzmaq-20', 'https://www.amazon.com/dp/B000TEST01?tag=other-20', 'http://www.amazon.com/dp/B000TEST01?tag=bpzmaq-20', 'javascript:alert(1)', 'https://user:pass@www.amazon.com/dp/B000TEST01?tag=bpzmaq-20']) {
     const source = item(); source.detailPageURL = url; assert.equal(match(source), null, url);
   }
 });
@@ -114,12 +114,12 @@ test('stage and screen editions cannot satisfy a novel request even with matchin
   ]) {
     const source=item();source.itemInfo.title.displayValue=edition;source.itemInfo.byLineInfo.contributors[0].name=author;
     const request={...expected,title:work,author};
-    assert.equal(matchAmazonBook(source,request,'althcu-20',fetchedAt),null,edition);
+    assert.equal(matchAmazonBook(source,request,'bpzmaq-20',fetchedAt),null,edition);
     source.itemInfo.title.displayValue=work+': A Novel';
-    assert.ok(matchAmazonBook(source,request,'althcu-20',fetchedAt),work);
+    assert.ok(matchAmazonBook(source,request,'bpzmaq-20',fetchedAt),work);
   }
 });
 test('a requested title containing play remains eligible without a script edition qualifier', () => {
   const source=item();source.itemInfo.title.displayValue='Play It As It Lays: A Novel';
-  assert.ok(matchAmazonBook(source,{...expected,title:'Play It As It Lays'},'althcu-20',fetchedAt));
+  assert.ok(matchAmazonBook(source,{...expected,title:'Play It As It Lays'},'bpzmaq-20',fetchedAt));
 });

@@ -4,7 +4,7 @@
 // tells readers to check the price per unit on the listing before buying.
 
 export const CHEAPER_ALTERNATIVES_PATH = '/cheaper-alternatives'
-const TAG = 'althcu-20'
+const TAG = 'bpzmaq-20'
 
 export type SwapProduct = {
   role: 'Name brand' | 'Cheaper pick'

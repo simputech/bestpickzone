@@ -10,7 +10,7 @@ const url = 'https://bestpickzone.com/mahjong/best-mahjong-cards'
 const updated = '2026-10-31T00:00:00Z'
 const published = '2026-09-19T00:00:00Z'
 const description = 'The best Mahjong cards for American Mahjong in 2026, including the official NMJL card, large-print option, and set compatibility and buying checks.'
-const tag = 'althcu-20'
+const tag = 'bpzmaq-20'
 const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
 
 export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: 'Best Mahjong Cards for American Mahjong (2026)', description, alternates: { canonical: url }, openGraph: { title: 'Best Mahjong Cards for American Mahjong (2026)', description, url, type: 'article' }, twitter: { card: 'summary_large_image', title: 'Best Mahjong Cards for American Mahjong (2026)', description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ['American Mahjong', 'Mahjong cards', 'NMJL card', 'Mahjong sets'] }), "/mahjong/best-mahjong-cards")
