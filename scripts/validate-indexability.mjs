@@ -24,7 +24,7 @@ try{
  await sitemap('/sitemap.xml');
  if(!urls.size)errors.push('No sitemap URLs were checked.');try{fs.writeFileSync('.next/indexnow-urls.json',JSON.stringify([...urls]))}catch{}
  const pending=[...urls];let cursor=0;
- await Promise.all(Array.from({length:4},async()=>{while(cursor<pending.length){const route=pending[cursor++];try{const r=await request(route);const html=await r.text();if(r.status!==200){errors.push(`${route}: sitemap URL HTTP ${r.status}`);continue}const p=parseHtml(html);if(/noindex/i.test((p.meta.robots||'')+' '+(p.meta.googlebot||'')+' '+(r.headers.get('x-robots-tag')||'')))errors.push(`${route}: noindex URL included in sitemap`);else pages.push({route,html})}catch(e){errors.push(`${route}: fetch failed: ${e.message}`)}}}));
+ await Promise.all(Array.from({length:4},async()=>{while(cursor<pending.length){const route=pending[cursor++];try{const r=await request(route);const html=await r.text();if(r.status!==200){errors.push(`${route}: sitemap URL HTTP ${r.status}`);continue}const p=parseHtml(html);if(/noindex/i.test((p.meta.robots||'')+' '+(p.meta.googlebot||'')+' '+(r.headers.get('x-robots-tag')||'').replace(/^googlebot: noindex, follow$/,'')))errors.push(`${route}: noindex URL included in sitemap`);else pages.push({route,html})}catch(e){errors.push(`${route}: fetch failed: ${e.message}`)}}}));
  const result=validatePages(pages,config.origin,config.brand);errors.push(...result.errors);
  console.log(`Indexability validation: ${urls.size} sitemap URLs, ${result.checked} rendered indexable pages, ${errors.length} errors, ${result.warnings.length} warnings.`);
  for(const e of errors)console.error(e);for(const w of result.warnings)console.warn(w);

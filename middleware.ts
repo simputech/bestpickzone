@@ -3,12 +3,15 @@ import type { NextRequest } from 'next/server'
 import legacyRedirects from './lib/legacy-redirects.json'
 import noindexPaths from './lib/noindex-paths.json'
 import gonePaths from './lib/gone-paths.json'
+import googleHiddenPaths from './lib/google-hidden-paths.json'
 import { SPANISH_SECTION_INDEXED, isSpanishPath } from './lib/spanish-indexing'
 
 const CANONICAL_HOST = 'bestpickzone.com'
 const redirects: Record<string, string> = legacyRedirects
 // Pages with no search impressions are kept for readers but left out of Google's index.
 const noindex = new Set<string>(noindexPaths)
+// Pages with little or no Google demand. Hidden from Google only; Bing and other engines can still list them.
+const googleHidden = new Set<string>(googleHiddenPaths)
 // Old movie and travel articles with no matching page today: answer 410 Gone rather than redirect to an unrelated page.
 const gone = new Set<string>(gonePaths)
 
@@ -34,6 +37,7 @@ export function middleware(request: NextRequest) {
 
   const response = NextResponse.next()
   if (noindex.has(path) || (!SPANISH_SECTION_INDEXED && isSpanishPath(path))) response.headers.set('X-Robots-Tag', 'noindex, follow')
+  else if (googleHidden.has(path)) response.headers.set('X-Robots-Tag', 'googlebot: noindex, follow')
   return response
 }
 
