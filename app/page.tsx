@@ -1,3 +1,4 @@
+import { PRINTABLE_PRICE, allPrintableOffers } from '@/lib/printable-offers'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { withSeo } from '@/lib/seo-metadata'
@@ -94,6 +95,7 @@ export default function HomePage() {
         <p className="hub-lead">Start with the kind of book you want to read or the everyday problem you want to solve. Explore reading guides by author and mood, or compare gear around your space, routine, and the equipment you already own.</p>
         <div className="hub-home-actions">
           <Link href="/books" className="hub-button">Find a book <span aria-hidden="true">→</span></Link>
+          <a href="#printables" className="hub-button secondary">Printables, ${PRINTABLE_PRICE} each <span aria-hidden="true">↓</span></a>
           <a href="#shopping" className="hub-button secondary">Explore buying guides <span aria-hidden="true">↓</span></a>
         </div>
       </header>
@@ -102,6 +104,14 @@ export default function HomePage() {
         <p className="hub-note">{shelf.note}</p>
         <ul className="hub-directory">{shelf.items.map(item => <li key={item.href}><Link href={item.href}>{item.title} <span aria-hidden="true">→</span></Link></li>)}</ul>
       </section>}
+      <section id="printables" className="hub-section" aria-labelledby="printables-heading">
+        <h2 id="printables-heading">Printable planners and binders, ${PRINTABLE_PRICE} each</h2>
+        <p className="hub-note">Made by BestPickZone. Pay once, download the PDF right away and print it at home.</p>
+        <div className="hub-choice-grid hub-printables">{allPrintableOffers.map(item => <article key={item.slug} className="hub-choice">
+          <h3>{item.title}</h3><p>{item.summary} {item.pages} pages.</p>
+          <Link href={item.path} aria-label={`See the ${item.title}, $${PRINTABLE_PRICE}`}>See what is inside: ${PRINTABLE_PRICE} <span aria-hidden="true">→</span></Link>
+        </article>)}</div>
+      </section>
       <section className="hub-section" aria-labelledby="books-heading">
         <h2 id="books-heading">Choose your next book by what matters to you</h2>
         <p className="hub-note">Want to try an unfamiliar author? Start with their reading guide. For a particular mood or occasion, browse by genre or reader picks.</p>

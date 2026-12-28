@@ -262,4 +262,5 @@
 @media(max-width:700px){.hub-shell{padding:18px 16px 36px}.hub-choice-grid,.hub-directory,.hub-related{grid-template-columns:1fr}.hub-hero{padding:24px 20px}.hub-lead{font-size:17px}.hub-choice{padding:20px}.hub-section{margin-top:32px}.hub-book-paths{grid-template-columns:repeat(2,minmax(0,1fr))}.hub-table{min-width:600px}.hub-home-actions .hub-button{width:100%;margin-top:12px}}
 @media(prefers-reduced-motion:reduce){.hub-shell *{scroll-behavior:auto;transition:none}}
 
+@media(min-width:1000px){.hub-printables{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(min-width:1000px){.hub-home-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
