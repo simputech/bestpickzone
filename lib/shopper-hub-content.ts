@@ -5,7 +5,7 @@ export const shopperHubContent: Record<'coffee' | 'wfh' | 'home-kitchen', Shoppe
     path: '/coffee', name: 'Coffee', title: 'Coffee gear that fits how you brew',
     intro: 'Choose your brewing method first, then check the space and accessories it needs. Start with espresso if you want to pull shots and steam milk, or explore filter and manual brewing for your usual cup or batch. Already own a machine? Resolve fit before buying upgrades.',
     choices: [
-      { need: 'I am choosing an espresso machine', check: 'Think through grinding, steaming milk, and cleaning after each use. Compare the whole routine before choosing a machine.', href: '/deals/espresso-machines', title: 'Compare espresso and milk workflows' },
+      { need: 'I am choosing an espresso machine', check: 'Think through grinding, steaming milk, and cleaning after each use. Compare the whole routine before choosing a machine.', href: '/deals/espresso-machines', title: "Bambino or Bambino Plus" },
       { need: 'My coffee maker must fit under cabinets', check: 'Measure the lowest cabinet edge and leave room to fill the reservoir, load the filter, and remove the carafe.', href: '/coffee/best-coffee-makers-for-low-cabinets', title: "Coffee makers for low cabinets" },
       { need: 'I already have a Bambino', check: 'Identify your basket and decide how you will measure and transfer the grounds before choosing a grinder.', href: '/coffee/best-espresso-grinders-for-breville-bambino', title: "Best grinders for the Breville Bambino" },
       { need: 'I brew French press or cold brew', check: 'Work out the dry coffee needed for a batch, then compare grinder adjustment, loading, and cleanup.', href: '/coffee/best-burr-grinders-french-press-cold-brew', title: "Grinders for cold brew and French press" },
@@ -52,7 +52,7 @@ export const shopperHubContent: Record<'coffee' | 'wfh' | 'home-kitchen', Shoppe
     related: [
       { href: '/wfh/desk-setup-guide', title: 'Compare every desk setup choice', description: 'Desks, chairs, monitor arms, mice, keyboards and webcams compared head to head in one guide.' },
       { href: '/home-kitchen/best-back-to-school-gadgets', title: 'Set up a student study desk', description: 'Plan lighting, charging, and storage for a desk that also has to hold books and notes.' },
-      { href: '/deals/desktop-controllers', title: 'Compare shortcut controllers', description: 'Decide whether programmable keys or dials fit the tasks you repeat.' },
+      { href: '/deals/desktop-controllers', title: "Which Stream Deck to buy", description: "Whether you need the 15-button Stream Deck or the one with knobs." },
     ],
   },
   'home-kitchen': {

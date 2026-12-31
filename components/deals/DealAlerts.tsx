@@ -78,7 +78,7 @@ export default function DealAlerts() {
     ].slice(0, 20);
     if (persist(next))
       setStatus(
-        "Saved on this browser. No automatic price check or notification has been activated.",
+        "Saved in this browser. We won't check the price or notify you.",
       );
   }
   async function subscribe(e: React.FormEvent) {
@@ -113,9 +113,9 @@ export default function DealAlerts() {
   return (
     <>
       <section className="deal-panel">
-        <h2>Your product and target</h2>
+        <h2>Keep a list of what you&rsquo;re waiting for</h2>
         <label>
-          What would you like to follow?
+          Product
           <select
             value={topic}
             onChange={(e) => {
@@ -134,7 +134,7 @@ export default function DealAlerts() {
           </select>
         </label>
         <label>
-          Target price in US dollars (optional)
+          Most you want to pay, in US dollars (optional)
           <input
             type="number"
             min="0.01"
@@ -142,12 +142,11 @@ export default function DealAlerts() {
             step="0.01"
             value={target}
             onChange={(e) => setTarget(e.target.value)}
-            placeholder="Your personal maximum"
+            placeholder="For example, 280"
           />
         </label>
         <p className="deal-small">
-          Targets are your preferences, not current prices. Keep the same model
-          and condition when comparing offers.
+          Nothing is saved until you press the button.
         </p>
         <button className="deal-button" onClick={save}>
           Save on this device
@@ -155,7 +154,7 @@ export default function DealAlerts() {
         <p role="status">{status}</p>
       </section>
       <section>
-        <h2>Your saved watchlist</h2>
+        <h2>Your saved list</h2>
         {!watches.length ? (
           <p>No products saved on this browser yet.</p>
         ) : (
@@ -169,7 +168,7 @@ export default function DealAlerts() {
                     : `Your target: $${w.target.toLocaleString("en-US")}`}
                 </p>
                 <p className="deal-small">
-                  Current price: unavailable · Automatic monitoring: inactive
+                  We don&rsquo;t check this price. Compare it with the store yourself.
                 </p>
                 <Link href={`/deals/${w.topic}`}>Revisit buying checks →</Link>
                 <div className="deal-actions">
@@ -198,24 +197,26 @@ export default function DealAlerts() {
           </div>
         )}
         <p className="deal-small">
-          Saved locally on this device. Clearing browser data removes the
-          watchlist. It is separate from any email request.
+          This list lives in this browser. Clearing your browsing data deletes
+          it.
         </p>
       </section>
       <section className="deal-panel">
-        <h2>Request opportunity emails or product alerts</h2>
+        <h2>Leave your email for later</h2>
         <div className="deal-status">
           <strong>
             {!available
               ? "Checking availability…"
               : available.email
-                ? "Email confirmation is available"
-                : "Email alerts are not active yet"}
+                ? "We can send a confirmation email. Price alerts are not running."
+                : "No emails are going out yet"}
           </strong>
           <p>
             {available?.capture
-              ? "You can save an opt-in request. No automatic price monitoring is active; there is no verified price feed. Pending requests are retained for 30 days."
-              : "Capture availability is being checked. We only confirm a request after it has been stored."}
+              ? "You can save a request in case alerts start. Unconfirmed requests are deleted after 30 days."
+              : available
+                ? "The form is closed right now because requests can't be stored. You can still save a target on this device."
+                : "One moment."}
           </p>
         </div>
         <form onSubmit={subscribe}>
@@ -248,13 +249,12 @@ export default function DealAlerts() {
               required
             />
             I want BestPickZone opportunity emails or alerts for the selected
-            product when available. I understand delivery and price monitoring
-            may be inactive, and can remove my request at any time.
+            product if they start. I understand none are being sent now, and I
+            can remove my request at any time.
           </label>
           <p className="deal-small">
             We store your email, selected topic, optional target and consent.
-            Read <Link href="/privacy">privacy details</Link>. No retailer
-            affiliate links are sent in confirmation messages.
+            Read <Link href="/privacy">how we handle it</Link>.
           </p>
           <button
             className="deal-button"
@@ -266,8 +266,8 @@ export default function DealAlerts() {
         <p role="status">{emailStatus}</p>
         {manage && (
           <p>
-            <a href={manage}>Remove this email request</a> — bookmark this
-            private link; it is shown only now. Do not share it.
+            <a href={manage}>Remove this email request</a>. Bookmark this
+            private link, because it is shown only once. Don&rsquo;t share it.
           </p>
         )}
       </section>

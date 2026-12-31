@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { withArticleMetadataDefaults } from '@/lib/article-metadata'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
 import ItemListJsonLd from '@/components/seo/ItemListJsonLd'
+import linkTitleData from '@/lib/article-link-titles.json'
 
 export const metadata: Metadata = withSeo(withArticleMetadataDefaults({
   title: 'Best Tech & Electronics Reviews 2026',
@@ -24,164 +25,101 @@ export const metadata: Metadata = withSeo(withArticleMetadataDefaults({
   publishedTime: '2026-01-01T00:00:00Z',
   category: 'tech', metadataType: 'website' }), "/tech")
 
-const articles = [
-  {
-    slug: 'kindle-and-e-readers',
-    title: 'Kindle and E-Reader Guide: Device, Membership and What to Read',
-    description:
-      'Choose a Kindle by how you read, decide whether Kindle Unlimited or Audible fits your habit, and find books to load on it.',
-    badge: 'Topic Hub',
-    badgeColor: 'bg-violet-100 text-violet-800',
-  },
-  {
-    slug: 'which-kindle-to-buy',
-    title: "Which Kindle Should You Buy? Every 2026 Model Compared",
-    description:
-      "Compare the 2026 Kindle, Paperwhite, Signature Edition, Colorsoft and Kindle Scribe by screen, waterproofing, storage and battery to pick the right one.",
-    badge: 'Gift Guide',
-    badgeColor: 'bg-amber-100 text-amber-800',
-  },
-  {
-    slug: 'best-noise-cancelling-headphones',
-    title: "Best Noise-Cancelling Headphones (2026): Sony, Bose, Apple",
-    description:
-      "Sony WH-1000XM6, Bose QuietComfort Ultra (2nd Gen), AirPods Max 2 and Soundcore Space One compared by battery, codecs, weight and travel features.",
-    badge: 'Best Roundup',
-    badgeColor: 'bg-amber-100 text-amber-800',
-  },
-  {
-    slug: 'best-portable-power-banks',
-    title: "Best Portable Power Banks for Phones (2026 Gift Guide)",
-    description:
-      "Anker, Belkin and UGREEN power banks compared by capacity, Qi2 magnetic charging, ports and size, plus FAA carry-on rules for flying with one.",
-    badge: 'Stocking Stuffer',
-    badgeColor: 'bg-amber-100 text-amber-800',
-  },
-  {
-    slug: 'best-digital-picture-frames',
-    title: "Best Digital Picture Frames for Grandparents (2026)",
-    description:
-      "Aura Carver, Skylight Frame 2, Aura Walden, Nixplay and Pix-Star compared for grandparents: giver setup, subscription terms from each maker, and screen size.",
-    badge: 'Gift Guide',
-    badgeColor: 'bg-amber-100 text-amber-800',
-  },
-  {
-    slug: 'best-bluetooth-speakers',
-    title: "Best Bluetooth Speakers (2026): JBL, Ultimate Ears, Sonos",
-    description:
-      "JBL Flip 7, JBL Charge 6, UE Wonderboom 4 and Sonos Roam 2 compared by battery life, IP rating, drop protection and Wi-Fi features to find the right speaker.",
-    badge: 'Best Roundup',
-    badgeColor: 'bg-amber-100 text-amber-800',
-  },
-  {
-    slug: 'best-wireless-earbuds',
-    title: 'Best Wireless Earbuds in 2026',
-    description:
-      'From Sony to Apple to Jabra — we compare published specifications and practical tradeoffs to help narrow your earbud shortlist.',
-    badge: 'Best Roundup',
-    badgeColor: 'bg-blue-100 text-blue-700',
-  },
-  {
-    slug: 'best-laptops-for-college-students',
-    title: 'Best Laptops for College Students in 2026',
-    description:
-      'Long battery life, light weight, and enough power for coursework. Our top picks for every budget, from basic Chromebooks to premium MacBooks.',
-    badge: 'Best For Students',
-    badgeColor: 'bg-green-100 text-green-700',
-  },
-  {
-    slug: 'best-mechanical-keyboards',
-    title: 'Best Mechanical Keyboards in 2026',
-    description:
-      'Whether you type all day or game all night, the right mechanical keyboard makes a real difference. Here are the best boards at every price.',
-    badge: 'Best Roundup',
-    badgeColor: 'bg-blue-100 text-blue-700',
-  },
-  {
-    slug: 'airpods-pro-vs-sony-wf-1000xm5',
-    title: 'AirPods Pro 2 vs Sony WF-1000XM5: Which Is Worth It?',
-    description:
-      'Two of the best noise-canceling earbuds go head-to-head. We break down ANC, sound quality, comfort, battery, and value to crown a winner.',
-    badge: 'Head-to-Head',
-    badgeColor: 'bg-purple-100 text-purple-700',
-  },
-  {
-    slug: 'best-budget-monitors',
-    title: 'Best Budget Monitors Under $300 in 2026',
-    description:
-      "Great monitors don't have to cost a fortune. Our picks deliver sharp 1080p and 1440p displays, fast refresh rates, and solid build quality for a budget-conscious shortlist. Check current prices against your $300 budget.",
-    badge: 'Best Roundup',
-    badgeColor: 'bg-blue-100 text-blue-700',
-  },
+const linkTitles = linkTitleData as Record<string, string>
+
+const problems = [
+  { problem: 'Which Kindle should I buy?', answer: 'The Paperwhite, for most people. It has a 7-inch screen, a light you can make warmer at night, and it can handle a drop in the bath. Get the basic Kindle if you want the smallest one or the lowest price.', slug: 'which-kindle-to-buy', guide: 'Kindles compared' },
+  { problem: 'How old is my Kindle?', answer: 'If it has a keyboard, it’s from 2010 or earlier. If it has no light, it’s probably from before 2019. Knowing the model tells you what it can still do.', slug: 'kindle-models-history', guide: 'Find out which Kindle you have' },
+  { problem: 'Which earbuds work with my phone and my laptop?', answer: 'The Sony WF-1000XM6. It stays connected to both, so you don’t have to keep switching. If everything you own is Apple, get the AirPods Pro 3.', slug: 'best-wireless-earbuds', guide: 'Wireless earbuds' },
+  { problem: 'What headphones are best for a long flight?', answer: 'The Bose QuietComfort Ultra (2nd Gen) if comfort matters most. The Sony WH-1000XM6 is lighter. Both block a lot of engine noise.', slug: 'best-noise-cancelling-headphones', guide: 'Noise-canceling headphones' },
+  { problem: 'Can I bring a power bank on a plane?', answer: 'Yes, in your carry-on. Never in a checked bag. Most of the ones made for phones are small enough. The big ones for laptops can go over the limit, so check first.', slug: 'best-portable-power-banks', guide: 'Power banks and flight rules' },
+  { problem: 'What’s a good photo frame for a grandparent?', answer: 'The Aura Carver. You can load the photos before it ships, so they only have to connect it to Wi-Fi. There’s no monthly fee.', slug: 'best-digital-picture-frames', guide: 'Digital photo frames' },
+  { problem: 'Which laptop should I get for college?', answer: 'Check the major first. Engineering and architecture students usually need Windows. A Mac is fine for most others.', slug: 'best-laptops-for-college-students', guide: 'Laptops for college' },
+  { problem: 'How do I get a quieter keyboard?', answer: 'Get one with silent switches, the parts under each key. They cut the click your coworkers hear.', slug: 'best-mechanical-keyboards', guide: 'Quiet keyboards' },
+  { problem: 'What monitor should I get for under $300?', answer: 'A 27-inch screen labeled 1440p. That means text looks sharper than on a cheap one the same size. Make sure your desk is deep enough to sit back from it.', slug: 'best-budget-monitors', guide: 'Monitors under $300' },
+  { problem: 'What speaker can I take to the pool?', answer: 'The JBL Flip 7. It’s about the size of a water bottle, and water and dust won’t hurt it.', slug: 'best-bluetooth-speakers', guide: 'Bluetooth speakers' },
+]
+
+const more = [
+  { slug: 'kindle-and-e-readers', title: 'New to Kindle? Start here' },
+  { slug: 'is-the-kindle-paperwhite-worth-it', title: 'Is the Paperwhite worth it over the basic Kindle?' },
+  { slug: 'kindle-on-a-budget', title: 'The cheapest way to read on a Kindle' },
+  { slug: 'kindle-scribe-accessories', title: 'Kindle Scribe covers, pens and screen films' },
+  { slug: 'valentines-day-gifts-for-kindle-readers', title: 'Gifts for someone who reads on a Kindle' },
+  { slug: 'airpods-pro-vs-sony-wf-1000xm5', title: 'AirPods Pro 2 or Sony WF-1000XM5, if you find them on sale' },
+]
+
+const guides = [
+  ...problems.map((row) => ({ name: linkTitles[`/tech/${row.slug}`] ?? row.guide, path: `/tech/${row.slug}` })),
+  ...more.map((row) => ({ name: row.title, path: `/tech/${row.slug}` })),
 ]
 
 export default function TechPage() {
   return (
     <main className="max-w-5xl mx-auto px-4 py-10">
-      {/* Breadcrumb */}
-      <BreadcrumbJsonLd trail={[{name: "Home", path: "/"}, {name: "Tech"}]} />
-      <ItemListJsonLd
-        name="Tech Reviews & Comparisons"
-        items={articles.map((article) => ({ name: article.title, path: `/tech/${article.slug}` }))}
-      />
+      <BreadcrumbJsonLd trail={[{ name: 'Home', path: '/' }, { name: 'Tech' }]} />
+      <ItemListJsonLd name="Tech guides" items={guides} />
       <nav className="text-sm text-gray-500 mb-6" aria-label="Breadcrumb">
         <Link href="/" className="hover:text-blue-600">Home</Link>
         <span className="mx-2">/</span>
-        <span className="text-gray-800 font-medium">Tech &amp; Electronics</span>
+        <span className="text-gray-800 font-medium">Tech</span>
       </nav>
 
-      {/* Header */}
-      <div className="mb-10">
+      <header className="mb-10">
         <h1 className="text-4xl font-bold text-gray-900 mb-4">
-          Tech &amp; Electronics Reviews
+          Which Kindle, Earbuds or Laptop Should You Buy?
         </h1>
         <p className="text-lg text-gray-600 max-w-3xl">
-          Every review on this page is backed by editorial research. We compare specs, read
-          hundreds of user reviews, and price-check across Amazon and Best Buy so you can
-          buy with confidence.
+          Here are quick answers to the tech questions people ask most. If the short answer is enough, go with it. If you
+          want other choices or you&rsquo;re not sure it fits you, open the full guide.
         </p>
-      </div>
+      </header>
 
-      {/* Article Grid */}
-      <div className="grid gap-6 sm:grid-cols-2">
-        {articles.map((article) => (
-          <Link
-            key={article.slug}
-            href={`/tech/${article.slug}`}
-            className="group block bg-white rounded-xl border border-gray-200 p-6 shadow-sm hover:shadow-md hover:border-blue-300 transition-all duration-200"
-          >
-            <span
-              className={`inline-block text-xs font-semibold px-2.5 py-1 rounded-full mb-3 ${article.badgeColor}`}
-            >
-              {article.badge}
-            </span>
-            <h2 className="text-lg font-bold text-gray-900 group-hover:text-blue-600 mb-2 leading-snug">
-              {article.title}
-            </h2>
-            <p className="text-sm text-gray-600 leading-relaxed">{article.description}</p>
-            <span className="mt-4 inline-block text-sm font-medium text-blue-600 group-hover:underline">
-              Read the full guide →
-            </span>
-          </Link>
-        ))}
-      </div>
+      <section className="mb-12" aria-labelledby="problem-heading">
+        <h2 id="problem-heading" className="mb-4 text-2xl font-bold text-gray-900">Quick answers</h2>
+        <ul className="grid gap-4 md:grid-cols-2">
+          {problems.map((row) => (
+            <li key={row.slug} className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
+              <h3 className="mb-2 text-lg font-bold text-gray-900">{row.problem}</h3>
+              <p className="mb-3 text-gray-700">{row.answer}</p>
+              <Link href={`/tech/${row.slug}`} className="font-semibold text-blue-700 underline">{row.guide}</Link>
+            </li>
+          ))}
+        </ul>
+      </section>
 
-      {/* Category description for SEO */}
-      <section className="mt-14 prose prose-gray max-w-none">
-        <h2 className="text-2xl font-bold text-gray-900 mb-3">
-          How We Review Tech &amp; Electronics
-        </h2>
-        <p className="text-gray-600">
-          Every article on BestPickZone follows a rigorous research process. We start with
-          keyword research to identify what buyers are actually searching for, then gather
-          data from Amazon, Best Buy, manufacturer spec sheets, and published user reviews.
-          Each product recommendation includes an affiliate disclosure, real pros and cons,
-          and a verdict tailored to specific types of buyers — not one-size-fits-all advice.
-        </p>
-        <p className="text-gray-600 mt-3">
-          We earn a small commission if you buy through our links at no extra cost to you.
-          Our recommendations are never influenced by affiliate fees — we call out the best
-          products regardless of commission rates.
+      <section className="mb-12" aria-labelledby="check-heading">
+        <h2 id="check-heading" className="mb-4 text-2xl font-bold text-gray-900">Check this before you order</h2>
+        <ul className="list-disc space-y-3 pl-6 text-gray-700">
+          <li>
+            <strong>Kindle covers:</strong> match the year, not just the name. A cover for an older Scribe may not fit a newer one.
+          </li>
+          <li>
+            <strong>Power banks:</strong> look for a number followed by &ldquo;Wh&rdquo; on the label. Under 100 is fine to
+            fly with. If it&rsquo;s higher, ask your airline.
+          </li>
+          <li>
+            <strong>Laptops for school:</strong> ask the department which programs students have to run. Some don&rsquo;t work on a Mac.
+          </li>
+          <li>
+            <strong>Monitors:</strong> look at the ports on your laptop. If it only has USB-C and the monitor only has HDMI, you
+            need an adapter.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="more-heading">
+        <h2 id="more-heading" className="mb-4 text-2xl font-bold text-gray-900">More Kindle and earbud guides</h2>
+        <ul className="grid gap-x-6 md:grid-cols-2">
+          {more.map((row) => (
+            <li key={row.slug} className="border-b border-gray-100">
+              <Link href={`/tech/${row.slug}`} className="block py-3 font-medium text-gray-800 hover:text-blue-700 hover:underline">{row.title}</Link>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-8 text-gray-700">
+          Setting up a desk? Docks, monitor arms and chairs are in the{' '}
+          <Link href="/wfh" className="font-semibold text-blue-700 underline">home office guides</Link>.
         </p>
       </section>
     </main>

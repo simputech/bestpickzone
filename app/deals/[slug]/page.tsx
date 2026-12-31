@@ -1,10 +1,38 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { categories } from "@/lib/deals/recommend";
 import guidanceData from "@/lib/deals/category-guidance.json";
 import DealAgent from "@/components/deals/DealAgent";
 import { withSeo } from "@/lib/seo-metadata";
-const guidance = guidanceData as Record<string, (typeof guidanceData)["coffee-grinders"]>;
+type Guide = {
+  title: string;
+  description: string;
+  /** Plain heading over the guide. The page title is used when it is missing. */
+  heading?: string;
+  answer: string;
+  overview: string;
+  /** Article HTML written for this category: picture, advice and linked sources. */
+  body?: string;
+  /** Closing HTML, normally one product button. */
+  closing?: string;
+  /** Order of the blocks after the answer, so each page follows its own subject. */
+  order?: string[];
+  headings?: { picks?: string; checks?: string; faqs?: string; shortlist?: string };
+  sections: { heading: string; text: string }[];
+  checks: string[];
+  faqs: { question: string; answer: string }[];
+  picks: { id: string; fit: string; skip: string; buy?: { href: string; label: string } }[];
+  links: { href: string; label: string }[];
+  prompt: string;
+};
+const guidance = guidanceData as unknown as Record<string, Guide>;
+const defaultOrder = ["body", "picks", "sections", "checks", "faqs"];
+// Wide tables scroll inside their own box on a phone.
+const tableHtml = (html: string) =>
+  html
+    .replace(/<table>/g, '<div class="overflow-x-auto" tabindex="0" role="region" aria-label="Comparison table"><table>')
+    .replace(/<\/table>/g, "</table></div>");
 export const dynamicParams = false;
 export function generateStaticParams() {
   return categories.map((c) => ({ slug: c.slug }));
@@ -23,6 +51,82 @@ export default function Page({ params }: { params: { slug: string } }) {
   if (!c) notFound();
   const guide = guidance[c.slug];
   const url = `https://bestpickzone.com/deals/${c.slug}`;
+  const headings = guide.headings || {};
+  const blocks: Record<string, ReactNode> = {
+    body: guide.body ? (
+      <div
+        key="body"
+        className="comparison-html"
+        dangerouslySetInnerHTML={{ __html: tableHtml(guide.body) }}
+      />
+    ) : null,
+    picks: (
+      <section key="picks" id="compare-options">
+        <h2>{headings.picks || c.title}</h2>
+        <div className="shopping-comparison">
+          {c.products.map((product) => {
+            const pick = guide.picks.find((p) => p.id === product.id)!;
+            return (
+              <section className="shopping-option" key={product.id} id={`option-${product.id}`}>
+                <p className="shopping-option-fit">{pick.fit}</p>
+                <h3>{product.name}</h3>
+                <p>{product.reason}</p>
+                <p>{product.tradeoff}</p>
+                <p className="shopping-option-skip">{pick.skip}</p>
+                {pick.buy && (
+                  <div className="comparison-html">
+                    <a
+                      className="amazon-price-button"
+                      href={pick.buy.href}
+                      target="_blank"
+                      rel="sponsored noopener"
+                      data-product-name={product.name}
+                    >
+                      {pick.buy.label}
+                    </a>
+                  </div>
+                )}
+                <a href={product.source} target="_blank" rel="noopener noreferrer">
+                  Details and specs for the {product.name} ↗
+                </a>
+              </section>
+            );
+          })}
+        </div>
+      </section>
+    ),
+    sections: guide.sections.length ? (
+      <div key="sections" className="shopping-guide-prose">
+        {guide.sections.map((section) => (
+          <section key={section.heading}>
+            <h2>{section.heading}</h2>
+            <p>{section.text}</p>
+          </section>
+        ))}
+      </div>
+    ) : null,
+    checks: guide.checks.length ? (
+      <section key="checks" id="before-buying" className="shopping-guide-prose">
+        <h2>{headings.checks || "Before you buy"}</h2>
+        <ul className="shopping-checklist">
+          {guide.checks.map((check) => (
+            <li key={check}>{check}</li>
+          ))}
+        </ul>
+      </section>
+    ) : null,
+    faqs: guide.faqs.length ? (
+      <section key="faqs" id="shopping-questions" className="shopping-guide-prose">
+        <h2>{headings.faqs || `Questions about ${c.title.toLowerCase()}`}</h2>
+        {guide.faqs.map((faq) => (
+          <section key={faq.question}>
+            <h3>{faq.question}</h3>
+            <p>{faq.answer}</p>
+          </section>
+        ))}
+      </section>
+    ) : null,
+  };
   return (
     <main className="shopping-shell">
       <nav className="shopping-breadcrumb" aria-label="Breadcrumb">
@@ -46,123 +150,49 @@ export default function Page({ params }: { params: { slug: string } }) {
         />
         <aside className="shopping-why">
           <span className="shopping-kicker">WHY WE CAN HELP</span>
-          <h2>A reason behind every recommendation.</h2>
-          <p>
-            We match your preferences to a curated product shortlist, using
-            manufacturer information and our buying guides.
-          </p>
-          <h3>For {c.title.toLowerCase()}, we consider:</h3>
+          <h2>{headings.shortlist || c.title}</h2>
           <ul>
             {c.criteria.map((item) => (
               <li key={item}>{item}</li>
             ))}
           </ul>
+          <nav aria-label="Shortlist">
+            {c.products.map((p) => (
+              <a key={p.id} href={`#option-${p.id}`}>
+                {p.name}
+              </a>
+            ))}
+          </nav>
           <p>
-            Each suggestion explains its fit and tradeoff. Affiliate commission
-            does not decide the match.
+            <Link href="/disclosure">Affiliate disclosure</Link>
           </p>
-          <details>
-            <summary>See our current shortlist</summary>
-            <p>
-              Product information checked October 13, 2026. This shortlist does
-              not cover every product on the market.
-            </p>
-            <ul>
-              {c.products.map((p) => (
-                <li key={p.id}>
-                  <a href={p.source} target="_blank" rel="noopener noreferrer">
-                    {p.name} ↗
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </details>
         </aside>
       </div>
       <article className="shopping-guide" aria-labelledby="category-guide-title">
         <header className="shopping-guide-intro">
-          <span className="shopping-kicker">YOUR BUYING GUIDE</span>
-          <h2 id="category-guide-title">{guide.title}</h2>
+          <h2 id="category-guide-title">{guide.heading || guide.title}</h2>
           <p className="shopping-guide-answer">{guide.answer}</p>
-          <p>{guide.overview}</p>
+          {guide.overview && <p>{guide.overview}</p>}
         </header>
-        <nav className="shopping-guide-nav" aria-label="Buying guide sections">
-          <a href="#compare-options">Compare options</a>
-          <a href="#how-to-choose">How to choose</a>
-          <a href="#before-buying">Before buying</a>
-          <a href="#shopping-questions">Common questions</a>
-        </nav>
-        <section id="compare-options">
-          <h2>Which {c.title.toLowerCase()} should you consider?</h2>
-          <p>These are starting recommendations by use case, not a ranking of the entire market. Check the reason and the reason to skip before choosing.</p>
-          <div className="shopping-comparison">
-            {c.products.map((product) => {
-              const pick = guide.picks.find((p) => p.id === product.id)!;
-              return (
-                <section className="shopping-option" key={product.id} id={`option-${product.id}`}>
-                  <p className="shopping-option-fit">{pick.fit}</p>
-                  <h3>{product.name}</h3>
-                  <p><strong>Why consider it:</strong> {product.reason}</p>
-                  <p><strong>The tradeoff:</strong> {product.tradeoff}</p>
-                  <p className="shopping-option-skip">{pick.skip}</p>
-                  <a href={product.source} target="_blank" rel="noopener noreferrer">Manufacturer details for {product.name} ↗</a>
-                </section>
-              );
-            })}
-          </div>
-        </section>
-        <section id="how-to-choose">
-          <h2>How to choose {c.title.toLowerCase()}</h2>
-          <div className="shopping-guide-prose">
-            {guide.sections.map((section) => <section key={section.heading}>
-              <h3>{section.heading}</h3>
-              <p>{section.text}</p>
-            </section>)}
-          </div>
-        </section>
+        {(guide.order || defaultOrder).map((name) => blocks[name])}
         <aside className="shopping-guide-cta" aria-label="Get a recommendation">
-          <h2>Make the shortlist yours.</h2>
           <p>{guide.prompt}</p>
-          <a href="#shopping-question">Ask the Deal Agent for your recommendation ↑</a>
+          <a href="#shopping-question">Ask the Deal Agent ↑</a>
         </aside>
-        <section id="before-buying" className="shopping-guide-prose">
-          <h2>Before you buy</h2>
-          <ul className="shopping-checklist">{guide.checks.map((check) => <li key={check}>{check}</li>)}</ul>
-          <p>Live prices, stock and price history are not checked here, so compare the current listing and return terms yourself before you buy. <Link href="/how-we-pick">How we pick</Link> explains what our guides check and what they leave out.</p>
-        </section>
-        <section id="shopping-questions" className="shopping-guide-prose">
-          <h2>Questions about {c.title.toLowerCase()}</h2>
-          {guide.faqs.map((faq) => <section key={faq.question}>
-            <h3>{faq.question}</h3>
-            <p>{faq.answer}</p>
-          </section>)}
-        </section>
-        <footer className="shopping-guide-method">
-          <h2>How we made this shortlist</h2>
-          <p>BestPickZone’s editorial guidance matches the uses described above to manufacturer-documented features. Product sources are linked with each option and were reviewed on October 13, 2026. The recommendations are our interpretation of those features, not hands-on testing or a complete market comparison.</p>
-          <p>The Deal Agent helps narrow this same curated list; it does not verify every preference or budget against live offers. Affiliate links may earn us a commission at no extra cost to you. <Link href="/disclosure">Read our affiliate disclosure</Link>.</p>
-        </footer>
+        {guide.closing && (
+          <div className="comparison-html" dangerouslySetInnerHTML={{ __html: guide.closing }} />
+        )}
       </article>
       <section className="shopping-next">
+        <ul>
+          {guide.links.map(({ href, label }) => (
+            <li key={href}>
+              <Link href={href}>{label} →</Link>
+            </li>
+          ))}
+        </ul>
         <div>
-          <h2>Want the deeper comparison?</h2>
-          <ul>
-            {guide.links.map(({ href, label }) => (
-              <li key={href}>
-                <Link href={href}>
-                  {label} →
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div>
-          <h2>Looking for something else?</h2>
-          <Link href="/deals">Explore all shopping categories →</Link>
-          <p>
-            <Link href="/deal-alerts">Save a product target</Link> ·{" "}
-            <Link href="/how-we-pick">How we pick</Link>
-          </p>
+          <Link href="/deals">All shopping categories →</Link>
         </div>
       </section>
       <script

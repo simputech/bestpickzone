@@ -118,7 +118,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
         { href: '/wfh', title: 'All work-from-home guides', description: 'Webcams, lighting, docks and small-space office plans.' },
         { href: '/wfh/desk-setup-under-300', title: 'Desk setup under $300', description: 'How to split a small budget across screen, keyboard and light.' },
         { href: '/wfh/is-a-standing-desk-worth-it', title: 'Is a standing desk worth it?', description: 'Who benefits, and what to buy instead.' },
-        { href: '/tech', title: 'Tech guides', description: 'Monitors, keyboards, headphones and laptops.' },
+        { href: '/tech', title: "Quick answers to tech questions", description: "Short answers on Kindles, earbuds, laptops and more, with a full guide behind each." },
       ],
     },
     groups: [
@@ -160,7 +160,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
     ],
   },
   'e-readers': {
-    parent: { href: '/tech', title: 'Tech' },
+    parent: { href: '/tech', title: "Quick answers to tech questions" },
     kicker: 'Kindle and e-reader hub',
     updated: '2026-12-13',
     description: 'Choose a Kindle or e-reader by how you read, decide whether Kindle Unlimited or Audible fits your habit, and find books worth loading on it.',
@@ -172,8 +172,8 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
       choices: [
         { need: 'I am choosing a Kindle', check: 'Compare screen size, waterproofing, color and note-taking against how you read.', href: '/tech/which-kindle-to-buy', title: 'Which Kindle should you buy?' },
         { need: 'I am buying for a reader', check: 'Solve one reading annoyance, like light, comfort or page marking.', href: '/books/reader-picks/best-gifts-for-book-lovers', title: 'Gifts for book lovers' },
-        { need: 'I read several books a month', check: 'Check whether the books you want are in the catalog before a trial renews.', href: '/amazon-offers/kindle-unlimited-free-trial-reading-test', title: 'Test Kindle Unlimited before it renews' },
-        { need: 'I would rather listen', check: 'Compare monthly access with credits for books you keep.', href: '/amazon-offers/audible-standard-free-trial', title: 'Audible Standard vs Premium Plus' },
+        { need: 'I read several books a month', check: 'Check whether the books you want are in the catalog before a trial renews.', href: '/amazon-offers/kindle-unlimited-free-trial-reading-test', title: "Is Kindle Unlimited worth it?" },
+        { need: 'I would rather listen', check: 'Compare monthly access with credits for books you keep.', href: '/amazon-offers/audible-standard-free-trial', title: "Audible Standard or Premium Plus" },
       ],
       comparison: { title: 'Match the device to how you read', rows: [
         { choice: 'Basic text reading', fit: 'You mostly read novels and want the smallest, lightest option.', tradeoff: 'Check whether you need waterproofing or a larger screen.' },
@@ -188,8 +188,8 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
         'Set a reminder for the date a trial or membership renews.',
       ],
       related: [
-        { href: '/books', title: 'Book recommendations', description: 'Reading lists by genre, author and reader.' },
-        { href: '/amazon-offers', title: 'Amazon memberships', description: 'Prime, Kindle Unlimited and Audible explained, with renewal checks.' },
+        { href: '/books', title: "What should I read next?", description: "One book to start with for twelve moods, and more like each one." },
+        { href: '/amazon-offers', title: "Which Amazon membership to get", description: "A plain answer on Prime, Audible, Kindle Unlimited and Amazon Business, and when to skip them all." },
       ],
     },
     groups: [
@@ -202,11 +202,11 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
         { href: '/books/reader-picks/best-gifts-for-book-lovers', title: 'Best gifts for book lovers' },
       ] },
       { id: 'memberships', title: 'Reading and listening memberships', note: 'Compare access with ownership, and check renewal dates.', items: [
-        { href: '/amazon-offers/kindle-unlimited-free-trial-reading-test', title: 'Kindle Unlimited trial: test the catalog' },
-        { href: '/amazon-offers/kindle-unlimited-24-month-gift', title: 'Kindle Unlimited gift: worth two years?' },
-        { href: '/amazon-offers/audible-standard-free-trial', title: 'Audible Standard trial: access, limits and value' },
+        { href: '/amazon-offers/kindle-unlimited-free-trial-reading-test', title: "Is Kindle Unlimited worth it?" },
+        { href: '/amazon-offers/kindle-unlimited-24-month-gift', title: "Is a two-year Kindle Unlimited gift worth it?" },
+        { href: '/amazon-offers/audible-standard-free-trial', title: "Audible Standard or Premium Plus" },
         { href: '/amazon-offers/audible-premium-plus-annual-membership', title: 'Audible Premium Plus annual: is it worth it?' },
-        { href: '/amazon-offers/audible-12-month-gift-membership', title: 'Audible 12-month gift: who is it right for?' },
+        { href: '/amazon-offers/audible-12-month-gift-membership', title: "Giving Audible to someone who has it" },
       ] },
       { id: 'books', title: 'What to read on it', note: 'Lists to fill a new e-reader.', items: [
         { href: '/books/best-audiobooks-on-audible', title: 'Best audiobooks on Audible' },

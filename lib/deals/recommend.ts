@@ -99,7 +99,7 @@ export function recommend(
       ...base,
       status: "no-match" as const,
       message:
-        "I cannot read a product link here. Tell me the model name and what you need it to do, or use WinBlackFriday to check the offer details.",
+        "I cannot read a product link here. Tell me the model name and what you need it to do.",
       suggestions: category.examples,
     };
   if (
