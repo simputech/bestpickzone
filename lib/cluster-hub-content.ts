@@ -118,7 +118,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
         { href: '/wfh', title: 'All work-from-home guides', description: 'Webcams, lighting, docks and small-space office plans.' },
         { href: '/wfh/desk-setup-under-300', title: 'Desk setup under $300', description: 'How to split a small budget across screen, keyboard and light.' },
         { href: '/wfh/is-a-standing-desk-worth-it', title: 'Is a standing desk worth it?', description: 'Who benefits, and what to buy instead.' },
-        { href: '/tech', title: "Quick answers to tech questions", description: "Short answers on Kindles, earbuds, laptops and more, with a full guide behind each." },
+        { href: '/tech', title: "Tech guides and our picks", description: "All of our tech guides, with who each one is for and what we'd buy." },
       ],
     },
     groups: [
@@ -160,7 +160,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
     ],
   },
   'e-readers': {
-    parent: { href: '/tech', title: "Quick answers to tech questions" },
+    parent: { href: '/tech', title: "Tech guides and our picks" },
     kicker: 'Kindle and e-reader hub',
     updated: '2026-12-13',
     description: 'Choose a Kindle or e-reader by how you read, decide whether Kindle Unlimited or Audible fits your habit, and find books worth loading on it.',

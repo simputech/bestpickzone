@@ -157,8 +157,8 @@
     "description": "The best mahjong book depends on the game you play. See our picks for American, Chinese and Japanese mahjong, including a free one, and who can skip it."
   },
   "/mahjong/best-mahjong-accessories": {
-    "title": "Mahjong Accessories: What You Need and What to Skip",
-    "description": "New to American mahjong? Buy the yearly card and a card holder first. See which extras already come with most sets, and what to skip until you've played."
+    "title": "Mahjong Accessories: Card Holders, Line Finders and Dice",
+    "description": "Buy a card holder for American mahjong. Get a line finder or joker stickers only if you need them, and see which dice, brushes and cases you can skip."
   },
   "/mahjong/best-mahjong-sets-for-beginners": {
     "title": "Best Mahjong Set for Beginners: Which One to Buy First",
@@ -493,8 +493,8 @@
     "description": "Going to Paris? Take A Moveable Feast. Then pick a novel by neighborhood, from the Marais to Notre-Dame, and see which famous ones barely stay in the city."
   },
   "/books/best-brene-brown-books": {
-    "title": "Brené Brown Books: Which for Work, Home or Yourself?",
-    "description": "Pick a Brené Brown book by where you need help: Dare to Lead for work, Daring Greatly for family, The Gifts of Imperfection if you’re hard on yourself."
+    "title": "Best Brené Brown Books: Try One Idea From Each",
+    "description": "Try a ten-minute idea from six Brené Brown books, then buy the one that sticks. If you just want a name, start with The Gifts of Imperfection."
   },
   "/books/best-business-books": {
     "title": "Best Business Books: 5 Picks for Owners and Managers",
@@ -517,12 +517,12 @@
     "description": "The best Colleen Hoover books ranked, from It Ends with Us and Verity to Reminders of Him, with publication years, reading order and which ones became movies."
   },
   "/books/best-cozy-mystery-books": {
-    "title": "Best Cozy Mystery Books, From Tea Shops to Hotels",
-    "description": "A cozy mystery has a murder but no gore. Start with Vera Wong and her tea shop, or pick a village, a grand hotel, a restaurant or a retirement home."
+    "title": "Best Cozy Mystery Books: Bakery, Bookshop or Library?",
+    "description": "Pick a cozy mystery by where it happens: tea shop, bakery, bookshop, library, hotel or village. Start with Vera Wong, or Murder Past Due if you love cats."
   },
   "/books/best-crime-fiction": {
-    "title": "Best Crime Fiction: Six Novels and Where to Start",
-    "description": "New to crime novels? Start with The Poet. Then choose by who you'd like to follow: a private eye, a reporter, a medical examiner or the criminal himself."
+    "title": "Best Crime Fiction for Beginners: Where to Start",
+    "description": "Never read a crime novel? Start with The Dry, or The Black Echo if you want a police detective. Six easy first picks and how rough each one is to read."
   },
   "/books/best-crime-thrillers-for-women": {
     "title": "Best Crime Thrillers for Women: 6 Gripping Picks",
@@ -569,8 +569,8 @@
     "description": "Start with Rebecca, which has no ghost at all. Then pick from seven more gothic novels by what's haunting the house: a wife, a secret, a family or worse."
   },
   "/books/best-haruki-murakami-books": {
-    "title": "Haruki Murakami Books, From Normal to Very Strange",
-    "description": "Want talking cats? Read Kafka on the Shore. Want no magic at all? Read Norwegian Wood. Here are five Haruki Murakami novels, from normal to very strange."
+    "title": "Haruki Murakami Books, From Least to Most Strange",
+    "description": "All of Haruki Murakami’s novels in order of strangeness, from a plain love story to a town with no shadows, so you can stop where it stops sounding fun."
   },
   "/books/best-history-books": {
     "title": "Best History Books by Time Period, and Where to Start",
@@ -661,12 +661,12 @@
     "description": "Start with The Righteous Mind, on why good people disagree about politics. Then read one book from each side on government, democracy and the Constitution."
   },
   "/books/best-psychological-thrillers": {
-    "title": "Best Psychological Thrillers to Read First",
-    "description": "Never read a psychological thriller? Start with The Silent Patient. Then pick from six more by who tells the story, from a stalker to a trapped wife."
+    "title": "Best Psychological Thrillers, by How They Creep You Out",
+    "description": "Start with The Silent Patient. Read the famous ones already? Try My Sister, the Serial Killer. Seven thrillers sorted by the way they unsettle you."
   },
   "/books/best-romantasy-books": {
-    "title": "Best Romantasy Books: How Steamy, and Is It Finished?",
-    "description": "Six romantasy books sorted by how steamy they are and whether you can read the ending now. Start with Divine Rivals for sweet or Fourth Wing for steamy."
+    "title": "Best Romantasy Books: Finished Series You Can Read Now",
+    "description": "Six romantasy stories with every book already out, so you won’t wait for an ending. Start with Divine Rivals, or Daughter of No Worlds for steamy."
   },
   "/books/best-romantic-comedy-books": {
     "title": "Best Romantic Comedy Books: 5 Rom-Coms by Trope",
@@ -1027,20 +1027,20 @@
     "description": "Tell us what you're in the mood for and get one book to start with. Quick picks for mysteries, love stories, book clubs, kids and people who rarely read."
   },
   "/books/self-help": {
-    "title": "Which Self-Help Book Should I Read? Start Here",
-    "description": "Start with what's bothering you: worry, debt, bad habits, a child who won't listen. We name one book to read first for each and say what it's like to use."
+    "title": "Self-Help Books by Problem: Find the One You Need",
+    "description": "Find the problem that’s bugging you, from worry to debt to a new baby, and get one self-help book to read for it, plus who that book won’t suit."
   },
   "/tech": {
-    "title": "Which Kindle, Earbuds or Laptop Should You Buy?",
-    "description": "Quick answers to common tech questions: which Kindle to buy, earbuds for a phone and laptop, power banks on a plane and a photo frame for grandparents."
+    "title": "Tech Guides: Our Pick for Kindles, Earbuds and Laptops",
+    "description": "All our tech guides on one page, with who each is for and what we picked. Kindles, earbuds, headphones, laptops, keyboards, monitors, frames and speakers."
   },
   "/deals": {
-    "title": "Find the Right Product: Answer One Question",
-    "description": "Pick a category, answer one question and get a product we would buy, plus its biggest downside. Espresso machines, mixers, pizza ovens, earbuds and more."
+    "title": "What Should You Buy? Straight Answers for 10 Products",
+    "description": "Mixers, espresso machines, earbuds, e-readers and more. Answer one question about how you'll use it and see the exact product we'd buy, right on this page."
   },
   "/deal-agent": {
-    "title": "Deal Agent: Tell It What You Need, Get a Product Pick",
-    "description": "Type what you want and how you'll use it, and the Deal Agent suggests a product and tells you its downside. See messages that work and what it can't do."
+    "title": "What to Type in the Deal Agent (With Real Answers)",
+    "description": "Type a product and how you'll use it, and the Deal Agent names one to buy. See what real messages get back, and the wording that makes it come up empty."
   },
   "/deal-alerts": {
     "title": "How to Get a Price Drop Alert for Free",
@@ -1051,16 +1051,16 @@
     "description": "Most people need one Amazon membership or none. See who should get Prime, half-price Prime, Audible, Kindle Unlimited or Amazon Business, and who can skip."
   },
   "/amazon-offers/prime-day-trial-video": {
-    "title": "What to Do the Week Before Prime Day (Short Video)",
-    "description": "Join about a week early, make a short shopping list and write a top price beside each item. This checklist and short video show you what to do each day."
+    "title": "Get Ready for Prime Day in Six Steps (Short Video)",
+    "description": "Play this 87-second video and pause at each step. By the end you have a Prime Day shopping list with the most you will pay written beside every item."
   },
   "/deals/coffee-grinders": {
     "title": "Baratza Encore or Encore ESP: Which One to Buy",
     "description": "Buy the Encore ESP if you make espresso. Buy the plain Baratza Encore for drip or French press and save about $50. See why, and how good a sale to expect."
   },
   "/deals/espresso-machines": {
-    "title": "Breville Bambino or Bambino Plus: Which One to Buy",
-    "description": "Breville's two small espresso machines make similar coffee. See when the Bambino Plus is worth about $200 more, and what a good sale on each looks like."
+    "title": "Breville Bambino and Grinder: What to Buy on Your Budget",
+    "description": "How to split your money between a Breville Bambino and a grinder. See what to buy together for about $300, $450, $500 or $700, and what to leave for later."
   },
   "/deals/ice-cream-makers": {
     "title": "Ninja CREAMi or a Regular Ice Cream Maker?",
@@ -1071,8 +1071,8 @@
     "description": "The KitchenAid Artisan is right for cakes, cookies and a loaf or two. The bowl-lift is better for bread. See which to buy and how big a sale to wait for."
   },
   "/deals/pizza-ovens": {
-    "title": "Indoor or Outdoor Pizza Oven: Which Should You Buy?",
-    "description": "Got a patio? Buy a gas pizza oven. No outdoor space? Buy an electric one made for kitchens. See what each needs and what a fair discount looks like."
+    "title": "Indoor Electric Pizza Ovens: Which One to Buy",
+    "description": "An indoor electric pizza oven needs a free outlet and about two feet of counter. We'd buy the Ooni Volt 2, or the Chefman if you want to spend much less."
   },
   "/deals/hair-stylers": {
     "title": "Dyson Airwrap or Shark FlexStyle: Which Set to Buy",
@@ -1087,8 +1087,8 @@
     "description": "Already own Kindle books? Get a Kindle. Starting fresh with library books? We'd get a Kobo. See how they differ and what a fair sale on each looks like."
   },
   "/deals/wireless-earbuds": {
-    "title": "AirPods Pro 3 or Sony WF-1000XM6: Which to Buy",
-    "description": "Have an iPhone? Buy AirPods Pro 3. Have an Android phone? Buy the Sony WF-1000XM6. See what you lose if you mix them and what a good sale looks like."
+    "title": "Which Earbuds Work With iPhone, Samsung and Android?",
+    "description": "AirPods and Galaxy Buds play music on any phone, but each loses features on the other brand. See what works on iPhone, Samsung and other Android phones."
   },
   "/deals/lego-display-sets": {
     "title": "Will the LEGO Millennium Falcon Fit on Your Shelf?",

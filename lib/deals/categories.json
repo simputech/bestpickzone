@@ -2,9 +2,9 @@
   {
     "slug": "espresso-machines",
     "title": "Espresso machines",
-    "heading": "Which Breville Bambino Should You Buy?",
-    "intro": "The Bambino and Bambino Plus are small espresso machines that make very similar coffee. Buy the plain Bambino and spend the money you save on a grinder. Get the Plus only if you drink lattes most days and want the machine to foam the milk for you.",
-    "description": "Breville's two small espresso machines make similar coffee. See when the Bambino Plus is worth about $200 more, and what a good sale on each looks like.",
+    "heading": "Which Bambino and Grinder Should You Buy for Your Budget?",
+    "intro": "You need two machines to make good espresso at home: one that brews it and one that grinds the beans. For about $500 total, we'd buy the plain Breville Bambino and a Baratza Encore ESP grinder. Don't spend all of it on the fancier Bambino Plus. You'd have a nicer machine and nothing to grind with.",
+    "description": "How to split your money between a Breville Bambino and a grinder. See what to buy together for about $300, $450, $500 or $700, and what to leave for later.",
     "oldSlug": "breville-bambino-deals",
     "terms": [
       "espresso machine",
@@ -12,15 +12,15 @@
       "coffee machine",
       "latte machine"
     ],
-    "question": "Would you rather steam milk yourself or have automatic milk texturing?",
+    "question": "How often will you make lattes, and do you already have a grinder?",
     "examples": [
       "I want to steam milk myself",
       "I want automatic milk for lattes"
     ],
     "criteria": [
-      "How often you make milk drinks",
-      "Whether you own a grinder that can do espresso",
-      "Your budget for the machine and grinder together"
+      "Your limit for the machine and grinder together",
+      "How many lattes you make in a week",
+      "Any grinder you already own"
     ],
     "related": [
       "/coffee/best-espresso-grinders-for-breville-bambino",
@@ -179,9 +179,9 @@
   {
     "slug": "pizza-ovens",
     "title": "Pizza ovens",
-    "heading": "Should You Buy an Indoor or an Outdoor Pizza Oven?",
-    "intro": "A pizza oven gets much hotter than your kitchen oven, so the crust puffs up and spots in a minute or two. If you have a patio or yard, buy a gas one like the Ooni Koda 12. If you don't, buy an electric one made for indoors, like the Ooni Volt 2. It costs more than twice as much, so don't pay for it unless you need to cook inside.",
-    "description": "Got a patio? Buy a gas pizza oven. No outdoor space? Buy an electric one made for kitchens. See what each needs and what a fair discount looks like.",
+    "heading": "Which Electric Pizza Oven Should You Buy for Your Kitchen?",
+    "intro": "If you make pizza at home most weeks and don't have a yard, we'd buy the Ooni Volt 2. It's an electric oven that sits on the counter, plugs into a normal outlet and gets hot enough for a puffy, spotted crust. If you make pizza once or twice a month, get the Chefman instead. It costs far less and comes close. Before you order either one, check your outlet and measure your counter.",
+    "description": "An indoor electric pizza oven needs a free outlet and about two feet of counter. We'd buy the Ooni Volt 2, or the Chefman if you want to spend much less.",
     "oldSlug": "ooni-koda-12-deals",
     "terms": [
       "pizza oven",
@@ -189,21 +189,37 @@
       "koda",
       "volt"
     ],
-    "question": "Will you cook outdoors with gas, or do you need an indoor electric oven?",
+    "question": "Will you cook in your kitchen with a plug or outside with gas?",
     "examples": [
       "Outdoors with gas",
       "Indoors with electricity"
     ],
     "criteria": [
-      "An open, uncovered spot outside",
-      "A free outlet in your kitchen",
-      "How many people you're feeding"
+      "An outlet with nothing big sharing it",
+      "About two feet of open counter",
+      "How often you make pizza"
     ],
     "related": [
       "/home-kitchen/ooni-vs-gozney-best-outdoor-pizza-oven",
       "/home-kitchen/best-pizza-peels-ooni-koda-12"
     ],
     "products": [
+      {
+        "id": "indoor",
+        "name": "Ooni Volt 2",
+        "terms": [
+          "indoor",
+          "electric",
+          "inside",
+          "apartment",
+          "volt",
+          "indoors",
+          "electricity"
+        ],
+        "reason": "Apartments, and people who want pizza all winter. It plugs into a normal outlet, gets up to 850°F and makes a 12-inch pizza.",
+        "tradeoff": "It weighs almost 39 pounds, and it needs an outlet with nothing else big running. You have to buy a peel.",
+        "source": "https://ooni.com/products/ooni-volt-2"
+      },
       {
         "id": "outdoor",
         "name": "Ooni Koda 12",
@@ -219,22 +235,6 @@
         "reason": "Anyone with open space outside. It gets up to 950°F, cooks a thin pizza in about a minute and is light enough for one person to carry.",
         "tradeoff": "You need a propane tank, a sturdy table and dry weather.",
         "source": "https://ooni.com/products/ooni-koda"
-      },
-      {
-        "id": "indoor",
-        "name": "Ooni Volt 2",
-        "terms": [
-          "indoor",
-          "electric",
-          "inside",
-          "apartment",
-          "volt",
-          "indoors",
-          "electricity"
-        ],
-        "reason": "Apartments, and people who want pizza all winter. It plugs into a normal outlet, gets up to 850°F and cooks a pizza in about a minute and a half.",
-        "tradeoff": "It's heavy, uses a lot of power and costs more than twice what the gas oven does.",
-        "source": "https://ooni.com/products/ooni-volt-2"
       }
     ]
   },
@@ -496,9 +496,9 @@
   {
     "slug": "wireless-earbuds",
     "title": "Wireless earbuds",
-    "heading": "AirPods or Sony Earbuds: Which Work Better With Your Phone?",
-    "intro": "If you have an iPhone, buy the AirPods Pro 3. If you have an Android phone, buy the Sony WF-1000XM6. Either pair will play music and take calls on any phone. But AirPods lose most of their extras on Android, and you'd be paying for them anyway.",
-    "description": "Have an iPhone? Buy AirPods Pro 3. Have an Android phone? Buy the Sony WF-1000XM6. See what you lose if you mix them and what a good sale looks like.",
+    "heading": "Which Wireless Earbuds Work With Your Phone?",
+    "intro": "Any wireless earbuds will play music and take calls on any phone. The extras are another story. AirPods Pro 3 only do everything with an iPhone, and Samsung's Galaxy Buds only do everything with a Samsung phone. The Sony WF-1000XM6 loses the least when you switch, so it's the one to buy if your house has both kinds of phones.",
+    "description": "AirPods and Galaxy Buds play music on any phone, but each loses features on the other brand. See what works on iPhone, Samsung and other Android phones.",
     "oldSlug": "airpods-pro-deals",
     "terms": [
       "earbuds",
@@ -514,7 +514,7 @@
     "criteria": [
       "The phone you have now",
       "The laptop you use for calls",
-      "Whether you might switch phones"
+      "The phone you might buy next"
     ],
     "related": [
       "/tech/airpods-pro-vs-sony-wf-1000xm5",

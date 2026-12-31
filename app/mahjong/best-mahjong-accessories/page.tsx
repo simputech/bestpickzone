@@ -14,8 +14,8 @@ const route = `/mahjong/${slug}`
 const url = `https://bestpickzone.com${route}`
 const published = '2026-09-19T00:00:00Z'
 const updated = '2026-10-28T00:00:00Z'
-const title = "Which Mahjong Accessories Do You Really Need?"
-const description = "New to American mahjong? Buy the yearly card and a card holder first. See which extras already come with most sets, and what to skip until you've played."
+const title = "Which Small Mahjong Accessories Are Worth Buying?"
+const description = "Buy a card holder for American mahjong. Get a line finder or joker stickers only if you need them, and see which dice, brushes and cases you can skip."
 const crumb = "Mahjong Accessories"
 const lsaecUrl = 'https://www.amazon.com/dp/B0H767MTHH?tag=bpzmaq-20'
 const lsaec = `<div class="my-6 rounded-2xl border border-teal-200 bg-teal-50 p-6" aria-labelledby="lsaec-title" role="group">
@@ -26,7 +26,7 @@ const lsaec = `<div class="my-6 rounded-2xl border border-teal-200 bg-teal-50 p-
 <p><a class="amazon-price-button" href="${lsaecUrl}" target="_blank" rel="sponsored noopener noreferrer" data-product-name="Lsaec four-piece acrylic Mahjong racks with pushers (blue)" data-product-category="mahjong" data-affiliate-placement="creator-connections-lsaec-mahjong-accessories">View the Lsaec blue four-piece listing on Amazon</a></p>
 </div>`
 
-export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "Mahjong Accessories: What You Need and What to Skip", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["mahjong accessories", "mahjong card holder", "mahjong line finder", "mahjong racks and pushers"] }), route)
+export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "Mahjong Accessories: Card Holders, Line Finders and Dice", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["mahjong accessories", "mahjong card holder", "mahjong line finder", "mahjong dice"] }), route)
 
 const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, datePublished: published, dateModified: updated, mainEntityOfPage: url, author: { '@type': 'Person', name: 'Casey Rowan', url: 'https://bestpickzone.com/about' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
 

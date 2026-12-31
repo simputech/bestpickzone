@@ -16,7 +16,7 @@ const normalize = (s: string) =>
 function rejection(term: string) {
   const phrase = normalize(term).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   return new RegExp(
-    `\\b(?:no|not|without|dont want|do not want|dont need|do not need|dont make|do not make|not interested in)\\s+(?:(?:any|a|an)\\s+)?${phrase}\\b`,
+    `\\b(?:no|not|without|dont want|do not want|dont need|do not need|dont make|do not make|not interested in)\\s+(?:(?:any|a|an)\\s+)?${phrase}(?:s|es)?\\b`,
     "g",
   );
 }
@@ -25,7 +25,7 @@ function mentioned(text: string, term: string) {
     phrase = normalize(term);
   // Do not treat “not espresso” or “without dials” as positive preferences.
   return new RegExp(
-    `\\b${phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`,
+    `\\b${phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?:s|es)?\\b`,
   ).test(words.replace(rejection(term), ""));
 }
 function detectCategory(query: string) {

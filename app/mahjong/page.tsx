@@ -20,7 +20,7 @@ const guides: ReadonlyArray<{ href: string; title: string; text: string; stage: 
   { href: '/mahjong/best-mahjong-racks-pushers-oversized-tiles', stage: 'host', title: "What size mahjong rack do you need?", text: "Measure one tile to find out if you need 18-inch or 20-inch racks." },
   { href: '/mahjong/best-mahjong-mats-for-small-tables', stage: 'host', title: "What size mahjong mat to buy", text: "Measure your table and find the mat that lies flat on it." },
   { href: '/mahjong/mahjong-gifts', stage: 'gift', title: "Mahjong gifts for players", text: "Ideas for someone who already plays, or is about to." },
-  { href: '/mahjong/best-mahjong-accessories', stage: 'gift', title: "Mahjong accessories you really need", text: "What to buy first, what your set already has and what to skip." },
+  { href: '/mahjong/best-mahjong-accessories', stage: 'gift', title: "Small mahjong accessories worth buying", text: "Card holders, line finders, dice and joker stickers: what to buy and what to skip." },
   { href: '/mahjong/best-carrying-bags-for-american-mahjong-sets', stage: 'gift', title: "Which mahjong bag fits your racks?", text: "Measure your racks, then pick the bag that holds them." },
   { href: '/mahjong/best-travel-mahjong-sets', stage: 'gift', title: "The best travel mahjong sets", text: "A 2-pound set for flying and a full-size one for the car." },
 ]
