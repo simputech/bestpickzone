@@ -69,7 +69,7 @@ export default function HtmlComparisonArticlePage({ article }: { article: HtmlCo
         {disclosure ? <div className="mb-5 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm leading-relaxed text-amber-950" dangerouslySetInnerHTML={{ __html: disclosure }} /> : null}
         <p className="mb-3 text-sm font-semibold uppercase tracking-[0.22em] text-amber-700">Product Comparison</p>
         <h1 className="mb-6 text-4xl font-extrabold leading-tight text-gray-900 md:text-5xl">{article.title}</h1>
-        {article.modifiedDate ? <p className="mb-5 text-sm text-gray-600">Updated <time dateTime={article.modifiedDate}>{new Date(`${article.modifiedDate}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time> · Researched comparison, not a hands-on test.</p> : null}
+        {article.modifiedDate ? <p className="mb-5 text-sm text-gray-600">Updated <time dateTime={article.modifiedDate}>{new Date(`${article.modifiedDate}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time></p> : null}
         {opening ? <div className="comparison-html text-gray-700" dangerouslySetInnerHTML={{ __html: responsiveTables(opening) }} /> : null}
         {article.heroImage ? (
           <img
