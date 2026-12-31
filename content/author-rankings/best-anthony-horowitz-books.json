@@ -9,7 +9,7 @@
   "verified": "2026-12-24",
   "words": 1101,
   "topPick": "Magpie Murders",
-  "introHtml": "<p>Anthony Horowitz writes clever murder mysteries for adults, plus spy books for kids. If you're new to him, start with Magpie Murders. It's a whodunit about a book editor who has to solve a real death using clues in an unfinished detective novel, and you get to read that novel too. If you'd rather have one detective and one case at a time, start with The Word Is Murder.</p><figure><img src=\"/images/guides/anthony-horowitz-books-manuscript-desk.webp\" width=\"1200\" height=\"800\" loading=\"lazy\" alt=\"A stack of blank manuscript pages tied with string on a desk, with an English village church outside the window\"/><figcaption>In Magpie Murders, the clues to a real death are hidden in a manuscript like this one.</figcaption></figure><p>He has two mystery series for grown-ups, and each one should be read in order. They don't connect to each other, so you can pick either.</p>",
+  "introHtml": "<p>If you like trying to guess the killer, start with Magpie Murders by Anthony Horowitz. A book editor has to solve a real death using clues in an unfinished detective novel, and you get to read that novel too. If you'd rather have one detective and one case at a time, start with The Word Is Murder.</p><figure><img src=\"/images/guides/anthony-horowitz-books-manuscript-desk.webp\" width=\"1200\" height=\"800\" loading=\"lazy\" alt=\"A stack of blank manuscript pages tied with string on a desk, with an English village church outside the window\"/><figcaption>In Magpie Murders, the clues to a real death are hidden in a manuscript like this one.</figcaption></figure><p>Those two books each open a mystery series for grown-ups. Read each series in order. They don't connect to each other, so you can pick either. He also writes spy books for kids, and we get to those near the end.</p>",
   "sections": [
     {
       "id": "section-1",
@@ -71,7 +71,7 @@
     {
       "id": "section-10",
       "heading": "If you saw the TV show first",
-      "html": "<p><a href=\"https://thehorowitzreadingroom.com/\">All three Susan Ryeland books have been adapted for TV</a>. If you've already watched Magpie Murders, you know who did it, so begin with The Word Is Murder and come back to Susan later. If you haven't watched yet, read first. The show jumps between the two stories from the start, while the book lets you sink into the village case and forget Susan is there. That makes it harder to guess.</p>"
+      "html": "<p><a href=\"https://thehorowitzreadingroom.com/\">All three Susan Ryeland books have been adapted for TV</a>. If you've already watched Magpie Murders, you know who did it, so begin with The Word Is Murder and come back to Susan later. If you haven't watched yet, read first. The book gives you the whole village mystery before it goes back to Susan, so you get time to make your own guess. The show keeps cutting between the two stories.</p>"
     },
     {
       "id": "section-11",

@@ -82,8 +82,9 @@ export default function Page() {
         </p>
         <p>
           <strong>Save email request</strong> keeps your email address in case we
-          start sending alerts. No alerts are going out now. If you never confirm,
-          we delete the request after 30 days.
+          start sending alerts. No alerts are going out now, and the button is
+          grayed out when we can&rsquo;t take requests. If you never confirm, we
+          delete the request after 30 days.
         </p>
         <p>
           <strong>Remove</strong> takes a product off the list. It doesn&rsquo;t

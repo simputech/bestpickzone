@@ -13,7 +13,7 @@
     ],
     "headings": {
       "picks": "The Encore ESP and the Encore",
-      "shortlist": "It comes down to espresso",
+      "shortlist": "We ask how you brew",
       "faqs": "Good to know"
     },
     "sections": [],
@@ -74,7 +74,7 @@
     ],
     "headings": {
       "picks": "The two machines",
-      "shortlist": "What decides it",
+      "shortlist": "We match it to your coffee",
       "checks": "Will it fit on your counter?"
     },
     "sections": [],
@@ -130,7 +130,7 @@
     ],
     "headings": {
       "picks": "The two we'd choose between",
-      "shortlist": "Three things to think about"
+      "shortlist": "We start with who's eating"
     },
     "sections": [
       {
@@ -144,7 +144,7 @@
       {
         "id": "churn",
         "fit": "One big batch to share",
-        "skip": "Skip it if your freezer has no room for a bowl the size of a small pot.",
+        "skip": "It won't work for you if your freezer has no room for a bowl the size of a small pot.",
         "buy": {
           "href": "https://www.amazon.com/s?k=Cuisinart+ICE-21P1+ice+cream+maker&tag=bpzmaq-20",
           "label": "Search Amazon for the Cuisinart ICE-21P1"
@@ -153,7 +153,7 @@
       {
         "id": "frozen-base",
         "fit": "A different flavor for everyone",
-        "skip": "Skip it if you mostly make ice cream for a crowd.",
+        "skip": "The wrong one if you mostly make ice cream for a crowd.",
         "buy": {
           "href": "https://www.amazon.com/dp/B08QXB9BH5?tag=bpzmaq-20",
           "label": "See the Ninja CREAMi on Amazon"
@@ -186,7 +186,7 @@
     ],
     "headings": {
       "picks": "Pick by what you bake",
-      "shortlist": "What to know before you pick",
+      "shortlist": "We go by what you bake",
       "faqs": "Two more things people ask"
     },
     "sections": [],
@@ -239,7 +239,7 @@
     "heading": "Where will it go?",
     "answer": "Both of these ovens make the same size pizza, 12 inches across, which feeds one hungry adult. Both cook it in under two minutes. The gas one is lighter and cheaper. You're really choosing a place to cook.",
     "overview": "",
-    "body": "<h2>If you have a patio or yard</h2>\n<p>Go with the Koda 12. It runs on propane, the same tank you'd use for a grill. It weighs about 20 pounds, so you can carry it out and put it away. Ooni says it's <a href=\"https://ooni.com/products/ooni-koda\">hot enough in as little as 15 minutes</a>.</p>\n<p>It needs open air and dry weather. Don't use it in a garage or under a covered porch, and never bring it in the house, even with the windows open. A gas flame gives off carbon monoxide, which you can't see or smell.</p>\n<h2>If you live in an apartment</h2>\n<p>You'll want the Volt 2, even if you have a balcony. Many buildings don't allow propane on balconies, so read your lease before you buy anything with a tank.</p>\n<p>The Volt 2 plugs into a normal outlet, but it uses a lot of power. If you run it on the same circuit as a microwave or an electric kettle, you'll likely trip the breaker. Plug it in somewhere else, or turn the other things off while it's on. It's also about the size of a large microwave and weighs nearly 39 pounds, so it needs a spot where it can stay.</p>\n<h2>What a fair price looks like</h2>\n<p>For the Volt 2, wait for 20% off. <a href=\"https://ooni.com/collections/sale\">Ooni had it at that discount</a> in December 2026, and on an oven this expensive that's well over $100.</p>\n<p>The Koda 12 was at full price on Ooni's site the same month. It's already the cheaper oven, so we wouldn't wait long for a sale if you want it for summer. Look for a bundle with a peel instead. That's the flat paddle you slide the pizza in and out with. You can't cook without one, and neither oven comes with it.</p>\n<p>Check the seller, too. Ooni gives the Koda 12 a five-year warranty when you buy it from Ooni. If you buy somewhere else, ask how long you're covered.</p>",
+    "body": "<figure><img src=\"/images/guides/gas-pizza-oven-open-patio.webp\" width=\"1200\" height=\"800\" loading=\"lazy\" alt=\"A small gas pizza oven on a metal table on an open patio, with a propane tank on the ground beside it\"/><figcaption>A good spot for a gas oven: a sturdy table, nothing overhead and the tank off to the side.</figcaption></figure><h2>If you have a patio or yard</h2>\n<p>Go with the Koda 12. It runs on propane, the same tank you'd use for a grill. It weighs about 20 pounds, so you can carry it out and put it away. Ooni says it's <a href=\"https://ooni.com/products/ooni-koda\">hot enough in as little as 15 minutes</a>.</p>\n<p>It needs open air and dry weather. Don't use it in a garage or under a covered porch, and never bring it in the house, even with the windows open. A gas flame gives off carbon monoxide, which you can't see or smell.</p>\n<h2>If you live in an apartment</h2>\n<p>You'll want the Volt 2, even if you have a balcony. Many buildings don't allow propane on balconies, so read your lease before you buy anything with a tank.</p>\n<p>The Volt 2 plugs into a normal outlet, but it uses a lot of power. If you run it on the same circuit as a microwave or an electric kettle, you'll likely trip the breaker. Plug it in somewhere else, or turn the other things off while it's on. It's also about the size of a large microwave and weighs nearly 39 pounds, so it needs a spot where it can stay.</p>\n<h2>What a fair price looks like</h2>\n<p>For the Volt 2, wait for 20% off. <a href=\"https://ooni.com/collections/sale\">Ooni had it at that discount</a> in December 2026, and on an oven this expensive that's well over $100.</p>\n<p>The Koda 12 was at full price on Ooni's site the same month. It's already the cheaper oven, so we wouldn't wait long for a sale if you want it for summer. Look for a bundle with a peel instead. That's the flat paddle you slide the pizza in and out with. You can't cook without one, and neither oven comes with it.</p>\n<p>Check the seller, too. Ooni gives the Koda 12 a five-year warranty when you buy it from Ooni. If you buy somewhere else, ask how long you're covered.</p>",
     "order": [
       "body",
       "picks",
@@ -247,7 +247,7 @@
     ],
     "headings": {
       "picks": "One for outside, one for inside",
-      "shortlist": "Start with these"
+      "shortlist": "We start with where it'll go"
     },
     "sections": [
       {
@@ -265,7 +265,7 @@
       {
         "id": "outdoor",
         "fit": "You have a patio or yard",
-        "skip": "Skip it if the only spot you have is covered or indoors.",
+        "skip": "Don't buy it if the only spot you have is covered or indoors.",
         "buy": {
           "href": "https://www.amazon.com/s?k=Ooni+Koda+12+gas+pizza+oven&tag=bpzmaq-20",
           "label": "Search Amazon for the Ooni Koda 12"
@@ -274,7 +274,7 @@
       {
         "id": "indoor",
         "fit": "You have to cook inside",
-        "skip": "Skip it if you have a yard. You'd pay over twice as much for the same size pizza.",
+        "skip": "If you have a yard, you'd pay over twice as much for the same size pizza.",
         "buy": {
           "href": "https://www.amazon.com/s?k=Ooni+Volt+2+electric+pizza+oven&tag=bpzmaq-20",
           "label": "Search Amazon for the Ooni Volt 2"
@@ -307,7 +307,7 @@
     ],
     "headings": {
       "picks": "The Shark and the Dyson",
-      "shortlist": "What we look at",
+      "shortlist": "We match the set to your hair",
       "checks": "Read the listing for these words"
     },
     "sections": [],
@@ -363,7 +363,7 @@
     ],
     "headings": {
       "picks": "15 buttons, or 8 buttons and 4 knobs",
-      "shortlist": "What to figure out first"
+      "shortlist": "We look at what you do all day"
     },
     "sections": [
       {
@@ -377,7 +377,7 @@
       {
         "id": "keys",
         "fit": "Best for most people",
-        "skip": "Skip it if you're always adjusting volume, zoom or color.",
+        "skip": "It'll slow you down if you're always adjusting volume, zoom or color.",
         "buy": {
           "href": "https://www.amazon.com/dp/B09738CV2G?tag=bpzmaq-20",
           "label": "See the Stream Deck MK.2 on Amazon"
@@ -386,7 +386,7 @@
       {
         "id": "dials",
         "fit": "For editing and sound",
-        "skip": "Skip it if you want more than eight buttons in view.",
+        "skip": "Get the MK.2 if you want more than eight buttons in view.",
         "buy": {
           "href": "https://www.amazon.com/s?k=Elgato+Stream+Deck+Plus&tag=bpzmaq-20",
           "label": "Search Amazon for the Stream Deck +"
@@ -419,7 +419,7 @@
     ],
     "headings": {
       "picks": "Three good e-readers",
-      "shortlist": "Questions to ask yourself",
+      "shortlist": "We start with your books",
       "faqs": "Before you order"
     },
     "sections": [],
@@ -489,7 +489,7 @@
     ],
     "headings": {
       "picks": "Our pick for each phone",
-      "shortlist": "Tell us about your devices"
+      "shortlist": "We go by your phone"
     },
     "sections": [
       {
@@ -503,7 +503,7 @@
       {
         "id": "apple",
         "fit": "For iPhone owners",
-        "skip": "Skip them if your next phone might be an Android.",
+        "skip": "Think twice if your next phone might be an Android.",
         "buy": {
           "href": "https://www.amazon.com/s?k=Apple+AirPods+Pro+3&tag=bpzmaq-20",
           "label": "Search Amazon for the AirPods Pro 3"
@@ -512,7 +512,7 @@
       {
         "id": "other",
         "fit": "For Android, or a mix of brands",
-        "skip": "Skip them if everything you own is made by Apple.",
+        "skip": "Not worth the extra money if everything you own is made by Apple.",
         "buy": {
           "href": "https://www.amazon.com/s?k=Sony+WF-1000XM6&tag=bpzmaq-20",
           "label": "Search Amazon for the Sony WF-1000XM6"
@@ -545,7 +545,7 @@
     ],
     "headings": {
       "picks": "Small Falcon or big Falcon",
-      "shortlist": "Get a tape measure",
+      "shortlist": "We check it against your shelf",
       "faqs": "Common questions"
     },
     "sections": [],
@@ -564,7 +564,7 @@
       {
         "id": "shelf",
         "fit": "Fits a bookshelf",
-        "skip": "Skip it if you want figures or rooms that open up.",
+        "skip": "You'll be let down if you want figures or rooms that open up.",
         "buy": {
           "href": "https://www.amazon.com/s?k=LEGO+Star+Wars+Millennium+Falcon+75375&tag=bpzmaq-20",
           "label": "Search Amazon for LEGO set 75375"
@@ -573,7 +573,7 @@
       {
         "id": "collector",
         "fit": "For serious collectors with the space",
-        "skip": "Skip it if you still don't know where you'd put it.",
+        "skip": "Don't order it until you know where you'd put it.",
         "buy": {
           "href": "https://www.amazon.com/s?k=LEGO+Star+Wars+Millennium+Falcon+75192&tag=bpzmaq-20",
           "label": "Search Amazon for LEGO set 75192"

@@ -70,8 +70,9 @@ export default function TechPage() {
           Which Kindle, Earbuds or Laptop Should You Buy?
         </h1>
         <p className="text-lg text-gray-600 max-w-3xl">
-          Here are quick answers to the tech questions people ask most. If the short answer is enough, go with it. If you
-          want other choices or you&rsquo;re not sure it fits you, open the full guide.
+          For most people, the Kindle to buy is the Paperwhite. Earbuds depend on your phone, and a college laptop depends on
+          your major. You&rsquo;ll find our short answers to those and seven other questions here. Open the full guide if
+          you want more choices.
         </p>
       </header>
 

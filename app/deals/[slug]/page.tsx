@@ -70,7 +70,7 @@ export default function Page({ params }: { params: { slug: string } }) {
               <section className="shopping-option" key={product.id} id={`option-${product.id}`}>
                 <p className="shopping-option-fit">{pick.fit}</p>
                 <h3>{product.name}</h3>
-                <p>{product.reason}</p>
+                <p><strong>Good for:</strong> {product.reason}</p>
                 <p>{product.tradeoff}</p>
                 <p className="shopping-option-skip">{pick.skip}</p>
                 {pick.buy && (

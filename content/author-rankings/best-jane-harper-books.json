@@ -9,12 +9,12 @@
   "verified": "2026-10-14",
   "words": 885,
   "topPick": "The Dry",
-  "introHtml": "<p>Jane Harper writes slow-burning mysteries set in lonely parts of Australia. Start with The Dry. A detective goes home to a dying farm town for a friend's funeral and ends up looking into the deaths. It's her first book, and it opens a three-book series about that detective, Aaron Falk. Her other three books stand alone, so you can read those at any point.</p><figure><img src=\"/images/guides/jane-harper-books-dry-farm-porch.webp\" width=\"1200\" height=\"800\" loading=\"lazy\" alt=\"An old farmhouse porch looking out over dry, cracked fields, with a book and a glass of water\"/><figcaption>The Dry takes place in a farm town that has gone two years without real rain.</figcaption></figure>",
+  "introHtml": "<p>Start with The Dry. A detective goes home to a dying Australian farm town for a friend's funeral and ends up looking into how the man and his family died. It's Jane Harper's first book, and it opens a three-book series about that detective, Aaron Falk. Her mysteries are slow and tense, and most of them happen a long way from any city. Her other three books stand alone, so you can read those at any point.</p><figure><img src=\"/images/guides/jane-harper-books-dry-farm-porch.webp\" width=\"1200\" height=\"800\" loading=\"lazy\" alt=\"An old farmhouse porch looking out over dry, cracked fields, with a book and a glass of water\"/><figcaption>The Dry takes place in a farm town that has gone two years without real rain.</figcaption></figure>",
   "sections": [
     {
       "id": "section-1",
       "heading": "The Aaron Falk books, in order",
-      "html": "<ol><li>The Dry</li><li>Force of Nature</li><li>Exiles</li></ol><p>Falk works for the federal police, mostly on money crimes, so he's a quiet, careful guy and not a gun-waving hero. Each book has a new case that gets solved. What carries over is Falk himself: why he left home, who he misses and what he does about it.</p><p>You could get away with reading Force of Nature on its own. Don't do that with Exiles. Harper says it's <a href=\"https://janeharper.com.au/books/exiles\">the third and last Falk book</a>, and it's written as his goodbye.</p>"
+      "html": "<ol><li>The Dry</li><li>Force of Nature</li><li>Exiles</li></ol><p>Falk works for the federal police, mostly on money crimes, so he's a quiet, careful guy and not a gun-waving hero. Each book has a new case that gets solved. What carries over is Falk himself: why he left home, who he misses and what he does about it.</p><p>You could get away with reading Force of Nature on its own. Don't do that with Exiles. Harper says it's <a href=\"https://janeharper.com.au/books/exiles\">the third and last Falk book</a>, and it's written as his goodbye.</p><p>Don't worry if two lists give different years for the same book. Hers come out in Australia first and reach American stores later.</p>"
     },
     {
       "id": "section-2",
@@ -26,7 +26,7 @@
     {
       "id": "section-3",
       "heading": "The Lost Man",
-      "html": "<p>A rancher named Cameron is found dead of thirst in the outback, a short drive from his own truck full of water. He'd lived there all his life. <a href=\"https://janeharper.com.au/books/the-lost-man\">His two brothers try to figure out why he walked away from it</a>.</p><p>There's no detective here at all. It's about a family with a lot they won't say. This is the one to give someone who says they don't like crime novels, and it's our pick if you only want to read a single Harper book. If you want police work, stick with Falk.</p>",
+      "html": "<p>A rancher named Cameron is found dead of thirst in the outback, a short drive from his own truck full of water. He'd lived there all his life. <a href=\"https://janeharper.com.au/books/the-lost-man\">His two brothers try to figure out why he walked away from it</a>.</p><p>There's no detective here at all. It's about a family with a lot they won't say. This is the one to give someone who says they don't like crime novels. It's also the one to read if you want a single book and no series. If you want police work, stick with Falk.</p>",
       "bookTitle": "The Lost Man",
       "rank": 2
     },
@@ -57,11 +57,6 @@
       "html": "<p>Her newest book came out in the US and UK in 2026. Ro's son went missing on his 21st birthday. Five years later <a href=\"https://www.panmacmillan.com/authors/jane-harper/last-one-out/9781035033973\">she goes back to the town where it happened</a>, and there's almost nobody left, because a coal mine has bought up most of it.</p><p>It's a sad setup and the empty houses are creepy. Save it for when you already like Harper. If your own family has lost a child, choose another one.</p>",
       "bookTitle": "Last One Out",
       "rank": 6
-    },
-    {
-      "id": "section-8",
-      "heading": "Why lists show different years for the same book",
-      "html": "<p>Harper's books come out in Australia first and reach American stores months later. So one list says The Dry is from 2016 and another says 2017. Both are right. It doesn't matter for reading them. Just follow the Falk order above.</p>"
     },
     {
       "id": "section-9",

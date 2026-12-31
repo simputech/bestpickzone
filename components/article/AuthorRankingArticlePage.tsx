@@ -94,7 +94,7 @@ export default function AuthorRankingArticlePage({ article, bookProducts }: { ar
           { label: 'Home', href: '/' },
           { label: 'Books', href: '/books' },
           { label: 'Author Guides', href: '/books/authors' },
-          { label: `${article.author} Books Ranked` },
+          { label: `${article.author} Books` },
         ]} />
         <article>
           <header className="mb-8 border-b border-slate-200 pb-7">
