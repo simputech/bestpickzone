@@ -11,15 +11,9 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
     ogDescription: "We'd buy the Barista Express, unless you want a machine that packs the coffee or froths the milk for you. See which La Specialista does which and why.",
     twitterTitle: "Breville Barista Express vs De'Longhi La Specialista",
     twitterDescription: "We'd buy the Barista Express, unless you want a machine that packs the coffee or froths the milk for you. See which La Specialista does which and why.",
-    heroImage: {
-      src: '/images/coffee/espresso-machine-brewing.jpg',
-      alt: 'A generic espresso machine brewing two shots of coffee into cups.',
-      width: 1200,
-      height: 800,
-    },
     bodyHtml: `
 <p><em>Affiliate disclosure: BestPickZone earns a commission on qualifying purchases made through links on this page, at no extra cost to you.</em></p>
-<p>We'd buy the <a href="https://www.amazon.com/dp/B00CH9QWOU?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Breville Barista Express BES870XL" data-pick-name="Breville Barista Express" data-pick-label="Best if you want to learn" data-pick-note="You pack the coffee and steam the milk yourself. Fits better under a cabinet.">Breville Barista Express</a> over most of the De'Longhi La Specialista machines. It comes with everything you need, it fits under a normal cabinet and it uses a common size of parts, so it's easy to add to later. The big reason to go with De'Longhi is that you want the machine to do more of the work. In that case, get the <a href="https://www.amazon.com/s?k=De%27Longhi+La+Specialista+Opera+EC9555M&amp;tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="De'Longhi La Specialista Opera EC9555M" data-pick-name="De&#x27;Longhi La Specialista Opera" data-pick-label="Best if you hate the messy part" data-pick-note="Pull a lever and it packs the coffee for you.">La Specialista Opera</a>, which packs the coffee for you, or the <a href="https://www.amazon.com/s?k=De%27Longhi+La+Specialista+Touch+EC9455M&amp;tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="De'Longhi La Specialista Touch EC9455M" data-pick-name="De&#x27;Longhi La Specialista Touch" data-pick-label="Best for easy lattes" data-pick-note="Froths the milk by itself, with five foam settings.">La Specialista Touch</a>, which froths the milk for you.</p>
+<p>We'd buy the <a href="https://www.amazon.com/dp/B00CH9QWOU?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Breville Barista Express BES870XL" data-pick-name="Breville Barista Express" data-pick-label="Best if you want to learn" data-pick-note="You pack the coffee and steam the milk yourself. Fits better under a cabinet.">Breville Barista Express</a> over most of the De'Longhi La Specialista machines. It comes with everything you need, it fits under a normal cabinet and it uses a common size of parts, so it's easy to add to later. The big reason to go with De'Longhi is that you want the machine to do more of the work. In that case, get the <a href="https://www.amazon.com/s?k=De%27Longhi+La+Specialista+Opera+EC9555M&amp;tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="De'Longhi La Specialista Opera EC9555M" data-pick-name="De'Longhi La Specialista Opera" data-pick-label="Best if you hate the messy part" data-pick-note="Pull a lever and it packs the coffee for you.">La Specialista Opera</a>, which packs the coffee for you, or the <a href="https://www.amazon.com/s?k=De%27Longhi+La+Specialista+Touch+EC9455M&amp;tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="De'Longhi La Specialista Touch EC9455M" data-pick-name="De'Longhi La Specialista Touch" data-pick-label="Best for easy lattes" data-pick-note="Froths the milk by itself, with five foam settings.">La Specialista Touch</a>, which froths the milk for you.</p>
 <figure><img src="/images/guides/barista-express-hand-tamping.webp" width="1200" height="800" alt="A hand pressing a metal tamper down into the coffee in an espresso machine handle"/><figcaption>This step is called tamping. You do it by hand on the Breville. On the Opera, a lever does it.</figcaption></figure>
 <h2>What we'd buy today</h2>
 <p>The Barista Express, if you like the idea of learning to make espresso. In December 2026 the Opera was on sale for about $50 less. That's a fair price if you want the lever. At its regular price, the Opera costs about $100 more than the Breville, and we wouldn't pay that much extra for a lever.</p>
@@ -52,9 +46,9 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
 <p>It won't help you. If you're in a hurry or half asleep, you still have to grind, level, press, brew, steam and wipe up. Be honest with yourself. If that sounds like a chore, you'll stop using it, and the Opera or the Touch is money better spent.</p>
 <p>If even those sound like too much, get a machine that does it all with one button. Our <a href="/coffee/delonghi-rivelia-vs-magnifica-evo">Rivelia vs Magnifica Evo</a> page covers two of them.</p>
 <h2>What other reviewers say</h2>
-<p><a href="https://tomscoffeecorner.com/delonghi-la-specialista-opera-vs-breville-barista-express-impress/">Tom's Coffee Corner</a> used the Opera next to a Barista Express Impress, which is the version of the Breville with its own lever. He called it a toss-up and leaned toward the Opera. He said it was quieter, but its lever feels cheap and the drip tray is too small.</p>
+<p><a href="https://tomscoffeecorner.com/delonghi-la-specialista-opera-vs-breville-barista-express-impress/">Tom's Coffee Corner</a> compared the Opera with a Barista Express Impress, which is the version of the Breville with its own lever. He called it a toss-up and leaned toward the Opera. He said it was quieter. He also said its lever works well but feels cheap, and the drip tray is too small.</p>
 <p><a href="https://www.coffeeness.de/en/delonghi-la-specialista-opera-review/">Coffeeness</a> calls the regular Barista Express the better pick on a budget. We'd add that if you want a lever, check the price of the Impress too.</p>
-<h2>Which one should you buy?</h2>
+<h2>Which machine matches how you make coffee?</h2>
 <table><thead><tr><th>If this is you</th><th>Buy</th></tr></thead><tbody>
 <tr><td>You want to learn to make espresso</td><td>Barista Express</td></tr>
 <tr><td>You have low cabinets</td><td>Barista Express</td></tr>
@@ -195,17 +189,11 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
     ogDescription: "The JX-Pro is better for espresso and the C40 is better for pour-over, but you can't buy a JX-Pro new. See what replaced it and if a used one is worth it.",
     twitterTitle: "1Zpresso JX-Pro vs Comandante C40: Which to Buy Now",
     twitterDescription: "The JX-Pro is better for espresso and the C40 is better for pour-over, but you can't buy a JX-Pro new. See what replaced it and if a used one is worth it.",
-    heroImage: {
-      src: '/images/coffee/coffee-brewing-tools.svg',
-      alt: 'An illustrated arrangement of coffee beans, a hand grinder, and a gooseneck kettle.',
-      width: 1200,
-      height: 800,
-    },
     bodyHtml: `
 <p><em>Affiliate disclosure: BestPickZone earns a commission on qualifying purchases made through links on this page, at no extra cost to you.</em></p>
 <p>The JX-Pro is the better hand grinder for espresso, and the Comandante C40 is the better one for pour-over and French press. The catch is that 1Zpresso no longer has the JX-Pro for sale. So if you make espresso, buy the <a href="https://www.amazon.com/dp/B0CLRYHX1Z?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="1Zpresso J-Ultra" data-pick-name="1Zpresso J-Ultra" data-pick-label="Best for espresso" data-pick-note="From the maker of the JX-Pro, with smaller steps between settings.">1Zpresso J-Ultra</a>, which is the closest thing to a new JX-Pro and does the job better. If you mostly make pour-over, buy the <a href="https://www.amazon.com/dp/B09X2Z681D?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Comandante C40 MK4 Nitro Blade" data-pick-name="Comandante C40 MK4" data-pick-label="Best for pour-over" data-pick-note="Its maker gives you a starting setting for five kinds of coffee.">Comandante C40</a>.</p>
 <figure><img src="/images/guides/jx-pro-hand-coffee-grinder.webp" width="1200" height="800" alt="Two hands using a metal hand coffee grinder, one holding the body and the other turning the crank"/><figcaption>These grinders have no motor. You pour in beans for a cup or two and turn the crank.</figcaption></figure>
-<h2>What we'd buy today</h2>
+<h2>What to get now that the JX-Pro is gone</h2>
 <p>The J-Ultra. 1Zpresso charged about $200 for it in December 2026. Comandante's own store charges quite a bit more for the C40, so you'd be paying extra for a grinder that's harder to use for espresso. That only makes sense if you don't make espresso.</p>
 <p>If you already have a JX-Pro and it works, keep it. None of these is a big enough step up to pay for.</p>
 <h2>Why the JX-Pro beats the C40 for espresso</h2>
@@ -216,8 +204,8 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
 <h2>Why the C40 is still great for pour-over</h2>
 <p>Pour-over coffee is less picky. Comandante's range for it runs from click 18 all the way to 35, so there's plenty of room. French press is 25 to 35. You can start in the middle and get a decent cup the first day, and a lot of coffee recipes are written in C40 clicks.</p>
 <p>You do have to count. The C40 has no numbers. You take off the jar, turn a wheel underneath and count clicks from fully closed. The JX-Pro has a dial on top and the J-Ultra has one on the outside, which is a lot easier if you change settings often.</p>
-<h2>The J-Ultra's biggest problem</h2>
-<p>It's not the best choice for pour-over. <a href="https://coffeechronicler.com/gear/grinders/manual/best-manual-coffee-grinder/">The Coffee Chronicler</a> makes it his top hand grinder for espresso but says it's "not great" for pour-over and makes a more watery cup. He says the C40 makes good coffee both ways. He also finds the C40 slow and too wide for small hands.</p>
+<h2>Where the J-Ultra falls short</h2>
+<p>It's not the best choice for pour-over. <a href="https://coffeechronicler.com/gear/grinders/manual/best-manual-coffee-grinder/">The Coffee Chronicler</a> makes it his top hand grinder for espresso but says it's "not great" for pour-over and makes a more watery cup. He likes the coffee the C40 makes both ways, but he says espresso is harder to get right on it. He also finds the C40 slow and too wide for small hands.</p>
 <p>That matches our split. Buy for the coffee you make most mornings, not the one you make twice a month.</p>
 <h2>Should you buy a used JX-Pro?</h2>
 <p>Only if it's cheap. You can get a new <a href="https://www.amazon.com/dp/B09WH9JKY1?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="KINGrinder K6" data-pick-name="KINGrinder K6" data-pick-label="Lowest price new" data-pick-note="Bigger clicks than the J-Ultra, but still smaller than the C40.">KINGrinder K6</a> for a lot less than a J-Ultra, and it comes with a store you can return it to. If the used JX-Pro costs about the same as a new K6, get the K6. If it's well under that, go for it, but ask the seller for these first:</p>
@@ -492,17 +480,11 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
     twitterTitle: "Encore ESP vs Opus 2: Which Grinder Should You Buy?",
     twitterDescription:
       "The Encore ESP is the better buy for espresso. Get the Opus 2 if you also make drip or switch beans a lot. They cost the same, so here's how to decide.",
-    heroImage: {
-      src: '/images/coffee/coffee-brewing-tools.svg',
-      alt: 'An illustrated arrangement of coffee beans, a hand grinder, and a gooseneck kettle.',
-      width: 1200,
-      height: 800,
-    },
     bodyHtml: `
 <p><em>Affiliate disclosure: BestPickZone earns a commission on qualifying purchases made through links on this page, at no extra cost to you.</em></p>
 <p>If espresso is the main thing you make, buy the <a href="https://www.amazon.com/dp/B0BW272XCV?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Baratza Encore ESP" data-pick-name="Baratza Encore ESP" data-pick-label="Best for espresso" data-pick-note="Half of its 40 settings are just for espresso.">Baratza Encore ESP</a>. Its settings click into place and have numbers, so when you get a good cup you can write the number down and hit it again tomorrow. If you go back and forth between espresso and regular coffee, buy the <a href="https://www.amazon.com/dp/B0GSC9FK2S?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Fellow Opus 2" data-pick-name="Fellow Opus 2" data-pick-label="Best if you switch coffees" data-pick-note="You load only the beans you need, so there is nothing to empty.">Fellow Opus 2</a> instead. It's much less work when you change beans.</p>
 <figure><img src="/images/guides/encore-esp-vs-opus-2-hopper-or-single-dose.webp" width="1200" height="800" alt="One coffee grinder with a clear bin full of beans on top, next to a shorter grinder being filled from a small cup"/><figcaption>Some people fill the grinder once a week. Others add just enough beans for each cup. That habit decides this one.</figcaption></figure>
-<h2>What we'd buy today</h2>
+<h2>Same price, so which one?</h2>
 <p>The Encore ESP, for most people who own an espresso machine. The makers charged the same for both in December 2026, about $200, so neither one is a bargain next to the other. If you find one marked down $30 or more, that's a fair reason to lean its way. It's not a reason to buy the wrong kind of grinder.</p>
 <p>One exception: if somebody in the house drinks decaf, get the Opus 2 at the same price. You'll see why below.</p>
 <h2>Numbers you can repeat</h2>
@@ -520,10 +502,10 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
 <h2>Size, speed and the other small stuff</h2>
 <p>The Opus 2 is about 3 inches shorter. Under a normal 18-inch cabinet you'd have around 7 inches above it, and only about 4 above the Encore, so you'd pull the Encore forward to fill it. The Opus 2 sticks out about 2 inches farther from the wall.</p>
 <p>Speed is a tie. Either one grinds enough for an espresso in roughly 10 seconds. Both come with a cup that fits the two common espresso handle sizes, 54 mm and 58 mm. Fellow covers the Opus 2 for two years and Baratza covers the Encore ESP for one.</p>
-<h2>The Encore's biggest problem</h2>
+<h2>When you get stuck between two clicks</h2>
 <p>Sometimes the setting you want is between two clicks. At 14 the coffee runs a little fast and at 13 it's a little slow. There's no 13 and a half. The usual fix is to stay on 13 and use a bit less coffee, about half a gram. That works, but it annoys some people enough to buy a different grinder.</p>
 <p>The Opus 2 has its own mess to deal with. <a href="https://balancejournal.co/food-drink/fellow-opus-review">Balance Journal's reviewer</a>, who bought one, says to expect a ring of fine coffee on the counter after most uses.</p>
-<h2>What other reviewers say</h2>
+<h2>Do other reviewers agree?</h2>
 <p>Balance Journal picks the Encore ESP for espresso and the Opus 2 for doing a bit of everything. <a href="https://www.brewsift.com/compare/baratza-encore-esp-vs-fellow-opus">BrewSift</a> calls it a tie overall but gives the Encore a small edge on espresso. We agree with both. These two are close, and what you drink matters more than any score.</p>
 <h2>Which one is yours?</h2>
 <table><thead><tr><th>If this is you</th><th>Buy</th></tr></thead><tbody>

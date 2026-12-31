@@ -28,7 +28,7 @@ const guides: ReadonlyArray<{ href: string; title: string; text: string; stage: 
 const stages: ReadonlyArray<{ id: Stage; heading: string; text: string }> = [
   { id: 'join', heading: 'Joining a game', text: 'You need to learn the basics and bring your own card. Somebody else will have the tiles.' },
   { id: 'host', heading: 'Buying a set and hosting', text: 'Pick the set first. The size of its tiles decides which racks and table you need.' },
-  { id: 'gift', heading: 'Gifts, extras and travel', text: 'If it is a gift, ask what they already have.' },
+  { id: 'gift', heading: 'Gifts, extras and travel', text: "If it's a gift, ask what they already have." },
 ]
 
 const fit = [
@@ -56,7 +56,7 @@ export default function MahjongHubPage() { return <main className="mx-auto max-w
 
   <section className="mb-10 rounded-[2rem] border border-amber-100 bg-amber-50 p-7">
     <h2 className="text-3xl font-black text-slate-900">Make sure your gear fits together</h2>
-    <p className="mt-4 max-w-3xl leading-8 text-slate-700">Start with the width of one tile. Wider tiles need longer racks, the trays that hold each player&rsquo;s tiles. Longer racks need a bigger table and a longer bag. If you buy in that order, you won&rsquo;t have to send anything back.</p>
+    <p className="mt-4 max-w-3xl leading-8 text-slate-700">Start with the width of one tile. Wider tiles need longer racks, the trays that hold each player&rsquo;s tiles. Longer racks need a bigger table and a longer bag. Buy in that order and you&rsquo;re less likely to have to send something back.</p>
     <div className="mt-5 overflow-x-auto"><table className="w-full border-collapse text-left text-slate-800">
       <thead><tr className="border-b-2 border-amber-300">{['Your tiles', 'Racks', 'Square table'].map((head) => <th key={head} scope="col" className="p-3">{head}</th>)}</tr></thead>
       <tbody>{fit.map((row) => <tr key={row[0]} className="border-b border-amber-200 align-top">{row.map((cell, index) => index === 0 ? <th key={cell} scope="row" className="p-3">{cell}</th> : <td key={cell} className="p-3">{cell}</td>)}</tr>)}</tbody>
