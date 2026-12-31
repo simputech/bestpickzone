@@ -32,6 +32,8 @@ export function extractQuickPicks(html: string, max = 3): QuickPick[] {
   const picks: QuickPick[] = []
   const seen = new Set<string>()
   const re = /<a\s+([^>]*?)href="(https:\/\/www\.amazon\.com\/[^"]+)"([^>]*)>([\s\S]*?)<\/a>/gi
+  // When a guide names at least three picks, show those and skip passing mentions.
+  const namedOnly = new Set(html.match(/data-pick-name="[^"]+"/g) ?? []).size >= max
   let m: RegExpExecArray | null
   while ((m = re.exec(html)) && picks.length < max) {
     const attrs = m[1] + m[3]
@@ -41,7 +43,9 @@ export function extractQuickPicks(html: string, max = 3): QuickPick[] {
     const label = /data-pick-label="([^"]+)"/.exec(attrs)?.[1]
     const note = /data-pick-note="([^"]+)"/.exec(attrs)?.[1]
     const shown = /data-pick-name="([^"]+)"/.exec(attrs)?.[1]
-    let name = decode(shown ?? named ?? m[4])
+    if (namedOnly && !shown) continue
+    // "Jane Eyre Charlotte Bronte book" is a search phrase, so use the words on the page.
+    let name = decode(shown ?? (named && !/ book$/.test(named) ? named : undefined) ?? m[4])
       .replace(/^(Search Amazon for|See|Check|Shop|Buy)\s+/i, '')
       .replace(/\s+on Amazon$/i, '')
       .replace(/,\s*translated by .*$/i, '')
