@@ -33,6 +33,8 @@ export default function RelatedComparisons({
       const isComparison = link.href.includes('-vs-') ? 1 : 0
       return { link, score: shared * 3 + isComparison, index }
     })
+    // Exam prep books only belong beside other exam prep books.
+    .filter((item) => item.score >= 3 || !/\/(best-)?(ap|sat|act)-/.test(item.link.href))
     .sort((a, b) => b.score - a.score || a.index - b.index)
     .slice(0, 6)
     .map((item) => item.link)

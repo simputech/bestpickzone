@@ -4,6 +4,7 @@ import ArticleAmazonProducts from './ArticleAmazonProducts'
 import QuickPicks, { MobileBuyBar, extractQuickPicks } from './QuickPicks'
 import PrintableOfferCard, { PrintableBuyBar } from './PrintableOfferCard'
 import { getPrintableOffer } from '@/lib/printable-offers'
+import { fitSmallTables } from '@/lib/small-tables'
 import CreamiModelLookup from './CreamiModelLookup'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
 import { getBuyingGuide, guideDate } from '@/lib/buying-guides'
@@ -25,7 +26,7 @@ export default function ResearchedBuyingGuide({ slug }: { slug: string }) {
     toc.push({ id, text })
     return `<h2 id="${id}" class="scroll-mt-24">${inner}</h2>`
   })
-  const body = withIds.replace(/<table>/g, '<p class="text-sm text-gray-600 sm:hidden">Swipe or scroll the table to see all columns.</p><div role="region" aria-label="Comparison table: scroll horizontally to see all columns" tabindex="0" class="mb-8 max-w-full overflow-x-auto rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-700"><table class="min-w-[36rem]">').replace(/<\/table>/g, '</table></div>')
+  const body = fitSmallTables(withIds, g.path ?? `/${g.silo}/${g.slug}`).replace(/<table>/g, '<p class="text-sm text-gray-600 sm:hidden">Swipe or scroll the table to see all columns.</p><div role="region" aria-label="Comparison table: scroll horizontally to see all columns" tabindex="0" class="mb-8 max-w-full overflow-x-auto rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-700"><table class="min-w-[36rem]">').replace(/(?<!<!--fit-->)<\/table>/g, '</table></div>').replace(/<!--fit-->/g, '')
   const label = { mahjong: 'Mahjong', coffee: 'Coffee', wfh: 'Work From Home', books: 'Books', 'home-kitchen': 'Home & Kitchen', tech: 'Tech & Electronics' }[g.silo]
   const articlePath = g.path ?? `/${g.silo}/${g.slug}`
   const picks = g.affiliate === 'ebay' ? [] : extractQuickPicks(g.bodyHtml)
