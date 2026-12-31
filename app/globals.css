@@ -116,6 +116,22 @@
     @apply border-b border-gray-100 px-3 py-3 align-top text-gray-700;
   }
 
+  .comparison-html figure {
+    @apply my-6;
+  }
+
+  .comparison-html figure img {
+    @apply h-auto w-full rounded-xl;
+  }
+
+  .comparison-html figcaption {
+    @apply mt-2 text-sm leading-relaxed text-gray-600;
+  }
+
+  .comparison-html caption {
+    @apply px-3 py-2 text-left text-sm font-semibold text-gray-700;
+  }
+
   .comparison-html .byline {
     @apply mb-4 text-sm text-gray-600;
   }

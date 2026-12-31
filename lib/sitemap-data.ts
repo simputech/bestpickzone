@@ -1,6 +1,7 @@
 import { dealsUpdated, liveDealCategories } from '@/lib/daily-deals'
 import legacyRedirects from './legacy-redirects.json'
 import noindexPaths from './noindex-paths.json'
+import frozenPages from './sitemap-frozen.json'
 import { getSpanishSitemapEntries } from './spanish-site-data'
 import { SPANISH_SECTION_INDEXED } from './spanish-indexing'
 import { authorRankingGuides } from './author-ranking-guides'
@@ -244,7 +245,27 @@ export const booksPages: SitemapEntry[] = [
   })),
 ]
 
-export function buildSitemapXml(entries: SitemapEntry[]) {
+// Owner's decision (Dec 30, 2026): the sitemap does not change while these pages are rewritten.
+// "dates" keeps each page's sitemap date as it was; "omit" keeps out pages that were not listed.
+const frozenDates: Record<string, string | null> = frozenPages.dates
+const omitted = new Set<string>(frozenPages.omit)
+
+function freezeEntries(entries: SitemapEntry[]): SitemapEntry[] {
+  return entries.filter(entry => !omitted.has(new URL(entry.url).pathname)).map(entry => {
+    const path = new URL(entry.url).pathname
+    return path in frozenDates ? { ...entry, lastModified: frozenDates[path] ?? contentRefreshDate } : entry
+  })
+}
+
+// The index dates stay as they were too, unless a page outside the frozen list changes later.
+const frozenIndexDates: Record<string, string> = frozenPages.index
+function indexDate(entries: SitemapEntry[]) {
+  const key = entries === mainPages ? 'main' : entries === booksPages ? 'books' : entries === beautyPages ? 'beauty' : entries === coffeePages ? 'coffee' : 'wfh'
+  return entries.filter(entry => !(new URL(entry.url).pathname in frozenDates) && !omitted.has(new URL(entry.url).pathname)).reduce((latest, entry) => latestDate(latest, entry.lastModified), frozenIndexDates[key])
+}
+
+export function buildSitemapXml(allEntries: SitemapEntry[]) {
+  const entries = freezeEntries(allEntries)
   const canonicalEntries = new Map<string, SitemapEntry>()
   for (const entry of entries) {
     const url = new URL(entry.url)
@@ -269,11 +290,11 @@ export function buildSitemapXml(entries: SitemapEntry[]) {
 
 export function buildSitemapIndexXml() {
   const sitemaps = [
-    { url: `${baseUrl}/sitemap-main.xml`, lastModified: mainPages.reduce((latest, entry) => latestDate(latest, entry.lastModified), contentRefreshDate) },
-    { url: `${baseUrl}/sitemap-books.xml`, lastModified: booksPages.reduce((latest, entry) => latestDate(latest, entry.lastModified), contentRefreshDate) },
-    { url: `${baseUrl}/sitemap-beauty.xml`, lastModified: beautyPages.reduce((latest, entry) => latestDate(latest, entry.lastModified), contentRefreshDate) },
-    { url: `${baseUrl}/sitemap-coffee.xml`, lastModified: coffeePages.reduce((latest, entry) => latestDate(latest, entry.lastModified), contentRefreshDate) },
-    { url: `${baseUrl}/sitemap-wfh.xml`, lastModified: wfhPages.reduce((latest, entry) => latestDate(latest, entry.lastModified), contentRefreshDate) },
+    { url: `${baseUrl}/sitemap-main.xml`, lastModified: indexDate(mainPages) },
+    { url: `${baseUrl}/sitemap-books.xml`, lastModified: indexDate(booksPages) },
+    { url: `${baseUrl}/sitemap-beauty.xml`, lastModified: indexDate(beautyPages) },
+    { url: `${baseUrl}/sitemap-coffee.xml`, lastModified: indexDate(coffeePages) },
+    { url: `${baseUrl}/sitemap-wfh.xml`, lastModified: indexDate(wfhPages) },
     ...(SPANISH_SECTION_INDEXED ? [{ url: `${baseUrl}/sitemap-es.xml`, lastModified: getSpanishSitemapEntries().reduce((latest, entry) => latestDate(latest, entry.lastModified), contentRefreshDate) }] : []),
   ]
     .map(

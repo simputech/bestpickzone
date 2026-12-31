@@ -16,7 +16,7 @@ const guides = [
   { href: '/mahjong/best-travel-mahjong-sets', title: 'Best Travel Mahjong Sets', text: 'Compact and portable options for trips, cruises, RVs, and game nights away from home.', status: 'Live' },
   { href: '/mahjong/mahjong-set-vs-mahjong-card', title: 'Mahjong Set vs. Mahjong Card', text: 'What new American Mahjong players actually need to buy, what the annual card does, and why a set alone is not always enough.', status: 'Live' },
   { href: '/mahjong/best-mahjong-accessories', title: 'Best Mahjong Accessories for Game Night', text: 'Card holders, mats, racks, pushers, line finders, and carrying bags that solve real game-night problems.', status: 'Live' },
-  { href: '/mahjong/how-to-choose-a-mahjong-set', title: 'How to Choose a Mahjong Set', text: 'A version-first buyer’s guide to American, Chinese, Japanese Riichi, and Taiwanese tile systems before you choose a set.', status: 'Live' },
+  { href: '/mahjong/how-to-choose-a-mahjong-set', title: 'One Mahjong Set for American, Chinese and Riichi?', text: 'Tile counts for each game, and a chart of which games the set you own can play.', status: 'Live' },
   { href: '/mahjong/best-book-to-learn-mahjong', title: 'Best Book to Learn Mahjong', text: 'A version-specific reading guide for American Mahjong beginners, official rules, and wider Mahjong traditions.', status: 'Live' },
 ] as const
 

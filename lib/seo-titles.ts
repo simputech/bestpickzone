@@ -52,7 +52,7 @@ export const SEO_TITLES: Record<string, string> = {
   '/home-kitchen/best-vintage-countertop-milkshake-machines-ebay': "Vintage Milkshake Machines on eBay: What to Check",
   '/home-kitchen/instant-pot-vs-ninja-foodi': 'Instant Pot Duo vs. Foodi: Models and Recall Check',
   '/home-kitchen/kitchenaid-pasta-roller-vs-pasta-press': 'KitchenAid Pasta Roller vs. Pasta Press: Which to Buy',
-  '/home-kitchen/ninja-creami-containers-compatibility': 'Ninja CREAMi Container Compatibility by Model',
+  '/home-kitchen/ninja-creami-containers-compatibility': 'Ninja CREAMi Pint Compatibility Chart by Model Number',
   '/home-kitchen/ooni-vs-gozney-best-outdoor-pizza-oven': 'Ooni Koda 2 vs. Gozney Arc: Outdoor Pizza Ovens',
   '/home-kitchen/oxo-vs-chefn-corn-stripper': "OXO vs. Chef'n Corn Stripper: Collection or Twist?",
   '/mahjong/best-folding-tables-for-mahjong': 'Best Folding Tables for Mahjong: Size & Comfort',

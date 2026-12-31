@@ -4,6 +4,7 @@ import ArticleAmazonProducts from './ArticleAmazonProducts'
 import QuickPicks, { MobileBuyBar, extractQuickPicks } from './QuickPicks'
 import PrintableOfferCard, { PrintableBuyBar } from './PrintableOfferCard'
 import { getPrintableOffer } from '@/lib/printable-offers'
+import CreamiModelLookup from './CreamiModelLookup'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
 import { getBuyingGuide, guideDate } from '@/lib/buying-guides'
 
@@ -50,6 +51,7 @@ export default function ResearchedBuyingGuide({ slug }: { slug: string }) {
       </header>
       {printable && <PrintableOfferCard offer={printable} />}
       <div className="comparison-html mt-7 rounded-2xl border border-teal-100 bg-teal-50 p-6 text-lg" dangerouslySetInnerHTML={{ __html: intro }} />
+      {g.slug === 'ninja-creami-containers-compatibility' && <CreamiModelLookup />}
       {g.affiliate !== 'ebay' && <QuickPicks picks={picks} slug={g.slug} />}
       {toc.length >= 4 && <nav aria-label="On this page" className="my-7 rounded-2xl border border-gray-200 bg-white p-5"><p className="text-sm font-bold uppercase tracking-wider text-teal-800">On this page</p><ol className="mt-3 grid gap-2 text-sm sm:grid-cols-2">{toc.map((t) => <li key={t.id}><a href={`#${t.id}`} className="text-teal-800 underline underline-offset-2 hover:text-teal-600">{t.text}</a></li>)}</ol></nav>}
       <figure aria-label="Buying decision sequence" className="my-7 grid gap-3 sm:grid-cols-3">{g.visual.map((text, i) => <div key={text} className="rounded-2xl border border-amber-200 bg-amber-50 p-5"><span className="text-2xl font-black text-amber-700">0{i + 1}</span><p className="mt-2 font-semibold text-slate-900">{text}</p></div>)}</figure>
