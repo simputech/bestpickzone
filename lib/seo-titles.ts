@@ -37,7 +37,6 @@ export const SEO_TITLES: Record<string, string> = {
   '/books/reader-picks/best-new-books-april-2026': "Best New Books of April 2026: Releases and Editions",
   '/books/reader-picks/best-new-books-june-2026': "Best New Books of June 2026: Six Reading Choices",
   '/books/self-help/best-james-clear-books': 'Best James Clear Books: Atomic Habits & Next Reads',
-  '/books/self-help/best-personal-finance-books-young-adults': "Best Personal Finance Books for Young Adults: 5 Picks",
   '/books/self-help/best-self-help-books-2026': "Best Self-Help Books for 2026: Choose by Your Goal",
   '/es/oficina-en-casa/oficina-en-casa-en-mesa-de-cocina': "Oficina en la mesa de cocina: monta, trabaja y guarda",
   '/home-kitchen/best-coffee-makers-under-100': "Best Coffee Maker Around $100: Cuisinart vs. FlexBrew",

@@ -209,8 +209,8 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
         { href: '/amazon-offers/audible-12-month-gift-membership', title: "Giving Audible to someone who has it" },
       ] },
       { id: 'books', title: 'What to read on it', note: 'Lists to fill a new e-reader.', items: [
-        { href: '/books/best-audiobooks-on-audible', title: 'Best audiobooks on Audible' },
-        { href: '/books/best-book-club-books', title: 'Best book club books' },
+        { href: '/books/best-audiobooks-on-audible', title: "Audiobooks better heard than read" },
+        { href: '/books/best-book-club-books', title: "Best book club books" },
         { href: '/books/best-books-of-all-time', title: 'Best books of all time' },
       ] },
     ],
