@@ -11,35 +11,35 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/coffee/best-espresso-grinders-gaggia-classic-pro",
-          "title": "Best Espresso Grinders for the Gaggia Classic Pro: Dialing In Without the Guesswork"
+          "title": "Best grinders for the Gaggia Classic Pro"
         },
         {
           "href": "/coffee/best-bottomless-portafilters-gaggia-classic-pro",
-          "title": "Best Bottomless Portafilters for the Gaggia Classic Pro: Fit, Baskets, and What to Buy"
+          "title": "Bottomless handles by Gaggia year"
         },
         {
           "href": "/coffee/best-espresso-grinders-for-breville-bambino",
-          "title": "Best Espresso Grinders for the Breville Bambino and Bambino Plus"
+          "title": "Best grinders for the Breville Bambino"
         },
         {
           "href": "/coffee/best-low-profile-espresso-scales",
-          "title": "Best Low-Profile Espresso Scales for Small Drip Trays"
+          "title": "Low-profile espresso scales and cup fit chart"
         },
         {
           "href": "/coffee/best-coffee-makers-for-low-cabinets",
-          "title": "Best Coffee Makers for Low Kitchen Cabinets"
+          "title": "Coffee makers for low cabinets"
         },
         {
           "href": "/coffee/complete-small-kitchen-home-coffee-bar-setup",
-          "title": "Complete Small-Kitchen Home Coffee Bar Setup"
+          "title": "Small espresso station layouts to scale"
         },
         {
           "href": "/coffee/what-to-buy-with-your-breville-bambino-plus",
-          "title": "What to Buy With Your Breville Bambino Plus"
+          "title": "Bambino Plus accessories: box vs kit"
         },
         {
           "href": "/coffee/best-gaggia-classic-pro-upgrades",
-          "title": "Best Gaggia Classic Pro Upgrades"
+          "title": "Gaggia Classic upgrades by model year"
         }
       ]
     },
@@ -58,11 +58,11 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/coffee/breville-barista-express-vs-delonghi-la-specialista",
-          "title": "Breville Barista Express vs De'Longhi La Specialista"
+          "title": "Barista Express vs La Specialista models"
         },
         {
           "href": "/coffee/baratza-encore-esp-vs-fellow-opus-2",
-          "title": "Baratza Encore ESP vs Fellow Opus 2"
+          "title": "Encore ESP vs Opus 2"
         }
       ]
     },
@@ -73,11 +73,11 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/coffee/best-burr-grinders-french-press-cold-brew",
-          "title": "Best Electric Burr Grinders for French Press and Cold Brew"
+          "title": "Grinders for cold brew by batch size"
         },
         {
           "href": "/coffee/1zpresso-jx-pro-vs-comandante-c40",
-          "title": "1Zpresso JX-Pro vs Comandante C40"
+          "title": "JX-Pro replacements and the C40"
         },
         {
           "href": "/coffee/timemore-chestnut-c3-vs-kingrinder-k6",
@@ -129,15 +129,15 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/wfh/best-usb-c-docks-for-two-monitors",
-          "title": "Best USB-C Docks for Two External Monitors: Check Your Laptop Before Buying"
+          "title": "USB-C docks for two monitors"
         },
         {
           "href": "/wfh/best-video-call-lighting-for-glasses",
-          "title": "Best Video-Call Lighting for People Who Wear Glasses"
+          "title": "Where to put a light so glasses don't glare"
         },
         {
           "href": "/wfh/standing-desk-setup-for-dual-monitor-ultrawide-workflow",
-          "title": "Standing Desk Setup for a Dual-Monitor Ultrawide Workflow"
+          "title": "Standing desk cable length and weight"
         },
         {
           "href": "/wfh/ergotron-lx-vs-amazon-basics-monitor-arm",
@@ -145,7 +145,7 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/wfh/best-portable-monitors-under-100-ebay",
-          "title": "Best Portable Monitors Under $100 on eBay"
+          "title": "Used Lenovo M14, M14d and M14t monitors"
         }
       ]
     },
@@ -156,7 +156,7 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/wfh/best-ergonomic-chairs-for-sciatica-and-lower-back-pain",
-          "title": "Best Ergonomic Chairs for Sciatica & Lower Back Pain"
+          "title": "Office chair seat depth chart"
         },
         {
           "href": "/wfh/herman-miller-aeron-vs-steelcase-gesture",
@@ -220,7 +220,7 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/home-kitchen/is-ge-opal-2-0-nugget-ice-maker-worth-it",
-          "title": "Is the GE Opal 2.0 Nugget Ice Maker Worth It? (2026)"
+          "title": "Is the GE Opal worth it?"
         },
         {
           "href": "/home-kitchen/best-air-fryers",
@@ -247,11 +247,11 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/home-kitchen/kitchenaid-pasta-roller-vs-pasta-press",
-          "title": "KitchenAid Pasta Roller vs. Pasta Press: Which Attachment Should You Buy?"
+          "title": "KitchenAid pasta roller vs. press"
         },
         {
           "href": "/home-kitchen/best-pizza-peels-ooni-koda-12",
-          "title": "Best Pizza Peels for the Ooni Koda 12: Launching vs. Turning"
+          "title": "Pizza peels for the Ooni Koda 12"
         },
         {
           "href": "/home-kitchen/ninja-creami-containers-compatibility",
@@ -259,11 +259,11 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/home-kitchen/best-kitchenaid-attachments-worth-buying",
-          "title": "Best KitchenAid Attachments Worth Buying (2026)"
+          "title": "KitchenAid attachment fit chart"
         },
         {
           "href": "/home-kitchen/best-air-fryer-accessories",
-          "title": "Best Air Fryer Accessories (2026)"
+          "title": "Air fryer pan size chart"
         },
         {
           "href": "/home-kitchen/oxo-vs-chefn-corn-stripper",
@@ -282,7 +282,7 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/home-kitchen/best-products-for-your-dorm-room",
-          "title": "Best Products for Your Dorm Room (2026)"
+          "title": "Dorm room size chart"
         },
         {
           "href": "/home-kitchen/best-dorm-room-essentials",
@@ -290,7 +290,7 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/home-kitchen/best-tech-for-college-students",
-          "title": "Best Tech for College Students (2026)"
+          "title": "Dorm chargers, surge protectors and printers"
         },
         {
           "href": "/home-kitchen/best-back-to-school-gadgets",
@@ -309,15 +309,15 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/home-kitchen/ooni-vs-gozney-best-outdoor-pizza-oven",
-          "title": "Ooni vs Gozney: Best Outdoor Pizza Oven for Your Setup (2026)"
+          "title": "Ooni Koda 2 vs. Gozney Arc"
         },
         {
           "href": "/home-kitchen/best-picnic-essentials",
-          "title": "Best Picnic Essentials (2026)"
+          "title": "Picnic cooler size and ice chart"
         },
         {
           "href": "/home-kitchen/best-products-for-your-backyard",
-          "title": "Best Products for Your Backyard (2026)"
+          "title": "Deck box and cushion size chart"
         }
       ]
     },
@@ -402,19 +402,19 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/home-kitchen/best-fall-clothes-for-couples",
-          "title": "Best Fall Clothes for Couples (2026)"
+          "title": "Fall photo color chart for couples"
         },
         {
           "href": "/home-kitchen/best-halloween-candy-deals-on-amazon",
-          "title": "Best Halloween Candy Deals on Amazon (2026)"
+          "title": "Halloween candy amount chart"
         },
         {
           "href": "/home-kitchen/best-car-cleaning-products",
-          "title": "Best Car Cleaning Products (2026)"
+          "title": "Car surface cleaning chart"
         },
         {
           "href": "/home-kitchen/best-pet-travel-products",
-          "title": "Best Pet Travel Products (2026)"
+          "title": "Soft carrier size chart by airline"
         },
         {
           "href": "/home-kitchen/best-solar-powered-attic-fans",
@@ -426,7 +426,7 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/home-kitchen/best-robot-vacuums",
-          "title": "Best Robot Vacuums in 2026"
+          "title": "Is an older Roomba safe to buy?"
         }
       ]
     }

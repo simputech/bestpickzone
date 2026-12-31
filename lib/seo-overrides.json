@@ -23,26 +23,30 @@
     "description": "Compare self-help books for relationships, work, money and habits, with accurate publication dates and clear limits on effectiveness claims."
   },
   "/coffee/best-bottomless-portafilters-gaggia-classic-pro": {
-    "title": "Best Bottomless Portafilters for the Gaggia Classic Pro"
+    "title": "Gaggia Classic Bottomless Portafilter: Fit Chart by Year",
+    "description": "Which bottomless portafilter fits your Gaggia Classic, Pro, Evo or E24? Five handles by the models each seller names, with basket size, ears and prices."
   },
   "/coffee/best-espresso-grinders-gaggia-classic-pro": {
-    "title": "Best Espresso Grinders for the Gaggia Classic Pro"
+    "title": "Best Gaggia Classic Pro Grinders: Step Size and Total Cost",
+    "description": "Turin DF54, Encore ESP, J-Ultra, K6 and Specialità compared for the Gaggia Classic Pro: step size in microns, prices and the total with the machine."
   },
   "/home-kitchen/kitchenaid-pasta-roller-vs-pasta-press": {
-    "title": "KitchenAid Pasta Roller vs. Pasta Press: Which to Buy",
-    "description": "KitchenAid pasta roller or pasta press? The roller makes sheets, ravioli and noodles. The press makes rigatoni, macaroni and fusilli. See which fits you."
+    "title": "KitchenAid Pasta Roller vs. Press: 15-Shape Chart",
+    "description": "Find 15 pasta shapes in one chart, with the KitchenAid roller setting or press speed for each, plus the egg dough recipe and how to clean both tools."
   },
   "/home-kitchen/oxo-vs-chefn-corn-stripper": {
     "title": "OXO vs. Chef'n Corn Stripper"
   },
   "/mahjong/best-folding-tables-for-mahjong": {
-    "title": "Best Folding Tables for Mahjong"
+    "title": "Mahjong Table Size: 34 vs 36 vs 38.5 Inch, to Scale",
+    "description": "See four racks, walls and cards drawn to scale on 34, 36 and 38.5 inch tables, with the inches left for discards and a folding table to buy in each size."
   },
   "/wfh/autonomous-ergochair-pro-vs-hinomi-h1-pro": {
     "title": "Autonomous ErgoChair Pro vs. Hinomi H1 Pro"
   },
   "/wfh/best-usb-c-docks-for-two-monitors": {
-    "title": "Best USB-C Docks for Two External Monitors"
+    "title": "USB-C Docks for Two Monitors: MacBook and PC Chart",
+    "description": "Find your MacBook chip or Windows port and see whether one dock can run two monitors, which of three docks to buy, and the cables you need to add to it."
   },
   "/wfh/elgato-stream-deck-mk2-vs-logitech-mx-creative-console": {
     "title": "Elgato Stream Deck MK.2 vs. Logitech MX Creative Console",
@@ -67,16 +71,16 @@
     "title": "Ninja CREAMi Pint Compatibility Chart by Model Number"
   },
   "/home-kitchen/best-products-for-your-backyard": {
-    "title": "Backyard Products: Useful Upgrades and Fit Checks",
-    "description": "Plan useful backyard purchases around storage fit, seating, shade, lighting and carrying needs. Compare documented products without universal weather or safety claims."
+    "title": "Deck Box Size Chart: How Many Cushions Fit?",
+    "description": "How many patio cushions fit in six Keter and Suncast deck boxes, worked out from inside measurements, plus folded lounge cushions and a whole sofa set."
   },
   "/home-kitchen/best-solar-powered-attic-fans": {
     "title": "Solar Attic Fans: Suitability and Model Comparison",
     "description": "Understand when a solar attic fan may be unsuitable, then compare exact iLiving and Natural Light models, intake needs, controls and installed costs."
   },
   "/home-kitchen/best-tech-for-college-students": {
-    "title": "College Tech: Course Fit, Backups and Compatibility",
-    "description": "Prioritize college technology by required software, exact device and accessory compatibility, backups, charging and campus rules. Avoid buying unnecessary extras."
+    "title": "Dorm Tech: Surge Protectors, Chargers, Printer or Not",
+    "description": "The small tech a dorm room needs: which surge protectors meet the rules, how charger watts split, when ethernet helps and what a printer costs a page."
   },
   "/home-kitchen/best-study-desk-essentials": {
     "title": "Study Desk Essentials: Lighting, Layout and Fit",
@@ -87,36 +91,36 @@
     "description": "Compare timers, reusable notebooks, pens and headphones by practical study needs. Start with free alternatives and avoid unsupported learning or health promises."
   },
   "/home-kitchen/best-picnic-essentials": {
-    "title": "Picnic Essentials: Cold Storage, Seating and Packing",
-    "description": "Build a practical picnic kit around the menu, temperature control, carry weight and cleanup. Compare exact cooler, container and tumbler options with clear limitations."
+    "title": "Picnic Cooler Size and Ice Chart for 2 to 12 People",
+    "description": "How many quarts of cooler and pounds of ice keep a picnic at 40 degrees, for 2 to 12 people, with a lighter plan for short lunches and a packing order."
   },
   "/home-kitchen/best-pet-travel-products": {
-    "title": "Pet Travel Products: Restraint, Carrier Fit and Care",
-    "description": "Choose pet travel gear by documented restraint testing, exact airline and pet fit, water, cleanup and mobility needs. Understand what each product does and cannot promise."
+    "title": "Sherpa Carrier Size Chart by Airline: What Fits",
+    "description": "See which Sherpa Original Deluxe size meets the under-seat limit on Delta, American, Alaska and JetBlue, plus pet weights, fees and what to ask first."
   },
   "/home-kitchen/ooni-vs-gozney-best-outdoor-pizza-oven": {
-    "title": "Ooni Koda 2 vs. Gozney Arc: Outdoor Pizza Ovens",
-    "description": "Compare the 14-inch Ooni Koda 2 and Gozney Arc by package contents, placement, accessories and cooking workflow. Check exact models and outdoor restrictions."
+    "title": "Ooni Koda 2 vs. Gozney Arc: Full Setup Cost Compared",
+    "description": "The Koda 2 costs about $718 with tools and the Gozney Arc about $1,010. Compare the full kits, stones, weight and how much clear space each one needs."
   },
   "/home-kitchen/is-ge-opal-2-0-nugget-ice-maker-worth-it": {
-    "title": "GE Opal 2.0: Space, Maintenance and Model Checks",
-    "description": "Assess the Opal XPIO13SCSS by actual ice needs, discontinued-model status, counter space, cleaning and ownership costs. No unverified performance promises."
+    "title": "Is the GE Opal Ice Maker Worth It? Break-Even Table",
+    "description": "A GE Opal pays off at about two 10-pound bags of nugget ice a week. See payback months for four models, cost per pound and the real cleaning calendar."
   },
   "/home-kitchen/best-kitchenaid-attachments-worth-buying": {
-    "title": "KitchenAid Attachments: Match the Tool to the Task",
-    "description": "Compare pasta rollers, presses, grinders and model-specific mixer accessories by actual cooking needs, compatibility, cleanup and storage."
+    "title": "KitchenAid Attachment Fit Chart by Mixer Model",
+    "description": "Match your KitchenAid model number to the right beater, ice cream bowl and hub tools, then see which attachments are worth buying for how you cook."
   },
   "/home-kitchen/best-kids-fort-for-girls-2026": {
     "title": "besrey Kids Play Tent: Fit, Setup and Limitations",
     "description": "Assess the besrey play tent by exact listing identity, room fit, age guidance, setup and cleaning. See the dimension and warranty questions to resolve before buying."
   },
   "/home-kitchen/best-halloween-candy-deals-on-amazon": {
-    "title": "Amazon Halloween Candy Deals: Count, Cost and Labels",
-    "description": "Find a useful Halloween candy deal by comparing handout count, total cost, delivery and exact allergen labels. Includes verified manufacturer details and honest search links."
+    "title": "How Much Halloween Candy to Buy: Bags per Child Chart",
+    "description": "How many pieces and bags of Halloween candy to buy for 20 to 150 children, how to guess your crowd, and how to turn ounces on the label into pieces."
   },
   "/home-kitchen/best-products-for-your-dorm-room": {
-    "title": "Dorm Room Upgrades: What to Buy After Move-In",
-    "description": "Decide which optional dorm upgrades earn their space: a permitted topper, clip fan, storage or shared appliance. Check model fit, comfort limits and campus rules."
+    "title": "Dorm Room Sizes: Twin XL Bed, Risers and Fridge Limits",
+    "description": "Real dorm measurements: twin XL mattress size, space under the bed at both heights, topper and guardrail sums, bed riser rules and mini fridge limits."
   },
   "/home-kitchen/best-dorm-room-essentials": {
     "title": "Dorm Room Essentials: What to Pack Before Move-In",
@@ -127,39 +131,40 @@
     "description": "Choose dorm storage by housing rules, actual clearances and retrieval space. Compare documented boxes and hooks without universal fit or damage-free guarantees."
   },
   "/home-kitchen/best-car-cleaning-products": {
-    "title": "Car Cleaning Products: Match the Kit to the Surface",
-    "description": "Compare a handheld vacuum, interior cleaner and glass cleaner by model, surface compatibility and maintenance. Build a useful kit without universal safety claims."
+    "title": "Car Interior Cleaner Chart: Leather, Screen, Alcantara",
+    "description": "Which cleaner is safe on leather, cloth, Alcantara, touchscreens, glass and seat belts, from carmaker and maker care pages, plus a soap mix to measure."
   },
   "/home-kitchen/best-back-to-school-gadgets": {
     "title": "Back-to-School Gadgets: Course and Connection Fit",
     "description": "Prioritize required calculators, laptop fit and presentation connections. Compare useful school gadgets without universal exam or compatibility claims."
   },
   "/home-kitchen/best-air-fryer-accessories": {
-    "title": "Air Fryer Accessories: Useful Tools and Fit Checks",
-    "description": "Choose a food thermometer, suitable tongs or an approved baking insert. Check liner restrictions, airflow, cleaning and compatibility before buying."
+    "title": "What Size Pan Fits My Air Fryer? Chart for 10 Baskets",
+    "description": "See the basket size of 10 Cosori and Instant air fryers, the widest pan rim each one takes, how Ninja parts match up, and how much batter to use."
   },
   "/home-kitchen/best-fall-clothes-for-couples": {
-    "title": "Fall Clothes for Couples: Outfits, Fit and Care"
+    "title": "Fall Couple Photo Outfits: 6 Color Pairs That Work",
+    "description": "Six fall outfit pairs for couples, a chart of which colors stand apart in photos, and what to wear in front of gold leaves, evergreens, dry grass or brick."
   },
   "/mahjong/best-american-mahjong-sets-on-amazon": {
-    "title": "American Mahjong Sets: Linda Li and YMI Compared",
-    "description": "Compare identifiable American Mahjong sets by included tiles, racks, pushers, case weight and annual-card requirements. Amazon links open searches."
+    "title": "American Mahjong Sets: What Must Be in the Box, by Price",
+    "description": "What a complete American mahjong set must include, where 166 tiles comes from, and seven real sets from $59 to $395 with the missing parts marked."
   },
   "/mahjong/best-book-to-learn-mahjong": {
-    "title": "Mahjong Books: Match the Guide to Your Rules",
-    "description": "Compare American Mahjong and multivariant learning books using publisher details. Check edition, rules and the separate annual card before buying."
+    "title": "Best Mahjong Books for American, Hong Kong and Riichi",
+    "description": "Seven mahjong books sorted by the game they teach, with pages, year and list price, plus when a class, the yearly card or a free book is enough."
   },
   "/mahjong/best-mahjong-accessories": {
-    "title": "Mahjong Accessories: Rack Fit, Cards and Useful Extras",
-    "description": "Choose Mahjong accessories by tile fit, table space and actual needs. Includes a disclosed Lsaec affiliate placement with unverified channel dimensions."
+    "title": "Mahjong Accessories: Buy First, Skip, or Already Included",
+    "description": "Which mahjong accessories a new American player needs first, which three sets already include them, and the one measurement to take before buying each."
   },
   "/mahjong/best-mahjong-sets-for-beginners": {
-    "title": "Beginner Mahjong Sets: Rules, Contents and First Setup",
-    "description": "Pick a beginner Mahjong set by the rules you play, tiles you can read, and whether racks and pushers come included, with the Linda Li and YMI kits compared."
+    "title": "Best Mahjong Set for Beginners: Full Cost Compared",
+    "description": "Our first American mahjong set pick, six sets compared by tile size, racks, pushers and weight, and what each one costs once the missing parts are added."
   },
   "/mahjong/best-travel-mahjong-sets": {
-    "title": "Travel Mahjong Sets: Size, Weight and Readability",
-    "description": "Compare YMI Inkstone and Classic Mini travel Mahjong sets using manufacturer dimensions, weights and contents, with practical readability and packing checks."
+    "title": "Travel Mahjong Sets: Weight, Tile Size and Table Space",
+    "description": "American travel mahjong sets from 2.13 to 9.9 pounds, with tile sizes, stock, airline bag fit and a drawing of the table space each kind of game needs."
   },
   "/tech/airpods-pro-vs-sony-wf-1000xm5": {
     "title": "AirPods Pro 2 vs. Sony WF-1000XM5: Devices, Fit and Battery Compared",
@@ -170,28 +175,28 @@
     "description": "Shopping with a $300 ceiling? Compare the LG 27GP850-B, Dell S2722DGM and ASUS VG249Q3A by resolution, ports and stand fit, then check the current price before you buy."
   },
   "/tech/best-laptops-for-college-students": {
-    "title": "Best Laptops for College: Course Fit and Exact Model Checks",
-    "description": "Compare established MacBook Air, Flex 5i, XPS 13 and Spin 714 options by course software, exact configuration, upgrade limits, support and total cost."
+    "title": "College Laptop by Major: Mac, Windows or Chromebook",
+    "description": "See which laptop runs SolidWorks, Revit, ArcGIS, Power BI, MATLAB and exam software, then find your major: Mac, Intel or AMD Windows, Snapdragon or Chrome."
   },
   "/tech/best-mechanical-keyboards": {
-    "title": "Best Mechanical Keyboards: Layout, Switch and Connection Choices",
-    "description": "Compare Keychron Q5 Max, Razer V4 75% and exact K552 variants, plus the non-mechanical MX Keys S alternative. Check packages, software and desk fit."
+    "title": "Quiet Mechanical Keyboard for an Office or Dorm: Chart",
+    "description": "Choose a mechanical keyboard for a shared office or dorm. Switch types with force figures, four layouts drawn to scale in inches, and what to swap first."
   },
   "/tech/best-wireless-earbuds": {
     "title": "Best Wireless Earbuds for 2026: AirPods, Sony, Bose and More",
     "description": "AirPods Pro 3 for iPhone, Sony WF-1000XM6 for Android, Soundcore Liberty 5 for value: 2026 earbuds compared by price, battery, multipoint and water rating."
   },
   "/wfh/best-ergonomic-chairs-for-sciatica-and-lower-back-pain": {
-    "title": "Office Chairs for Back Pain: Fit, Adjustments and Limits",
-    "description": "Compare five office chairs by documented adjustments, exact configuration and practical fit. Understand the limits of chair claims about sciatica and back pain."
+    "title": "Office Chair Seat Depth and Height Chart by Leg Length",
+    "description": "Measure hip to knee, take off 2 inches, and see which office chairs reach it. Seat depth, seat height and weight limits for Embody, Aeron, HON and Branch."
   },
   "/wfh/best-products-for-your-home-office": {
     "title": "Best Home Office Products: Buy for the Task and Space",
     "description": "Prioritize fifteen home-office categories by actual work, device compatibility and furniture fit. Compare documented examples and skip unnecessary purchases."
   },
   "/wfh/standing-desk-setup-for-dual-monitor-ultrawide-workflow": {
-    "title": "Standing Desk Setup for Dual Monitors or an Ultrawide",
-    "description": "Plan a standing desk around exact monitor loads, arm geometry, tabletop limits and moving cables. Compare E7 and HX specifications without universal fit claims."
+    "title": "Standing Desk Cable Length and Weight for Two Monitors",
+    "description": "Work out how long each cable must be for a sit-stand desk, what two 27-inch screens or a 49-inch ultrawide weigh with the top, and which arm holds them."
   },
   "/wfh/ultimate-kitchen-table-home-office-setup": {
     "title": "Kitchen Table Home Office: A Practical Setup and Packing Plan",
@@ -882,12 +887,12 @@
     "description": "Tile counts for American, Chinese, Taiwanese and riichi mahjong, and a chart showing which games the set you own can play and which tiles to add or remove."
   },
   "/mahjong/mahjong-set-vs-mahjong-card": {
-    "title": "Mahjong Set vs. Mahjong Card: What You Need",
-    "description": "A clear American Mahjong beginner guide to the difference between a Mahjong set and the annual NMJL card—what each does, what to buy first, and what to skip."
+    "title": "Mahjong Card vs Set: Do You Need the 2026 or 2027 Card?",
+    "description": "The 2026 mahjong card stays official until April 1, 2027. See which year to buy for your first game, when 2027 cards arrive and what a set includes."
   },
   "/wfh/best-portable-monitors-under-100-ebay": {
-    "title": "Portable Monitors Under $100 on eBay: Compatibility First",
-    "description": "Portable monitor under $100 on eBay: check USB-C video first, compare the ThinkVision M14 and ZenScreen MB16ACV, then count shipping and cables."
+    "title": "Lenovo M14 vs M14d vs M14t: Used Portable Monitors",
+    "description": "Tell the Lenovo ThinkVision M14, M14d, M14t and M14t Gen 2 apart by part number, check your USB-C port, and work out what to offer on eBay under $100."
   },
   "/wfh/best-used-herman-miller-aeron-chairs-ebay": {
     "title": "Used Aeron Chairs on eBay: Size, Condition and Warranty",
@@ -918,5 +923,77 @@
   "/books/books-like-the-seven-husbands-of-evelyn-hugo": {
     "title": "Books Like The Seven Husbands of Evelyn Hugo: 5 Picks",
     "description": "Five books like The Seven Husbands of Evelyn Hugo: Daisy Jones & The Six, Malibu Rising, Carrie Soto Is Back, Beautiful Ruins and Opal & Nev."
+  },
+  "/coffee/baratza-encore-esp-vs-fellow-opus-2": {
+    "title": "Encore ESP vs Opus 2: Settings Chart, Price and Daily Use",
+    "description": "Encore ESP or Opus 2? Both cost $199.95. Compare starting settings for six brews, a decaf swap step by step, height under cabinets and grinding time."
+  },
+  "/coffee/1zpresso-jx-pro-vs-comandante-c40": {
+    "title": "1Zpresso JX-Pro Replacement: J-Ultra, K6 or C40 Compared",
+    "description": "The 1Zpresso JX-Pro is off sale. See what replaces it, when a used one is worth buying, and how to turn your old settings into J-Ultra or K6 clicks today."
+  },
+  "/coffee/best-burr-grinders-french-press-cold-brew": {
+    "title": "Best Grinder for Cold Brew: Loads and Minutes by Batch",
+    "description": "How much coffee your jar needs, how many loads each grinder takes and how long it runs. Charts from a 32 oz jar to a gallon, for cold brew or French press."
+  },
+  "/coffee/best-coffee-makers-for-low-cabinets": {
+    "title": "Coffee Makers for Low Cabinets: Lid-Open Height Chart",
+    "description": "Eleven coffee makers by height, closed and with the lid open, and the inches left under an 18, 16 or 15 inch cabinet. See which ones fill from the front."
+  },
+  "/coffee/best-espresso-grinders-for-breville-bambino": {
+    "title": "Best Grinder for Breville Bambino: 54 mm Fit and Full Cost",
+    "description": "Five grinders for the Breville Bambino by budget, how each fills the 54 mm handle, the full cost with the machine, and the basket that doesn't need one."
+  },
+  "/coffee/best-gaggia-classic-pro-upgrades": {
+    "title": "Gaggia Classic Pro Upgrades by Year: Skip List for the E24",
+    "description": "Find your Gaggia Classic by year, see which upgrades it already has, then follow an eight-step order. The US E24 needs no 9 bar spring or new steam wand."
+  },
+  "/coffee/best-low-profile-espresso-scales": {
+    "title": "Low-Profile Espresso Scales: 10 Heights and Cup Fit Chart",
+    "description": "Ten espresso scales sorted by height from 13 to 22 mm, with the tallest cup each one allows and the measured spout gap on Bambino, Barista and Gaggia."
+  },
+  "/coffee/breville-barista-express-vs-delonghi-la-specialista": {
+    "title": "Barista Express vs La Specialista: Opera, Touch, Arte Evo",
+    "description": "Barista Express against La Specialista Opera, Touch, Arte Evo and Maestro: grind settings, hand or lever tamping, milk, cabinet height and December prices."
+  },
+  "/coffee/complete-small-kitchen-home-coffee-bar-setup": {
+    "title": "Small Espresso Station: 18, 24 and 30 Inch Counter Layouts",
+    "description": "Three espresso station layouts drawn to scale for 18, 24 and 30 inch counters, with machine and grinder sizes, width sums and the room left under cabinets."
+  },
+  "/coffee/what-to-buy-with-your-breville-bambino-plus": {
+    "title": "Breville Bambino Plus Accessories: Box vs 54 mm Kit Table",
+    "description": "See what the Bambino Plus box already includes, which 54 mm kit pieces are duplicates, and the four add-ons worth buying in order, with December prices."
+  },
+  "/mahjong/best-mahjong-racks-pushers-oversized-tiles": {
+    "title": "Mahjong Rack Size Chart: 18 or 20 Inch by Tile Width",
+    "description": "Multiply tile width by 19 to size a mahjong rack. See the chart for tiles from 0.5 to 1.18 inches, plus the 18 and 20 inch rack sets that fit them."
+  },
+  "/mahjong/best-mahjong-mats-for-small-tables": {
+    "title": "Mahjong Mat Size Chart: Card Tables and Round Tables",
+    "description": "Check five mahjong mat sizes against 34, 36 and 38.5 inch square tables and 42 to 48 inch rounds, see where corners hang over, and if four racks still fit."
+  },
+  "/mahjong/best-carrying-bags-for-american-mahjong-sets": {
+    "title": "Mahjong Bags by Rack Length: 18 and 20 Inch Fit Chart",
+    "description": "Compare seven mahjong bags by longest rack, 18 or 20 inches, with their outside size, tile space and price, plus three ways to carry the mat."
+  },
+  "/mahjong": {
+    "title": "American Mahjong for Beginners: What to Buy and What Fits",
+    "description": "Go from no tiles to a first American mahjong night: which style, card and set, plus a chart of the racks, table, mat and bag that fit your tile size."
+  },
+  "/wfh/best-webcams-for-working-from-home": {
+    "title": "Webcam Field of View Chart: 65, 78 and 90 Degrees",
+    "description": "See how many inches of your room a 65, 78, 84, 90 or 95 degree webcam shows at your seat and on the wall behind you, then pick a webcam for the room."
+  },
+  "/wfh/best-video-call-lighting-for-glasses": {
+    "title": "Glasses Glare on Video Calls: Where to Put the Light",
+    "description": "Stop glasses glare on Zoom: put the lamp 24 inches to the side and 14 inches above your eyes. Angles worked out, free fixes first, then three lights."
+  },
+  "/home-kitchen/best-pizza-peels-ooni-koda-12": {
+    "title": "What Size Peel Fits the Ooni Koda 12? 12-Inch Chart",
+    "description": "The Ooni Koda 12 opening is 13 inches wide, so buy a 12-inch peel. See eight peels from other brands with blade size, length and a yes or no for fit."
+  },
+  "/home-kitchen/best-robot-vacuums": {
+    "title": "Is an Older Roomba Still Safe to Buy? App, Parts and Cost",
+    "description": "iRobot has a new owner. See what that means for a used Roomba j7+: its app, warranty and yearly parts cost, plus when a Roborock is the better buy."
   }
 }

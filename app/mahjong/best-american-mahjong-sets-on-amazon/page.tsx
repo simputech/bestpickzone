@@ -1,72 +1,53 @@
+import fs from 'node:fs'
+import path from 'node:path'
 import ArticleAmazonProducts from '@/components/article/ArticleAmazonProducts'
+import QuickPicks, { MobileBuyBar, extractQuickPicks } from '@/components/article/QuickPicks'
 import { withSeo } from '@/lib/seo-metadata'
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import Breadcrumb from '@/components/ui/Breadcrumb'
 import BreadcrumbJsonLd from '@/components/seo/BreadcrumbJsonLd'
 import ItemListJsonLd from '@/components/seo/ItemListJsonLd'
 import { withArticleMetadataDefaults } from '@/lib/article-metadata'
-import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
+import { labelAmazonSearchLinks } from '@/lib/amazon-link-labels'
 
-const url = 'https://bestpickzone.com/mahjong/best-american-mahjong-sets-on-amazon'
+const slug = 'best-american-mahjong-sets-on-amazon'
+const route = `/mahjong/${slug}`
+const url = `https://bestpickzone.com${route}`
 const published = '2026-09-19T00:00:00Z'
-const modified = '2026-10-28T00:00:00Z'
-const tag = 'bpzmaq-20'
-const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
-const description = "Compare identifiable American Mahjong sets by included tiles, racks, pushers, case weight and annual-card requirements. Amazon links open searches."
+const updated = '2026-12-31T00:00:00Z'
+const title = "American Mahjong Sets: How to Read a Listing at Each Price"
+const description = "What a complete American mahjong set must include, where 166 tiles comes from, and seven real sets from $59 to $395 with the missing parts marked."
+const crumb = "Read an American Set Listing"
+const picks = ["Linda Li Blue Paisley MJPAIS-BLUE", "Yellow Mountain Imports The Classic US-AM001-G", "Yellow Mountain Imports Harbor Snow FX-AM018-A"]
 
-export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: 'Best American Mahjong Sets on Amazon (2026)', description, alternates: { canonical: url }, openGraph: { title: 'Best American Mahjong Sets on Amazon (2026)', description, url, type: 'article' }, twitter: { card: 'summary_large_image', title: 'Best American Mahjong Sets on Amazon', description } }, { category: 'mahjong', publishedTime: published, modifiedTime: modified, section: 'Mahjong', url, tags: ['American Mahjong sets', 'Mahjong sets Amazon', 'Mahjong accessories'] }), "/mahjong/best-american-mahjong-sets-on-amazon")
+export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "American Mahjong Sets: What Must Be in the Box, by Price", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["American mahjong set", "what comes in a mahjong set", "166 tiles", "mahjong racks and pushers"] }), route)
 
-const picks = [
-  {
-    "badge": "For rotating hosts",
-    "title": "Linda Li Blue Paisley MJPAIS-BLUE",
-    "query": "Linda Li MJPAIS-BLUE American Mahjong Blue Paisley 166 rack pushers",
-    "bestFor": "A group carrying its equipment between homes",
-    "copy": "Linda Li’s Blue Paisley set is our practical shortlist choice when the same kit must serve a regular table and move between hosts. The manufacturer-linked supplier identifies 166 melamine tiles, four integrated rack/pushers and a quilted soft bag. That combination addresses a real packing problem: each player station remains one unit instead of a rack and a loose wall-moving accessory. It does not establish that setup is faster, the fabric survives years of commuting, or the set outperforms cheaper alternatives. Inspect the bag closure, handles and tile trays on arrival, and make sure every player can read the markings before keeping the set. A soft bag suits someone who wants a carrying format; it is not luggage armor, and the case pattern alone is not a reason to replace equipment that works.",
-    "pros": [
-      "Integrated rack/pushers reduce separate components",
-      "Bag format suits rotating hosts",
-      "Identifiable model makes comparison easier"
-    ],
-    "cons": [
-      "No independently verified durability or comfort advantage",
-      "The annual card is a separate check"
-    ],
-    "skip": "Your existing tiles and racks are complete; a replacement bag may solve the problem for less."
-  },
-  {
-    "badge": "For a home storage shelf",
-    "title": "Yellow Mountain Imports The Classic US-AM001-G",
-    "query": "Yellow Mountain Imports US-AM001-G Classic American Mahjong rosewood case",
-    "bestFor": "A host who prefers a wooden storage case",
-    "copy": "The Classic is the alternative for a buyer who prefers a wooden case over fabric. Yellow Mountain Imports specifies 166 tiles, four wooden racks and a rosewood-veneer case, with a total listed weight of 9.9 pounds. Crucially, pushers are not included. That omission matters more than the attractive case: a group expecting separate swing-arm pushers should budget for confirmed compatible accessories or choose a different kit. The Classic name also appears on a tiles-only product, so match US-AM001-G instead of relying on a search thumbnail. Choose this set for the storage format you prefer, not because a wooden box guarantees protection from drops, a longer life or better play. Try carrying a similar weight before choosing it for a walking or public-transit trip.",
-    "pros": [
-      "Wooden case and racks suit a home setup",
-      "Manufacturer publishes an exact model identifier",
-      "Defined accessory list can be checked on arrival"
-    ],
-    "cons": [
-      "Pushers are not included",
-      "Listed weight deserves attention if the set travels"
-    ],
-    "skip": "You need integrated pushers or want to minimize the weight you carry."
-  }
-] as const
+const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, datePublished: published, dateModified: updated, mainEntityOfPage: url, author: { '@type': 'Person', name: 'Casey Rowan', url: 'https://bestpickzone.com/about' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
 
-const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Best American Mahjong Sets on Amazon (2026)', description, datePublished: published, dateModified: modified, mainEntityOfPage: url, author: { '@type': 'Person', name: 'Casey Rowan', url: 'https://bestpickzone.com/about' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
+const source = fs.readFileSync(path.join(process.cwd(), `content/${slug}.html`), 'utf8')
+const introEnd = source.indexOf('</p>') + 4
+const intro = source.slice(0, introEnd)
+const quickPicks = extractQuickPicks(source)
+const body = labelAmazonSearchLinks(source.slice(introEnd))
+  .replace(/<table>/g, '<div role="region" aria-label="Table: scroll sideways to see all columns" tabindex="0" class="mb-8 max-w-full overflow-x-auto"><table class="min-w-[34rem]">')
+  .replace(/<\/table>/g, '</table></div>')
 
-export default function Page() { return <main className="mx-auto max-w-5xl px-4 py-10">
-  <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
-  <BreadcrumbJsonLd trail={[{ name: 'Home', path: '/' }, { name: 'Mahjong', path: '/mahjong' }, { name: 'Best American Mahjong Sets on Amazon' }]} />
-  <ItemListJsonLd name="Best American Mahjong Sets on Amazon" items={picks.map((pick, index) => ({ name: pick.title, path: `/mahjong/best-american-mahjong-sets-on-amazon#pick-${index + 1}` }))} />
-  <Breadcrumb items={[{ label: 'Home', href: '/' }, { label: 'Mahjong', href: '/mahjong' }, { label: 'Best American Mahjong Sets on Amazon' }]} />
-  <header className="mb-10 rounded-[2rem] bg-[linear-gradient(135deg,#102f36,#1f5d58,#b8791b)] p-8 text-white"><p className="text-sm font-bold uppercase tracking-[.2em] text-amber-100">American Mahjong shopping guide</p><h1 className="mt-3 max-w-4xl text-4xl font-black leading-tight md:text-5xl">Best American Mahjong sets on Amazon</h1><p className="mt-5 max-w-3xl text-lg leading-8 text-teal-50">For regular American Mahjong games, compare Linda Li’s Blue Paisley kit for integrated rack/pushers and a soft carrying bag with Yellow Mountain Imports The Classic for wooden-case storage. The Classic does not include pushers. Neither recommendation is a claim about today’s Amazon stock or price. First confirm your group’s rule system; then choose the equipment and carrying format you will actually use.</p><p className="mt-5 text-sm text-teal-100">BestPickZone participates in the Amazon Services LLC Associates Program. We may earn a commission when you buy through links here, at no extra cost to you. Product names, included pieces, prices, and availability can change, so confirm the exact listing before buying.</p></header>
-  <section className="mb-10 rounded-[2rem] border border-teal-100 bg-teal-50 p-6"><h2 className="text-3xl font-black text-slate-900">Quick picks by buyer type</h2><div className="mt-5 grid gap-4 md:grid-cols-2">{picks.map((pick) => <div key={pick.title} className="flex flex-col rounded-2xl bg-white p-5 shadow-sm"><p className="text-sm font-bold uppercase tracking-wide text-teal-700">{pick.badge}</p><h3 className="mt-2 text-xl font-black text-slate-900">{pick.title}</h3><p className="mt-3 text-sm leading-6 text-slate-600">{pick.bestFor}</p><a href={amazon(pick.query)} target="_blank" rel="sponsored noopener noreferrer" className="mt-5 inline-flex justify-center rounded-full bg-yellow-400 px-5 py-3 text-sm font-bold text-slate-950 hover:bg-yellow-300">Search Amazon for this set</a></div>)}</div></section>
-  <section className="space-y-7">{picks.map((pick, index) => <article id={`pick-${index + 1}`} key={pick.title} className="rounded-[2rem] border border-slate-200 bg-white p-7 shadow-sm"><p className="text-sm font-bold uppercase tracking-[.18em] text-teal-700">#{index + 1} · {pick.badge}</p><h2 className="mt-2 text-3xl font-black text-slate-900">{pick.title}</h2><p className="mt-4 font-semibold text-slate-800">Best for: {pick.bestFor}</p><p className="mt-5 leading-8 text-slate-700">{pick.copy}</p><div className="mt-5 grid gap-4 md:grid-cols-2"><div className="rounded-2xl bg-emerald-50 p-5"><h3 className="font-bold text-emerald-950">Pros</h3><ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-emerald-950">{pick.pros.map((pro) => <li key={pro}>{pro}</li>)}</ul></div><div className="rounded-2xl bg-rose-50 p-5"><h3 className="font-bold text-rose-950">Cons</h3><ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-rose-950">{pick.cons.map((con) => <li key={con}>{con}</li>)}</ul></div></div><p className="mt-5 rounded-2xl bg-slate-50 p-5 leading-7 text-slate-700"><strong>Skip this if:</strong> {pick.skip}</p><a href={amazon(pick.query)} target="_blank" rel="sponsored noopener noreferrer" className="mt-6 inline-flex rounded-full bg-yellow-400 px-6 py-4 text-sm font-bold text-slate-950 hover:bg-yellow-300">Search Amazon for this set</a></article>)}</section>
-  <section className="mt-12 rounded-[2rem] bg-slate-900 p-7 text-white"><h2 className="text-3xl font-black">How to compare American Mahjong sets on Amazon</h2><div className="mt-5 space-y-5 leading-8 text-slate-200"><p><strong>Start with your table, not the product photo.</strong> A set used in a dining room every week needs different things from one that rides in a car to rotating game nights. For a permanent host, the case, tile feel, and storage layout are worth considering. For a group that meets in different places, a complete bagged kit is usually smarter because it keeps racks, pushers, dice, and tiles together. The point is not to find the “best” set in the abstract; it is to choose the setup that will make your actual games easier to host.</p><p><strong>Read the included-equipment list carefully.</strong> Amazon listings often place “166 tiles,” racks, pushers, dice, bags, chips, wind indicators, and rules materials in the title, but bundles are not all identical. Some commercial sets include surplus or blank tiles, and the needs of American Mahjong groups vary. Confirm what your instructor or group expects before treating a count or an accessory list as a rule. The details that matter most are readability, four usable player stations, storage, and compatibility with the version your group plays.</p><p><strong>Do not buy accessories before your table has a routine.</strong> Premium acrylic racks, magnetic pushers, mats, score chips, and decorative tile colors can be enjoyable upgrades. They are not the first purchase for a new group. Play several sessions with a complete basic set, identify what actually slows the table down, then add the accessory that solves that issue. If the game is noisy or slippery, consider a mat. If tiles are constantly scattered in transit, upgrade the case. If the group is still learning the card, spend on instruction before table décor.</p></div></section>
-  <section className="mt-8 grid gap-6 md:grid-cols-2"><div className="rounded-[2rem] border border-teal-100 bg-teal-50 p-7"><h2 className="text-2xl font-black text-slate-900">Gift buyer checklist</h2><p className="mt-4 leading-7 text-slate-700">Ask one question before giving a Mahjong set: “Which version do you play?” American Mahjong, Chinese Mahjong, and Japanese Riichi are not interchangeable purchases. If the recipient already hosts, ask whether portability or a display-worthy case is more valuable. A premium wooden-case set makes a meaningful gift for an established player; a complete bagged kit is often the better gift for a new player forming a first group.</p></div><div className="rounded-[2rem] border border-slate-200 bg-white p-7"><h2 className="text-2xl font-black text-slate-900">When the beginner guide is the better page</h2><p className="mt-4 leading-7 text-slate-700">Use this article when you know you are shopping for American Mahjong and want a set by host style or finish. Use <Link href="/mahjong/best-mahjong-sets-for-beginners" className="font-bold text-teal-800 underline">Best Mahjong Sets for Beginners</Link> when you still need the plain-language explanation of tiles, racks, pushers, the annual card, and first-game setup. The two guides are intentionally different: one helps you learn what to buy; this one helps a ready buyer choose the right tier.</p></div></section>
-  <section className="mt-12 rounded-[2rem] border border-teal-100 bg-teal-50 p-7"><h2 className="text-3xl font-black text-slate-900">Final verdict</h2><p className="mt-4 max-w-3xl leading-8 text-slate-700">Shortlist Linda Li MJPAIS-BLUE for a bagged kit with integrated rack/pushers. Shortlist YMI US-AM001-G if you prefer its wooden storage format and accept the missing pushers. Compare the complete delivered cost and exact contents rather than treating “premium,” a star rating or a search position as proof of value.</p><a href={amazon(picks[0].query)} target="_blank" rel="sponsored noopener noreferrer" className="mt-6 inline-flex rounded-full bg-yellow-400 px-6 py-4 text-sm font-bold text-slate-950 hover:bg-yellow-300">Search Amazon for this set</a><div className="mt-6 flex flex-wrap gap-3"><Link href="/mahjong" className="rounded-full bg-white px-4 py-3 text-sm font-bold text-slate-800">Explore Mahjong guides</Link><Link href="/mahjong/best-mahjong-sets-for-beginners" className="rounded-full bg-white px-4 py-3 text-sm font-bold text-slate-800">Best Mahjong sets for beginners</Link></div></section>
-<section className="mt-10 rounded-2xl border border-teal-100 bg-teal-50 p-7"><h2 className="text-2xl font-bold">Compare the whole purchase, not the headline price</h2><p className="mt-4 leading-8">Make two columns before comparing sellers: included and still needed. Put the tile inventory, racks, pushers, case and your group’s current card into the appropriate column. A hypothetical $100 kit needing $30 of accessories is a $130 equipment decision before tax and delivery; that arithmetic is an example, not a current price. Conversely, if you already own the missing accessories, buying another bundled set can duplicate useful gear.</p><p className="mt-4 leading-8">For a rotating group, agree who owns the set and where small pieces return after play. Photograph the packed layout for your own inventory, keep spare pieces separate from the active game, and label an accessory pouch rather than writing on playing tiles. This makes it easier to identify a missing item without assuming an unusual tile is a defect.</p><p className="mt-4 leading-8">We removed the earlier BALE and Goldge rankings because this review could not establish equally clear primary-source specifications for the exact bundles. That is a verification limitation, not evidence that either brand is poor. A seller who supplies an identifiable model, complete contents and a usable return policy may still offer an appropriate set.</p></section><section className="mt-10 rounded-2xl border border-teal-100 bg-teal-50 p-7"><h2 className="text-2xl font-bold">Sources and product checks</h2><p className="mt-4 leading-8">Product specifications checked October 28, 2026. This is a research-based comparison; we have not hands-on tested these sets. Amazon buttons open searches, not verified offers. Match the manufacturer, model and included pieces before ordering. Prices, stock, durability and personal comfort have not been independently verified.</p><p className="mt-4 leading-8"><a className="underline" href="https://american-wholesaler.com/products/soft-sided-american-mah-jongg-set-by-linda-li-with-white-tiles-and-modern-pushers-blue-paisley-soft-bag" target="_blank" rel="noopener noreferrer">Linda Li model and contents</a> · <a className="underline" href="https://www.ymimports.com/products/us-am001-g" target="_blank" rel="noopener noreferrer">YMI complete Classic set</a> · <a className="underline" href="https://nationalmahjonggleague.org/store.aspx" target="_blank" rel="noopener noreferrer">NMJL cards and accessories</a></p></section>
-<ArticleAmazonProducts path="/mahjong/best-american-mahjong-sets-on-amazon" />
-</main> }
+export default function Page() {
+  return <main className="mx-auto max-w-5xl px-4 py-10">
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+    <BreadcrumbJsonLd trail={[{ name: 'Home', path: '/' }, { name: 'Mahjong', path: '/mahjong' }, { name: crumb }]} />
+    <ItemListJsonLd name={title} items={picks.map((name, index) => ({ name, path: `${route}#pick-${index + 1}` }))} />
+    <Breadcrumb items={[{ label: 'Home', href: '/' }, { label: 'Mahjong', href: '/mahjong' }, { label: crumb }]} />
+    <article>
+      <header className="rounded-[2rem] bg-[linear-gradient(135deg,#12343b,#236a62,#8a5a12)] p-8 text-white">
+        <h1 className="text-3xl font-black leading-tight md:text-5xl">{title}</h1>
+        <p className="mt-5 text-sm leading-6 text-teal-50">Affiliate disclosure: As an Amazon Associate, BestPickZone earns from qualifying purchases. Amazon links may earn us a commission at no extra cost to you.</p>
+      </header>
+      <div className="comparison-html mt-7 rounded-2xl border border-teal-100 bg-teal-50 p-6 text-lg" dangerouslySetInnerHTML={{ __html: intro }} />
+      <QuickPicks picks={quickPicks} slug={slug} />
+      <div className="comparison-html mt-7 rounded-[2rem] border border-gray-200 bg-white p-5 shadow-sm md:p-8" dangerouslySetInnerHTML={{ __html: body }} />
+      <ArticleAmazonProducts path={route} />
+      <MobileBuyBar pick={quickPicks[0]} slug={slug} />
+    </article>
+  </main>
+}

@@ -1,4 +1,5 @@
 import { articleCommerce } from '@/lib/article-commerce'
+import hiddenPaths from '@/lib/article-commerce-hidden.json'
 import { getAmazonBooks, getAmazonBooksByTitle, searchAmazonProduct } from '@/lib/amazon-creators-api'
 import AmazonProductCard from './AmazonProductCard'
 import AmazonBookCard from './AmazonBookCard'
@@ -6,6 +7,8 @@ import AmazonContentDisclaimer from './AmazonContentDisclaimer'
 import BookFormatLinks from './BookFormatLinks'
 
 export default async function ArticleAmazonProducts({ path }: { path: string }) {
+  // These guides changed their picks and carry their own product links.
+  if ((hiddenPaths as string[]).includes(path)) return null
   const config = articleCommerce[path]
   if (!config || !(config.products?.length || config.books?.length)) return null
   const partnerTag = config.partnerTag || process.env.AMAZON_ASSOCIATE_TAG?.trim() || process.env.NEXT_PUBLIC_AMAZON_TRACKING_ID?.trim() || 'bpzmaq-20'
