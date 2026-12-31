@@ -34,7 +34,7 @@ export default function RelatedComparisons({
       return { link, score: shared * 3 + isComparison, index }
     })
     // Exam prep books only belong beside other exam prep books.
-    .filter((item) => item.score >= 3 || !/\/(best-)?(ap|sat|act)-/.test(item.link.href))
+    .filter((item) => item.score >= 3 || !/(\/|-)(ap|apush|sat|act|prep|exam)-/.test(item.link.href))
     .sort((a, b) => b.score - a.score || a.index - b.index)
     .slice(0, 6)
     .map((item) => item.link)
