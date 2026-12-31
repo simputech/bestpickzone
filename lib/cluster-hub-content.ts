@@ -76,7 +76,7 @@ export const clusterHubs: Record<'home-espresso' | 'desk-setup' | 'e-readers', C
         { href: '/coffee/best-dedica-upgrades', title: "De'Longhi Dedica upgrades in order" },
         { href: '/coffee/best-gaggia-classic-pro-upgrades', title: "Gaggia Classic upgrades by model year" },
         { href: '/coffee/best-bottomless-portafilters-gaggia-classic-pro', title: "Bottomless handles by Gaggia year" },
-        { href: '/coffee/best-low-profile-espresso-scales', title: "Low-profile espresso scales and cup fit chart" },
+        { href: '/coffee/best-low-profile-espresso-scales', title: "Which coffee scale fits under your espresso machine?" },
         { href: '/coffee/acaia-lunar-vs-timemore-black-mirror-nano', title: 'Acaia Lunar vs Timemore Black Mirror Nano' },
         { href: '/coffee/best-milk-frothers', title: 'Best milk frothers for lattes and cold foam' },
       ] },

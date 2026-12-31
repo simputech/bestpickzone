@@ -9,7 +9,7 @@ import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 
 const url = 'https://bestpickzone.com/home-kitchen/best-fall-clothes-for-couples'
 const date = '2026-09-19T00:00:00Z'
-const updatedDate = '2026-12-31T00:00:00Z'
+const updatedDate = '2026-10-28T00:00:00Z'
 const tag = 'bpzmaq-20'
 const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https://www.amazon.com/s?k=${encodeURIComponent(query).replace(/%20/g, '+')}&tag=${tag}`
 const title = 'What to Wear for Fall Couple Photos: Colors That Go Together'

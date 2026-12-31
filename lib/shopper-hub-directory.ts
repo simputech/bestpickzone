@@ -23,7 +23,7 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/coffee/best-low-profile-espresso-scales",
-          "title": "Low-profile espresso scales and cup fit chart"
+          "title": "Which coffee scale fits under your espresso machine?"
         },
         {
           "href": "/coffee/best-coffee-makers-for-low-cabinets",

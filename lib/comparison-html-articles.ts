@@ -3,7 +3,7 @@ import type { HtmlComparisonArticle } from '@/components/article/HtmlComparisonA
 export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
   {
     slug: 'breville-barista-express-vs-delonghi-la-specialista',
-    modifiedDate: '2026-12-31',
+    modifiedDate: '2026-10-16',
     silo: 'coffee',
     title: "Breville Barista Express vs Every De'Longhi La Specialista",
     description: "Barista Express against La Specialista Opera, Touch, Arte Evo and Maestro: grind settings, hand or lever tamping, milk, cabinet height and December prices.",
@@ -190,7 +190,7 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
   },
   {
     slug: '1zpresso-jx-pro-vs-comandante-c40',
-    modifiedDate: '2026-12-31',
+    modifiedDate: '2026-10-16',
     silo: 'coffee',
     title: "1Zpresso JX-Pro Replacement: J-Ultra, K6 or Comandante C40?",
     description: "The 1Zpresso JX-Pro is off sale. See what replaces it, when a used one is worth buying, and how to turn your old settings into J-Ultra or K6 clicks today.",
@@ -508,7 +508,6 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
   },
   {
     slug: 'baratza-encore-esp-vs-fellow-opus-2',
-    modifiedDate: '2026-12-31',
     silo: 'coffee',
     title: "Baratza Encore ESP vs Fellow Opus 2: Settings, Price and Bean Changes",
     description:

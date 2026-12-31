@@ -8,7 +8,7 @@ import { withArticleMetadataDefaults } from '@/lib/article-metadata'
 import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 
 const url = 'https://bestpickzone.com/mahjong/how-to-choose-a-mahjong-set'
-const updated = '2026-12-30T00:00:00Z'
+const updated = '2026-10-31T00:00:00Z'
 const published = '2026-09-19T00:00:00Z'
 const title = 'One Mahjong Set for American, Chinese and Riichi? Tile Chart'
 const description = 'Tile counts for American, Chinese, Taiwanese and riichi mahjong, and a chart showing which games the set you own can play and which tiles to add or remove.'

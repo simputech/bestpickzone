@@ -24,7 +24,7 @@ export const shopperHubContent: Record<'coffee' | 'wfh' | 'home-kitchen', Shoppe
     ],
     related: [
       { href: '/coffee/home-espresso-setup', title: 'Plan a full home espresso setup', description: 'Machine, grinder and accessories in the order to buy them, with every espresso guide in one place.' },
-      { href: '/coffee/best-low-profile-espresso-scales', title: "Low-profile espresso scales and cup fit chart", description: "Check ten scale heights against your spout gap to see how tall a cup still fits." },
+      { href: '/coffee/best-low-profile-espresso-scales', title: "Which coffee scale fits under your espresso machine?", description: "Check ten scale heights against your spout gap to see how tall a cup still fits." },
       { href: '/home-kitchen', title: 'Plan the rest of your kitchen', description: 'Compare appliances and attachments against the counter and storage space you have left.' },
     ],
   },
