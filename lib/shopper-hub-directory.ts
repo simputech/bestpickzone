@@ -15,7 +15,7 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/coffee/best-bottomless-portafilters-gaggia-classic-pro",
-          "title": "Bottomless handles by Gaggia year"
+          "title": "Bottomless portafilters that fit a Gaggia"
         },
         {
           "href": "/coffee/best-espresso-grinders-for-breville-bambino",
@@ -31,15 +31,15 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/coffee/complete-small-kitchen-home-coffee-bar-setup",
-          "title": "Small espresso station layouts to scale"
+          "title": "Small kitchen espresso station"
         },
         {
           "href": "/coffee/what-to-buy-with-your-breville-bambino-plus",
-          "title": "Bambino Plus accessories: box vs kit"
+          "title": "What to buy with a Bambino Plus"
         },
         {
           "href": "/coffee/best-gaggia-classic-pro-upgrades",
-          "title": "Gaggia Classic upgrades by model year"
+          "title": "Best Gaggia Classic Pro upgrades"
         }
       ]
     },
@@ -58,7 +58,7 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/coffee/breville-barista-express-vs-delonghi-la-specialista",
-          "title": "Barista Express vs La Specialista models"
+          "title": "Barista Express vs La Specialista"
         },
         {
           "href": "/coffee/baratza-encore-esp-vs-fellow-opus-2",
@@ -73,11 +73,11 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/coffee/best-burr-grinders-french-press-cold-brew",
-          "title": "Grinders for cold brew by batch size"
+          "title": "Grinders for cold brew and French press"
         },
         {
           "href": "/coffee/1zpresso-jx-pro-vs-comandante-c40",
-          "title": "JX-Pro replacements and the C40"
+          "title": "JX-Pro vs Comandante C40"
         },
         {
           "href": "/coffee/timemore-chestnut-c3-vs-kingrinder-k6",
@@ -125,7 +125,7 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/wfh/best-monitor-arms-for-shallow-desks",
-          "title": "Best Monitor Arms for Shallow Desks Against a Wall"
+          "title": "Best monitor arms for shallow desks"
         },
         {
           "href": "/wfh/best-usb-c-docks-for-two-monitors",
@@ -133,11 +133,11 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/wfh/best-video-call-lighting-for-glasses",
-          "title": "Where to put a light so glasses don't glare"
+          "title": "How to stop glasses glare on Zoom"
         },
         {
           "href": "/wfh/standing-desk-setup-for-dual-monitor-ultrawide-workflow",
-          "title": "Standing desk cable length and weight"
+          "title": "Two monitors on a standing desk"
         },
         {
           "href": "/wfh/ergotron-lx-vs-amazon-basics-monitor-arm",
@@ -145,7 +145,7 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/wfh/best-portable-monitors-under-100-ebay",
-          "title": "Used Lenovo M14, M14d and M14t monitors"
+          "title": "Used portable monitors on eBay"
         }
       ]
     },
@@ -156,7 +156,7 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/wfh/best-ergonomic-chairs-for-sciatica-and-lower-back-pain",
-          "title": "Office chair seat depth chart"
+          "title": "How to find an office chair that fits"
         },
         {
           "href": "/wfh/herman-miller-aeron-vs-steelcase-gesture",
@@ -220,7 +220,7 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/home-kitchen/is-ge-opal-2-0-nugget-ice-maker-worth-it",
-          "title": "Is the GE Opal worth it?"
+          "title": "Is the GE Opal ice maker worth it?"
         },
         {
           "href": "/home-kitchen/best-air-fryers",
@@ -247,23 +247,23 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/home-kitchen/kitchenaid-pasta-roller-vs-pasta-press",
-          "title": "KitchenAid pasta roller vs. press"
+          "title": "KitchenAid pasta roller vs pasta press"
         },
         {
           "href": "/home-kitchen/best-pizza-peels-ooni-koda-12",
-          "title": "Pizza peels for the Ooni Koda 12"
+          "title": "Pizza peels that fit the Ooni Koda 12"
         },
         {
           "href": "/home-kitchen/ninja-creami-containers-compatibility",
-          "title": "Which Ninja CREAMi Containers Fit Your Machine? Original, Deluxe, and Swirl Compared"
+          "title": "Which Ninja CREAMi pints fit your machine"
         },
         {
           "href": "/home-kitchen/best-kitchenaid-attachments-worth-buying",
-          "title": "KitchenAid attachment fit chart"
+          "title": "KitchenAid attachments worth buying"
         },
         {
           "href": "/home-kitchen/best-air-fryer-accessories",
-          "title": "Air fryer pan size chart"
+          "title": "What size pan fits an air fryer"
         },
         {
           "href": "/home-kitchen/oxo-vs-chefn-corn-stripper",
@@ -282,7 +282,7 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/home-kitchen/best-products-for-your-dorm-room",
-          "title": "Dorm room size chart"
+          "title": "What fits in a dorm room"
         },
         {
           "href": "/home-kitchen/best-dorm-room-essentials",
@@ -290,7 +290,7 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/home-kitchen/best-tech-for-college-students",
-          "title": "Dorm chargers, surge protectors and printers"
+          "title": "What tech you need in a dorm"
         },
         {
           "href": "/home-kitchen/best-back-to-school-gadgets",
@@ -309,15 +309,15 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/home-kitchen/ooni-vs-gozney-best-outdoor-pizza-oven",
-          "title": "Ooni Koda 2 vs. Gozney Arc"
+          "title": "Ooni Koda 2 vs Gozney Arc"
         },
         {
           "href": "/home-kitchen/best-picnic-essentials",
-          "title": "Picnic cooler size and ice chart"
+          "title": "What size cooler to bring on a picnic"
         },
         {
           "href": "/home-kitchen/best-products-for-your-backyard",
-          "title": "Deck box and cushion size chart"
+          "title": "What size deck box to buy"
         }
       ]
     },
@@ -402,19 +402,19 @@ export const shopperHubDirectory = {
       "items": [
         {
           "href": "/home-kitchen/best-fall-clothes-for-couples",
-          "title": "Fall photo color chart for couples"
+          "title": "What to wear for fall couple photos"
         },
         {
           "href": "/home-kitchen/best-halloween-candy-deals-on-amazon",
-          "title": "Halloween candy amount chart"
+          "title": "How much Halloween candy to buy"
         },
         {
           "href": "/home-kitchen/best-car-cleaning-products",
-          "title": "Car surface cleaning chart"
+          "title": "What to use to clean your car's interior"
         },
         {
           "href": "/home-kitchen/best-pet-travel-products",
-          "title": "Soft carrier size chart by airline"
+          "title": "What size pet carrier to buy for a flight"
         },
         {
           "href": "/home-kitchen/best-solar-powered-attic-fans",
@@ -426,7 +426,7 @@ export const shopperHubDirectory = {
         },
         {
           "href": "/home-kitchen/best-robot-vacuums",
-          "title": "Is an older Roomba safe to buy?"
+          "title": "Is an older Roomba worth buying?"
         }
       ]
     }

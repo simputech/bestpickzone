@@ -14,19 +14,19 @@ const route = `/mahjong/${slug}`
 const url = `https://bestpickzone.com${route}`
 const published = '2026-09-19T00:00:00Z'
 const updated = '2026-10-28T00:00:00Z'
-const title = "Mahjong Accessories: What to Buy First and What Your Set Includes"
-const description = "Which mahjong accessories a new American player needs first, which three sets already include them, and the one measurement to take before buying each."
+const title = "Which Mahjong Accessories Do You Really Need?"
+const description = "New to American mahjong? Buy the yearly card and a card holder first. See which extras already come with most sets, and what to skip until you've played."
 const crumb = "Mahjong Accessories"
 const lsaecUrl = 'https://www.amazon.com/dp/B0H767MTHH?tag=bpzmaq-20'
 const lsaec = `<div class="my-6 rounded-2xl border border-teal-200 bg-teal-50 p-6" aria-labelledby="lsaec-title" role="group">
 <p><strong>Paid affiliate placement</strong></p>
 <h3 id="lsaec-title">Lsaec four-piece acrylic racks with pushers</h3>
-<p>This is four blue acrylic racks with the pushers already attached. There are no tiles, dice or bag. The usable length and the width of the tile channel are not published in what we could check, so we can't say which tiles fit. Measure your own, times 19, and ask the seller. Skip it if your racks work, or if your tiles are 1 inch wide or more and the seller won't give you a length.</p>
+<p>This is a set of four blue acrylic racks with the pushers already attached. It doesn't come with tiles, dice or a bag. We couldn't find how much room there is for tiles, so measure one of yours and ask the seller if it fits. Skip it if your racks work fine. Also skip it if your tiles are 1 inch wide and the seller can't tell you the length.</p>
 <p>BestPickZone may earn an extra commission from Lsaec through Amazon Creator Connections if you buy an eligible product using this paid link, at no extra cost to you.</p>
 <p><a class="amazon-price-button" href="${lsaecUrl}" target="_blank" rel="sponsored noopener noreferrer" data-product-name="Lsaec four-piece acrylic Mahjong racks with pushers (blue)" data-product-category="mahjong" data-affiliate-placement="creator-connections-lsaec-mahjong-accessories">View the Lsaec blue four-piece listing on Amazon</a></p>
 </div>`
 
-export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "Mahjong Accessories: Buy First, Skip, or Already Included", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["mahjong accessories", "mahjong card holder", "mahjong line finder", "mahjong racks and pushers"] }), route)
+export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "Mahjong Accessories: What You Need and What to Skip", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["mahjong accessories", "mahjong card holder", "mahjong line finder", "mahjong racks and pushers"] }), route)
 
 const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, datePublished: published, dateModified: updated, mainEntityOfPage: url, author: { '@type': 'Person', name: 'Casey Rowan', url: 'https://bestpickzone.com/about' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
 

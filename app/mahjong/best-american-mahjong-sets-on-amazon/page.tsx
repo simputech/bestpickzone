@@ -15,12 +15,12 @@ const route = `/mahjong/${slug}`
 const url = `https://bestpickzone.com${route}`
 const published = '2026-09-19T00:00:00Z'
 const updated = '2026-10-28T00:00:00Z'
-const title = "American Mahjong Sets: How to Read a Listing at Each Price"
-const description = "What a complete American mahjong set must include, where 166 tiles comes from, and seven real sets from $59 to $395 with the missing parts marked."
-const crumb = "Read an American Set Listing"
+const title = "What Should Come in an American Mahjong Set?"
+const description = "Before you buy an American mahjong set, make sure it has eight jokers, four racks and four pushers. See what sellers leave out and which full set to buy."
+const crumb = "What Comes in a Set"
 const picks = ["Linda Li Blue Paisley MJPAIS-BLUE", "Yellow Mountain Imports The Classic US-AM001-G", "Yellow Mountain Imports Harbor Snow FX-AM018-A"]
 
-export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "American Mahjong Sets: What Must Be in the Box, by Price", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["American mahjong set", "what comes in a mahjong set", "166 tiles", "mahjong racks and pushers"] }), route)
+export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "What Comes in an American Mahjong Set? What to Check", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["American mahjong set", "what comes in a mahjong set", "166 tiles", "mahjong racks and pushers"] }), route)
 
 const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, datePublished: published, dateModified: updated, mainEntityOfPage: url, author: { '@type': 'Person', name: 'Casey Rowan', url: 'https://bestpickzone.com/about' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
 

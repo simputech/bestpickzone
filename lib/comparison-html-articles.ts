@@ -5,12 +5,12 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
     slug: 'breville-barista-express-vs-delonghi-la-specialista',
     modifiedDate: '2026-10-16',
     silo: 'coffee',
-    title: "Breville Barista Express vs Every De'Longhi La Specialista",
-    description: "Barista Express against La Specialista Opera, Touch, Arte Evo and Maestro: grind settings, hand or lever tamping, milk, cabinet height and December prices.",
-    ogTitle: "Barista Express vs La Specialista: Opera, Touch, Arte Evo",
-    ogDescription: "Barista Express against La Specialista Opera, Touch, Arte Evo and Maestro: grind settings, hand or lever tamping, milk, cabinet height and December prices.",
-    twitterTitle: "Barista Express vs La Specialista: Opera, Touch, Arte Evo",
-    twitterDescription: "Barista Express against La Specialista Opera, Touch, Arte Evo and Maestro: grind settings, hand or lever tamping, milk, cabinet height and December prices.",
+    title: "Breville Barista Express vs De'Longhi La Specialista: Which to Buy?",
+    description: "We'd buy the Barista Express, unless you want a machine that packs the coffee or froths the milk for you. See which La Specialista does which and why.",
+    ogTitle: "Breville Barista Express vs De'Longhi La Specialista",
+    ogDescription: "We'd buy the Barista Express, unless you want a machine that packs the coffee or froths the milk for you. See which La Specialista does which and why.",
+    twitterTitle: "Breville Barista Express vs De'Longhi La Specialista",
+    twitterDescription: "We'd buy the Barista Express, unless you want a machine that packs the coffee or froths the milk for you. See which La Specialista does which and why.",
     heroImage: {
       src: '/images/coffee/espresso-machine-brewing.jpg',
       alt: 'A generic espresso machine brewing two shots of coffee into cups.',
@@ -19,54 +19,51 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
     },
     bodyHtml: `
 <p><em>Affiliate disclosure: BestPickZone earns a commission on qualifying purchases made through links on this page, at no extra cost to you.</em></p>
-<p>Pick the <a href="https://www.amazon.com/dp/B00CH9QWOU?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Breville Barista Express BES870XL" data-pick-name="Breville Barista Express" data-pick-label="To learn espresso by hand" data-pick-note="16 grind settings and a 54 mm handle, $699.95 at Breville.">Breville Barista Express</a> if you want to learn to tamp and steam yourself, and the <a href="https://www.amazon.com/s?k=De%27Longhi+La+Specialista+Opera+EC9555M&amp;tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="De'Longhi La Specialista Opera EC9555M" data-pick-name="La Specialista Opera" data-pick-label="To skip hand tamping" data-pick-note="A lever tamps for you, with 15 grind settings and cold brew.">De'Longhi La Specialista Opera</a> if you want a lever to do the tamping. They are close on price and grinder: $699.95 with 16 settings against $649.95 on sale with 15. For milk that froths itself, get the <a href="https://www.amazon.com/s?k=De%27Longhi+La+Specialista+Touch+EC9455M&amp;tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="De'Longhi La Specialista Touch EC9455M" data-pick-name="La Specialista Touch" data-pick-label="For automatic milk" data-pick-note="Five froth levels and four milk temperatures.">La Specialista Touch</a>, the same sale price as the Opera.</p>
-<h2>Every La Specialista next to the Barista Express</h2>
-<p>"La Specialista" is a family of machines, and shops show the names without explaining them. De'Longhi's US store carried four in December 2026: Arte Evo, Opera, Touch and Maestro. The others below still turn up at retailers or used.</p>
-<table><caption>La Specialista models and the Barista Express</caption><thead><tr><th>Machine</th><th>Tamping</th><th>Grind settings</th><th>Milk</th><th>Cold brew</th><th>Price</th></tr></thead><tbody>
-<tr><td><strong>Breville Barista Express</strong> BES870</td><td>By hand, tamper stored in the machine</td><td>16</td><td>Manual wand</td><td>Not mentioned</td><td>$699.95</td></tr>
-<tr><td><strong>Arte Evo</strong> EC9250M or EC9255M</td><td>By hand, with a guide collar</td><td>8</td><td>Manual wand</td><td>Yes</td><td>$449.95, list $699.95</td></tr>
-<tr><td><strong>Opera</strong> EC9555M</td><td>Lever</td><td>15</td><td>Manual wand</td><td>Yes</td><td>$649.95, list $799.95</td></tr>
-<tr><td><strong>Touch</strong> EC9455M</td><td>Precision tamper supplied</td><td>15</td><td>Automatic wand, 5 froth levels</td><td>Yes</td><td>$649.95, list $799.95</td></tr>
-<tr><td><strong>Maestro</strong> EC9885M</td><td>Assisted</td><td>Not on the store listing</td><td>Steam wand</td><td>Yes</td><td>$999.95, list $1,299.95</td></tr>
-<tr><td><strong>Arte</strong>, older</td><td>By hand, with a kit</td><td>8</td><td>Manual wand</td><td>Not mentioned</td><td>$499.95 at Whole Latte Love</td></tr>
-<tr><td><strong>Prestigio</strong>, older</td><td>Lever</td><td>Not published there</td><td>Manual wand</td><td>Not mentioned</td><td>$899.95 at Whole Latte Love</td></tr>
-<tr><td><strong>Original</strong> EC9335M</td><td>Lever</td><td>Check the manual</td><td>Manual wand</td><td>Not mentioned</td><td>Used or old stock</td></tr>
+<p>We'd buy the <a href="https://www.amazon.com/dp/B00CH9QWOU?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Breville Barista Express BES870XL" data-pick-name="Breville Barista Express" data-pick-label="Best if you want to learn" data-pick-note="You pack the coffee and steam the milk yourself. Fits better under a cabinet.">Breville Barista Express</a> over most of the De'Longhi La Specialista machines. It comes with everything you need, it fits under a normal cabinet and it uses a common size of parts, so it's easy to add to later. The big reason to go with De'Longhi is that you want the machine to do more of the work. In that case, get the <a href="https://www.amazon.com/s?k=De%27Longhi+La+Specialista+Opera+EC9555M&amp;tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="De'Longhi La Specialista Opera EC9555M" data-pick-name="De&#x27;Longhi La Specialista Opera" data-pick-label="Best if you hate the messy part" data-pick-note="Pull a lever and it packs the coffee for you.">La Specialista Opera</a>, which packs the coffee for you, or the <a href="https://www.amazon.com/s?k=De%27Longhi+La+Specialista+Touch+EC9455M&amp;tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="De'Longhi La Specialista Touch EC9455M" data-pick-name="De&#x27;Longhi La Specialista Touch" data-pick-label="Best for easy lattes" data-pick-note="Froths the milk by itself, with five foam settings.">La Specialista Touch</a>, which froths the milk for you.</p>
+<figure><img src="/images/guides/barista-express-hand-tamping.webp" width="1200" height="800" alt="A hand pressing a metal tamper down into the coffee in an espresso machine handle"/><figcaption>This step is called tamping. You do it by hand on the Breville. On the Opera, a lever does it.</figcaption></figure>
+<h2>What we'd buy today</h2>
+<p>The Barista Express, if you like the idea of learning to make espresso. In December 2026 the Opera was on sale for about $50 less. That's a fair price if you want the lever. At its regular price, the Opera costs about $100 more than the Breville, and we wouldn't pay that much extra for a lever.</p>
+<p>One exception: if everyone in your house drinks lattes and nobody wants to learn to steam milk, buy the Touch. It was on sale for the same price as the Opera.</p>
+<h2>"La Specialista" is four different machines</h2>
+<p>This trips up a lot of shoppers. <a href="https://www.delonghi.com/en-us/c/coffee-e-espresso/coffee-machines/manual-espresso-machines/la-specialista">De'Longhi sells four</a>, and a review of one doesn't tell you much about the others:</p>
+<ul>
+<li><strong>Arte Evo:</strong> the cheapest. You pack the coffee and steam the milk by hand, like on the Breville.</li>
+<li><strong>Opera:</strong> a lever packs the coffee. You steam the milk.</li>
+<li><strong>Touch:</strong> the milk froths by itself.</li>
+<li><strong>Maestro:</strong> the top one. It costs about $300 more than the Breville even on sale.</li>
+</ul>
+<p>Older ones called Arte, Prestigio and just "La Specialista" still show up in stores. Look at the model number, not only the name. All of these have a grinder built in, and so does the Breville.</p>
+<h2>By hand or by lever</h2>
+<p>This is the biggest difference. Before the machine can brew, the ground coffee has to be pressed down flat in the handle. If it's lumpy or tilted, the water shoots through one side and the coffee comes out weak.</p>
+<p>On the Breville you do that yourself. You grind, level the coffee off with a little tool, press it down with the tamper and lock the handle in. It takes practice. Expect a mess and a few bad cups the first week. A lot of people enjoy it, and once you get the hang of it you know how to fix a bad cup.</p>
+<p>On <a href="https://www.delonghi.com/en-us/p/la-specialista-opera-la-specialista-opera-espresso-machine-with-cold-brew/EC9555M.html?pid=0132126084">the Opera</a>, you leave the handle in place and pull a lever. It presses about the same way every time, and less coffee ends up on the counter. If more than one person makes coffee at your house, that's worth something.</p>
+<h2>Milk</h2>
+<p>The Breville, the Opera and the Arte Evo all have a steam wand, a metal pipe that you hold in a pitcher of milk. You do the work. It takes a week or two to get smooth foam.</p>
+<p><a href="https://www.delonghi.com/en-us/p/la-specialista-touch-la-specialista-touch-espresso-machine-with-cold-brew/EC9455M.html">The Touch</a> does it for you. You pick one of five foam levels and one of four temperatures. If you mostly drink lattes and cappuccinos, this will make you happier than a lever will.</p>
+<h2>Will it fit under your cabinets?</h2>
+<figure><svg viewBox="0 0 560 226" width="100%" role="img" aria-label="Breville Barista Express is 15.9 inches tall and leaves about 2 inches under an 18-inch cabinet. The De'Longhi Opera is 17.5 inches tall and leaves half an inch." font-family="system-ui,sans-serif"><rect width="560" height="226" rx="14" fill="#f8fafc"/><text x="24" y="32" font-size="17" font-weight="700" fill="#0f172a">Room left under a normal 18-inch cabinet</text><text x="24" y="66" font-size="15" font-weight="700" fill="#0f172a">Barista Express</text><rect x="24" y="76" width="318" height="34" rx="5" fill="#ccfbf1" stroke="#0f766e"/><text x="36" y="98" font-size="15" fill="#0f172a">15.9 inches tall</text><text x="396" y="98" font-size="15" font-weight="700" fill="#166534">About 2 inches</text><text x="24" y="140" font-size="15" font-weight="700" fill="#0f172a">Opera</text><rect x="24" y="150" width="350" height="34" rx="5" fill="#fecaca" stroke="#b91c1c"/><text x="36" y="172" font-size="15" fill="#0f172a">17.5 inches tall</text><text x="396" y="172" font-size="15" font-weight="700" fill="#b91c1c">Half an inch</text><path d="M384 54V196" stroke="#0f172a" stroke-width="3" stroke-dasharray="7 5"/><text x="384" y="216" font-size="15" text-anchor="middle" fill="#0f172a">Cabinet</text></svg><figcaption>You add beans at the top of both, so either one has to slide out. The Opera is a tighter squeeze every time.</figcaption></figure>
+<h2>The small stuff</h2>
+<p>All the De'Longhi machines sold now have a cold brew button. The Breville doesn't, so you'd pour hot espresso over ice. The Breville has 16 grind settings and the Opera and Touch have 15, so that's a tie.</p>
+<p>The Breville's handle is 54 mm, the same as several other Breville machines. That makes it easy to find a different basket, tamper or funnel later. You won't need much, though. <a href="https://www.breville.com/en-us/product/bes870?sku=BES870XL">The box has four baskets</a>, a funnel, a tamper and a milk pitcher. We list the few extras we'd add in <a href="/coffee/what-to-buy-with-breville-barista-express">what to buy with a Barista Express</a>.</p>
+<h2>Is the cheap one, the Arte Evo, any good?</h2>
+<p>The <a href="https://www.amazon.com/s?k=De%27Longhi+La+Specialista+Arte+Evo+EC9255M&amp;tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="De'Longhi La Specialista Arte Evo">Arte Evo</a> was on sale for about $250 less than the Breville. It has only 8 grind settings, half of what the others have. That means you can go from too fast to too slow in one click, and there's nothing in between. <a href="https://www.tomsguide.com/home/coffee-makers/delonghi-la-specialista-arte-evo-review">Tom's Guide</a> liked the milk foam, but it points out that you get a one-year warranty and Breville gives you two.</p>
+<p>It's a good deal on sale. At its regular price it costs the same as the Barista Express, so buy the Breville.</p>
+<h2>The Breville's biggest problem</h2>
+<p>It won't help you. If you're in a hurry or half asleep, you still have to grind, level, press, brew, steam and wipe up. Be honest with yourself. If that sounds like a chore, you'll stop using it, and the Opera or the Touch is money better spent.</p>
+<p>If even those sound like too much, get a machine that does it all with one button. Our <a href="/coffee/delonghi-rivelia-vs-magnifica-evo">Rivelia vs Magnifica Evo</a> page covers two of them.</p>
+<h2>What other reviewers say</h2>
+<p><a href="https://tomscoffeecorner.com/delonghi-la-specialista-opera-vs-breville-barista-express-impress/">Tom's Coffee Corner</a> used the Opera next to a Barista Express Impress, which is the version of the Breville with its own lever. He called it a toss-up and leaned toward the Opera. He said it was quieter, but its lever feels cheap and the drip tray is too small.</p>
+<p><a href="https://www.coffeeness.de/en/delonghi-la-specialista-opera-review/">Coffeeness</a> calls the regular Barista Express the better pick on a budget. We'd add that if you want a lever, check the price of the Impress too.</p>
+<h2>Which one should you buy?</h2>
+<table><thead><tr><th>If this is you</th><th>Buy</th></tr></thead><tbody>
+<tr><td>You want to learn to make espresso</td><td>Barista Express</td></tr>
+<tr><td>You have low cabinets</td><td>Barista Express</td></tr>
+<tr><td>You want less mess, and it's on sale</td><td>Opera</td></tr>
+<tr><td>You mostly drink lattes</td><td>Touch</td></tr>
+<tr><td>You want to spend the least</td><td>Arte Evo, on sale only</td></tr>
 </tbody></table>
-<p>De'Longhi and Breville prices are from their own US stores: <a href="https://www.delonghi.com/en-us/c/coffee-e-espresso/coffee-machines/manual-espresso-machines/la-specialista">the La Specialista page</a> and <a href="https://www.breville.com/en-us/product/bes870?sku=BES870XL">the BES870 page</a>. The older models are from <a href="https://www.wholelattelove.com/blogs/comparisons/what-makes-the-la-specialista-line-special">Whole Latte Love's rundown</a>. The Maestro name covers more than one machine. An earlier one came with an automatic milk carafe, so go by the EC number and not the name.</p>
-<h2>Grind settings are where the cheap one saves money</h2>
-<figure><svg viewBox="0 0 560 290" width="100%" role="img" aria-label="Bar chart of grind settings. Barista Express has 16 at 699.95 dollars. La Specialista Opera has 15 at 649.95. Touch has 15 at 649.95. Arte Evo has 8 at 449.95." font-family="system-ui,sans-serif"><rect width="560" height="290" rx="14" fill="#f8fafc"/><text x="20" y="34" font-size="17" font-weight="700" fill="#0f172a">Grind settings and price, December 2026</text>
-<text x="20" y="74" font-size="15" fill="#0f172a">Barista Express</text><rect x="150" y="54" width="256" height="30" rx="5" fill="#0f766e"/><text x="392" y="75" text-anchor="end" font-size="16" font-weight="700" fill="#fff">16</text><text x="420" y="75" font-size="15" fill="#0f172a">$699.95</text>
-<text x="20" y="126" font-size="15" fill="#0f172a">Opera</text><rect x="150" y="106" width="240" height="30" rx="5" fill="#14b8a6"/><text x="376" y="127" text-anchor="end" font-size="16" font-weight="700" fill="#0f172a">15</text><text x="420" y="127" font-size="15" fill="#0f172a">$649.95 on sale</text>
-<text x="20" y="178" font-size="15" fill="#0f172a">Touch</text><rect x="150" y="158" width="240" height="30" rx="5" fill="#14b8a6"/><text x="376" y="179" text-anchor="end" font-size="16" font-weight="700" fill="#0f172a">15</text><text x="420" y="179" font-size="15" fill="#0f172a">$649.95 on sale</text>
-<text x="20" y="230" font-size="15" fill="#0f172a">Arte Evo</text><rect x="150" y="210" width="128" height="30" rx="5" fill="#fbbf24"/><text x="264" y="231" text-anchor="end" font-size="16" font-weight="700" fill="#0f172a">8</text><text x="420" y="231" font-size="15" fill="#0f172a">$449.95 on sale</text>
-<text x="20" y="270" font-size="14" fill="#334155">The Arte Evo has half the settings of the Barista Express.</text></svg><figcaption>Counts from Breville, De'Longhi and, for the Arte Evo, Tom's Guide.</figcaption></figure>
-<p>Settings matter because the grind controls how fast your shot runs. With 8 clicks, one move can take you from too fast to too slow with nothing between. With 15 or 16 you have a better chance of landing where you want. You can also change the dose a little, and on all of these you will need to.</p>
-<p>More settings on a spec sheet don't promise finer steps, though. Neither maker says how far the burrs move per click, so treat 15 and 16 as a tie. The gap that counts is between those and the Arte Evo.</p>
-<h2>Barista Express or Opera, by what bothers you</h2>
-<table><caption>The two closest machines, feature by feature</caption><thead><tr><th>If you care about</th><th>Barista Express</th><th>Opera</th><th>Better for it</th></tr></thead><tbody>
-<tr><td>Mess and tamping</td><td>Move the handle, tamp by hand</td><td>Pull a lever, same pressure each time</td><td>Opera</td></tr>
-<tr><td>Height under cabinets</td><td>15.9 in</td><td>17.5 in</td><td>Barista Express</td></tr>
-<tr><td>Iced coffee</td><td>Brew hot over ice</td><td>Cold brew setting</td><td>Opera</td></tr>
-<tr><td>Baskets in the box</td><td>One and two cup, single and dual wall</td><td>One and two cup, regular and pressurized</td><td>Tie</td></tr>
-<tr><td>Adding parts later</td><td>54 mm, the common Breville size</td><td>Basket size not on the US page</td><td>Barista Express</td></tr>
-<tr><td>Paying less today</td><td>$699.95</td><td>$649.95</td><td>Opera, by $50</td></tr>
-</tbody></table>
-<p>Height settles it in many kitchens. Under a standard 18-inch wall cabinet the Opera leaves half an inch, and the Breville about two. You fill the beans from the top of both, so expect to slide either one out, but the Opera has almost no room at all.</p>
-<p>Watch that $50, too. It is a sale price. At the Opera's $799.95 list price the Breville is $100 cheaper, and the lever would have to be worth that to you.</p>
-<h2>Who should buy the Breville</h2>
-<p>Someone who thinks making the coffee is half the fun. You grind <a href="https://www.breville.com/en-us/product/bes870?sku=BES870XL">18 grams</a> into a 54 mm handle, trim it with the supplied tool, tamp it and steam milk with a hand wand. The box includes a dosing funnel, a jug and all four baskets, so there is little else to buy. When your shots stop improving, plenty of 54 mm parts fit it. We list the few worth having in <a href="/coffee/what-to-buy-with-breville-barista-express">what to buy with a Barista Express</a>.</p>
-<p>Don't buy it expecting quick drinks. You do every step, and the first week's coffee will be uneven.</p>
-<h2>Who should buy a De'Longhi</h2>
-<h3>Opera: you dread the tamping part</h3>
-<p>The handle stays put while a <a href="https://www.delonghi.com/en-us/p/la-specialista-opera-la-specialista-opera-espresso-machine-with-cold-brew/EC9555M.html?pid=0132126084">lever presses the coffee</a>. That removes the step beginners most often get wrong, along with a good share of the loose grounds. Milk is still up to you.</p>
-<h3>Touch: you want lattes without learning to steam</h3>
-<p>Its wand works by itself, with <a href="https://www.delonghi.com/en-us/p/la-specialista-touch-la-specialista-touch-espresso-machine-with-cold-brew/EC9455M.html">five froth levels and four temperatures</a>, for dairy or plant milk. If milk is most of what you drink, this beats both machines in the headline, and it costs the same as the Opera while both are on sale.</p>
-<h3>Arte Evo: you want to spend $450</h3>
-<p>You save $250 against the Breville and get a cold brew setting. You give up half the grind settings, and you still tamp by hand. <a href="https://www.tomsguide.com/home/coffee-makers/delonghi-la-specialista-arte-evo-review">Tom's Guide</a> liked its foam but found the wand sits low, and noted a one-year warranty where Breville gives two. At its full $699.95 list price, buy the Breville.</p>
-<h2>What about the original EC9335M?</h2>
-<p>It has the lever, and it was the machine most older reviews mean by "La Specialista". Buy one only if it is cheap, complete and working in front of you. Ask for the handle, every basket and the water tank, because those are what go missing. For the same lever with a current warranty, the Opera is the one to get.</p>
-<p>If pressing one button is the real dream, choose none of these. A fully automatic machine such as the De'Longhi Magnifica Evo grinds, tamps and brews by itself. See <a href="/coffee/delonghi-rivelia-vs-magnifica-evo">Rivelia vs Magnifica Evo</a>.</p>
 <p><a class="amazon-price-button" href="https://www.amazon.com/dp/B00CH9QWOU?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Breville Barista Express BES870XL">See the Breville Barista Express on Amazon</a></p>
+<p><a class="amazon-price-button" href="https://www.amazon.com/s?k=De%27Longhi+La+Specialista+Opera+EC9555M&amp;tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="De'Longhi La Specialista Opera EC9555M">Search Amazon for the La Specialista Opera</a></p>
 `,
   },
   {
@@ -192,12 +189,12 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
     slug: '1zpresso-jx-pro-vs-comandante-c40',
     modifiedDate: '2026-10-16',
     silo: 'coffee',
-    title: "1Zpresso JX-Pro Replacement: J-Ultra, K6 or Comandante C40?",
-    description: "The 1Zpresso JX-Pro is off sale. See what replaces it, when a used one is worth buying, and how to turn your old settings into J-Ultra or K6 clicks today.",
-    ogTitle: "1Zpresso JX-Pro Replacement: J-Ultra, K6 or C40 Compared",
-    ogDescription: "The 1Zpresso JX-Pro is off sale. See what replaces it, when a used one is worth buying, and how to turn your old settings into J-Ultra or K6 clicks today.",
-    twitterTitle: "1Zpresso JX-Pro Replacement: J-Ultra, K6 or C40 Compared",
-    twitterDescription: "The 1Zpresso JX-Pro is off sale. See what replaces it, when a used one is worth buying, and how to turn your old settings into J-Ultra or K6 clicks today.",
+    title: "1Zpresso JX-Pro vs Comandante C40: Which Should You Buy Now?",
+    description: "The JX-Pro is better for espresso and the C40 is better for pour-over, but you can't buy a JX-Pro new. See what replaced it and if a used one is worth it.",
+    ogTitle: "1Zpresso JX-Pro vs Comandante C40: Which to Buy Now",
+    ogDescription: "The JX-Pro is better for espresso and the C40 is better for pour-over, but you can't buy a JX-Pro new. See what replaced it and if a used one is worth it.",
+    twitterTitle: "1Zpresso JX-Pro vs Comandante C40: Which to Buy Now",
+    twitterDescription: "The JX-Pro is better for espresso and the C40 is better for pour-over, but you can't buy a JX-Pro new. See what replaced it and if a used one is worth it.",
     heroImage: {
       src: '/images/coffee/coffee-brewing-tools.svg',
       alt: 'An illustrated arrangement of coffee beans, a hand grinder, and a gooseneck kettle.',
@@ -206,66 +203,43 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
     },
     bodyHtml: `
 <p><em>Affiliate disclosure: BestPickZone earns a commission on qualifying purchases made through links on this page, at no extra cost to you.</em></p>
-<p>The closest replacement for a 1Zpresso JX-Pro is the <a href="https://www.amazon.com/dp/B0CLRYHX1Z?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="1Zpresso J-Ultra" data-pick-name="1Zpresso J-Ultra" data-pick-label="Closest JX-Pro replacement" data-pick-note="8 microns a click, against 12.5 on the JX-Pro.">1Zpresso J-Ultra</a>. It has the same 48 mm burr width, a finer click and a dial on the outside. A used JX-Pro is worth buying only if it costs less than a new <a href="https://www.amazon.com/dp/B09WH9JKY1?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="KINGrinder K6" data-pick-name="KINGrinder K6" data-pick-label="Lowest price new" data-pick-note="Listed at £99 by the maker, with a 16 micron click.">KINGrinder K6</a>. Choose the <a href="https://www.amazon.com/dp/B09X2Z681D?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Comandante C40 MK4 Nitro Blade" data-pick-name="Comandante C40 MK4" data-pick-label="Best for filter coffee" data-pick-note="Its maker publishes a click range for five ways to brew.">Comandante C40</a> when you mostly make filter coffee and like following recipes written in clicks.</p>
-<h2>Old grinder, new choices</h2>
-<p>1Zpresso's own shop page now shows only the folding-handle <a href="https://1zpresso.coffee/product/jxpro/">JX-Pro S</a>, marked "out of stock and unavailable". It names no replacement, so here are the likely ones side by side.</p>
-<table><caption>The JX-Pro beside what you can buy instead</caption><thead><tr><th></th><th>JX-Pro (used)</th><th>J-Ultra</th><th>KINGrinder K6</th><th>Comandante C40 MK4</th></tr></thead><tbody>
-<tr><td><strong>Burr movement per click</strong></td><td>12.5 microns</td><td>8 microns</td><td>16 microns</td><td>30 microns</td></tr>
-<tr><td><strong>Clicks in a full turn</strong></td><td>40</td><td>100</td><td>Not on the maker's page</td><td>Not in the maker's FAQ</td></tr>
-<tr><td><strong>Where you adjust it</strong></td><td>Dial on top</td><td>Dial on the outside</td><td>Dial on the outside</td><td>Underneath, with the jar off</td></tr>
-<tr><td><strong>Beans it holds</strong></td><td>30 to 35 g</td><td>35 to 40 g</td><td>25 to 30 g</td><td>Jar holds 40 g</td></tr>
-<tr><td><strong>Weight</strong></td><td>780 g</td><td>About 685 g</td><td>Not on the maker's page</td><td>Not on the maker's page</td></tr>
-<tr><td><strong>Catch cup</strong></td><td>Screws on</td><td>Magnetic</td><td>Not on the maker's page</td><td>Plastic jar, plus a glass one</td></tr>
-<tr><td><strong>Price new</strong></td><td>None</td><td>$199</td><td>£99</td><td>€259</td></tr>
-</tbody></table>
-<p>The JX-Pro column comes from 1Zpresso's <a href="https://1zpresso.coffee/j/">J-series comparison</a> and <a href="https://1zpresso.coffee/manual-jxpro-en/">manual</a>, and the J-Ultra column from <a href="https://1zpresso.coffee/j-ultra/">its own page</a> and <a href="https://1zpresso.coffee/manual-jultra-en/">manual</a>. The C40 click size is the one <a href="https://prima-coffee.com/equipment/comandante/1960-coman-sp">Prima Coffee</a> gives. <a href="https://www.kingrinder.com/store/products/k6">KINGrinder</a> and <a href="https://comandantegrinder.com/products/c40-mk4-nitro-blade-black">Comandante</a> list the prices shown, in pounds and euros, and <a href="https://1zpresso.coffee/product/jultra/">1Zpresso</a> asks $199 before tax. KINGrinder's own shop was out of stock in December 2026, so you may need another seller. Compare US prices on the day you buy.</p>
-<h2>Moving your JX-Pro settings to a new grinder</h2>
-<p>You spent months learning your numbers. Don't start from zero. One full turn of the JX-Pro moves the burr half a millimeter, so any setting can be turned into a distance, and then into clicks on the next grinder.</p>
-<table><caption>The same burr distance in clicks</caption><thead><tr><th>JX-Pro, from zero</th><th>JX-Pro clicks</th><th>Distance</th><th>J-Ultra clicks</th><th>K6 clicks</th></tr></thead><tbody>
-<tr><td>1 turn</td><td>40</td><td>0.50 mm</td><td>63</td><td>31</td></tr>
-<tr><td>1½ turns</td><td>60</td><td>0.75 mm</td><td>94</td><td>47</td></tr>
-<tr><td>2 turns</td><td>80</td><td>1.00 mm</td><td>125</td><td>63</td></tr>
-<tr><td>2½ turns</td><td>100</td><td>1.25 mm</td><td>156</td><td>78</td></tr>
-<tr><td>3 turns</td><td>120</td><td>1.50 mm</td><td>188</td><td>94</td></tr>
-</tbody></table>
-<p>For a setting in between, multiply your JX-Pro clicks by 12.5, then divide by 8 for the J-Ultra or 16 for the K6. Say you brew at 1 turn plus 6 clicks. That is 46 clicks, or 575 microns, which is 72 clicks on a J-Ultra.</p>
-<p>Use the answer for the first cup only. The burrs have different teeth, so the same gap won't give the same coffee. Zero matters too. 1Zpresso puts it where the handle starts to turn with resistance, not where the dial jams tight. If your old zero was off, everything you convert will be off by the same amount.</p>
-<h2>When a used JX-Pro is a good buy</h2>
-<p>Its click is finer than a new K6's, and that doesn't change with age. The burrs can wear, though, which is why you ask for photos. You also lose the shop. A private sale usually has no return, and spare parts are a question for 1Zpresso.</p>
-<p>So let the price decide:</p>
+<p>The JX-Pro is the better hand grinder for espresso, and the Comandante C40 is the better one for pour-over and French press. The catch is that 1Zpresso no longer has the JX-Pro for sale. So if you make espresso, buy the <a href="https://www.amazon.com/dp/B0CLRYHX1Z?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="1Zpresso J-Ultra" data-pick-name="1Zpresso J-Ultra" data-pick-label="Best for espresso" data-pick-note="From the maker of the JX-Pro, with smaller steps between settings.">1Zpresso J-Ultra</a>, which is the closest thing to a new JX-Pro and does the job better. If you mostly make pour-over, buy the <a href="https://www.amazon.com/dp/B09X2Z681D?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Comandante C40 MK4 Nitro Blade" data-pick-name="Comandante C40 MK4" data-pick-label="Best for pour-over" data-pick-note="Its maker gives you a starting setting for five kinds of coffee.">Comandante C40</a>.</p>
+<figure><img src="/images/guides/jx-pro-hand-coffee-grinder.webp" width="1200" height="800" alt="Two hands using a metal hand coffee grinder, one holding the body and the other turning the crank"/><figcaption>These grinders have no motor. You pour in beans for a cup or two and turn the crank.</figcaption></figure>
+<h2>What we'd buy today</h2>
+<p>The J-Ultra. 1Zpresso charged about $200 for it in December 2026. Comandante's own store charges quite a bit more for the C40, so you'd be paying extra for a grinder that's harder to use for espresso. That only makes sense if you don't make espresso.</p>
+<p>If you already have a JX-Pro and it works, keep it. None of these is a big enough step up to pay for.</p>
+<h2>Why the JX-Pro beats the C40 for espresso</h2>
+<p>You set a hand grinder by turning a dial that clicks. Each click moves the grinding parts a tiny bit closer together or farther apart. With espresso, one tiny move can change the pour from too fast to too slow. So you want small clicks.</p>
+<p>The C40's clicks are more than twice as big as the JX-Pro's. <a href="https://comandantegrinder.com/pages/faq">Comandante</a> says to use clicks 7 to 13 for espresso, which gives you only seven choices. If 9 runs too fast and 8 clogs up, there's nothing in between.</p>
+<figure><svg viewBox="0 0 560 230" width="100%" role="img" aria-label="Size of one click on four hand grinders. The J-Ultra has the smallest click and is easiest for espresso. The JX-Pro is next, then the KINGrinder K6. The C40 has the largest click and is hard to use for espresso." font-family="system-ui,sans-serif"><rect width="560" height="230" rx="14" fill="#f8fafc"/><text x="24" y="34" font-size="16" font-weight="700" fill="#0f172a">How big is one click? Smaller is better for espresso</text><text x="24" y="74" font-size="15" fill="#0f172a">J-Ultra</text><rect x="170" y="54" width="64" height="28" rx="5" fill="#99f6e4" stroke="#0f766e"/><text x="246" y="74" font-size="15" font-weight="700" fill="#0f172a">Easiest for espresso</text><text x="24" y="116" font-size="15" fill="#0f172a">JX-Pro</text><rect x="170" y="96" width="100" height="28" rx="5" fill="#99f6e4" stroke="#0f766e"/><text x="282" y="116" font-size="15" font-weight="700" fill="#0f172a">Good for espresso</text><text x="24" y="158" font-size="15" fill="#0f172a">KINGrinder K6</text><rect x="170" y="138" width="128" height="28" rx="5" fill="#fef3c7" stroke="#b45309"/><text x="310" y="158" font-size="15" font-weight="700" fill="#0f172a">OK for espresso</text><text x="24" y="200" font-size="15" fill="#0f172a">C40</text><rect x="170" y="180" width="240" height="28" rx="5" fill="#fecaca" stroke="#b91c1c"/><text x="422" y="200" font-size="15" font-weight="700" fill="#0f172a">Hard</text></svg><figcaption>Based on click sizes from 1Zpresso, KINGrinder and Prima Coffee.</figcaption></figure>
+<p>Comandante does sell a fix, a part called Red Clix that <a href="https://prima-coffee.com/equipment/comandante/1960-coman-sp">cuts each click in half</a>. Even with it, the clicks are bigger than the JX-Pro's, and you've spent more money.</p>
+<h2>Why the C40 is still great for pour-over</h2>
+<p>Pour-over coffee is less picky. Comandante's range for it runs from click 18 all the way to 35, so there's plenty of room. French press is 25 to 35. You can start in the middle and get a decent cup the first day, and a lot of coffee recipes are written in C40 clicks.</p>
+<p>You do have to count. The C40 has no numbers. You take off the jar, turn a wheel underneath and count clicks from fully closed. The JX-Pro has a dial on top and the J-Ultra has one on the outside, which is a lot easier if you change settings often.</p>
+<h2>The J-Ultra's biggest problem</h2>
+<p>It's not the best choice for pour-over. <a href="https://coffeechronicler.com/gear/grinders/manual/best-manual-coffee-grinder/">The Coffee Chronicler</a> makes it his top hand grinder for espresso but says it's "not great" for pour-over and makes a more watery cup. He says the C40 makes good coffee both ways. He also finds the C40 slow and too wide for small hands.</p>
+<p>That matches our split. Buy for the coffee you make most mornings, not the one you make twice a month.</p>
+<h2>Should you buy a used JX-Pro?</h2>
+<p>Only if it's cheap. You can get a new <a href="https://www.amazon.com/dp/B09WH9JKY1?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="KINGrinder K6" data-pick-name="KINGrinder K6" data-pick-label="Lowest price new" data-pick-note="Bigger clicks than the J-Ultra, but still smaller than the C40.">KINGrinder K6</a> for a lot less than a J-Ultra, and it comes with a store you can return it to. If the used JX-Pro costs about the same as a new K6, get the K6. If it's well under that, go for it, but ask the seller for these first:</p>
 <ul>
-<li><strong>Well under a new K6:</strong> worth it, if it passes the checks below.</li>
-<li><strong>About the same as a new K6:</strong> buy the K6. The finer click is not worth giving up a return window.</li>
-<li><strong>Close to a new J-Ultra:</strong> no. The J-Ultra clicks finer, holds about 5 g more and weighs around 95 g less.</li>
+<li>A photo of the name on the body. The plain JX looks almost the same, but it has bigger clicks and was made for pour-over.</li>
+<li>A photo looking down inside, with a light on it, so you can check the metal grinding parts for chips and rust.</li>
+<li>A short video of the crank turning with no beans in it. It should spin freely without scraping.</li>
 </ul>
-<p>Those limits are our judgment, not a market price. Ask the seller for four things before you pay:</p>
-<ol>
-<li>A photo of the name on the body. The JX has 30 clicks a turn and was made for pour-over, and it looks much like the Pro.</li>
-<li>A photo of the dial at zero, with the handle on.</li>
-<li>A photo down into the burrs, lit from above, so you can see chips or rust.</li>
-<li>A short video of the handle turning empty at a coarse setting. It should spin freely with no scraping.</li>
-</ol>
-<h2>When the C40 makes more sense</h2>
-<p>The C40 has no numbers on it. You take off the jar, turn the wheel under the burr and count. That sounds worse than a dial, and for espresso twice a day it is. For filter coffee it has one big advantage: Comandante publishes ranges in clicks, and you can start inside them on day one.</p>
-<figure><svg viewBox="0 0 560 330" width="100%" role="img" aria-label="Comandante's starting click ranges for the C40. Ibrik 3 to 8, espresso 7 to 13, stovetop pot 14 to 20, pour-over 18 to 35, French press 25 to 35." font-family="system-ui,sans-serif"><rect width="560" height="330" rx="14" fill="#f8fafc"/><text x="20" y="32" font-size="17" font-weight="700" fill="#0f172a">C40 starting ranges, in clicks from zero</text>
-<path d="M160 52V276M260 52V276M360 52V276M460 52V276" stroke="#cbd5e1" stroke-width="1.5"/><path d="M160 276H520" stroke="#64748b" stroke-width="2"/>
-<g font-size="15" fill="#0f172a"><text x="20" y="80">Ibrik</text><text x="20" y="123">Espresso</text><text x="20" y="166">Stovetop pot</text><text x="20" y="209">Pour-over</text><text x="20" y="252">French press</text></g>
-<g fill="#0f766e"><rect x="190" y="62" width="50" height="26" rx="5"/><rect x="230" y="105" width="60" height="26" rx="5" fill="#b45309"/><rect x="300" y="148" width="60" height="26" rx="5"/><rect x="340" y="191" width="170" height="26" rx="5"/><rect x="410" y="234" width="100" height="26" rx="5"/></g>
-<g font-size="15" font-weight="700" fill="#0f172a" stroke="#f8fafc" stroke-width="6" paint-order="stroke"><text x="248" y="80">3 to 8</text><text x="298" y="123">7 to 13</text><text x="368" y="166">14 to 20</text><text x="332" y="209" text-anchor="end">18 to 35</text><text x="402" y="252" text-anchor="end">25 to 35</text></g>
-<g font-size="14" fill="#0f172a" text-anchor="middle"><text x="160" y="296">0</text><text x="260" y="296">10</text><text x="360" y="296">20</text><text x="460" y="296">30</text><text x="340" y="318">clicks</text></g></svg><figcaption>Ranges from Comandante's FAQ. Espresso gets only seven settings, from 7 to 13. Pour-over gets eighteen.</figcaption></figure>
-<p>That chart also shows the weak spot. <a href="https://comandantegrinder.com/pages/faq">Comandante's FAQ</a> gives espresso clicks 7 to 13, which is seven places to stop. If click 9 runs too fast and click 8 chokes the machine, you change the dose instead of the grind. Comandante makes a part called Red Clix for this. It <a href="https://prima-coffee.com/equipment/comandante/1960-coman-sp">halves each click</a>, from 30 microns to 15. Clicks counted on a Red Clix grinder don't match a standard recipe, so ask which one is fitted before you buy a C40 secondhand.</p>
-<p>To find zero, hold the C40 on its side with the burrs open, so the handle drops to six o'clock. Close it a click at a time. The first click where the handle no longer falls is zero. Do it once after every deep clean.</p>
-<h2>Who should pick what</h2>
-<table><caption>From how you brew to what to buy</caption><thead><tr><th>You are</th><th>Get</th><th>Why</th></tr></thead><tbody>
-<tr><td>A happy JX-Pro owner</td><td>Nothing</td><td>None of these is a big enough change to pay for</td></tr>
-<tr><td>Making espresso by hand every day</td><td>J-Ultra</td><td>Smallest click here, and you can see the dial while you turn it</td></tr>
-<tr><td>Starting out on a small budget</td><td>K6</td><td>The lowest maker's price here, and you still get a dial on the outside</td></tr>
-<tr><td>Brewing V60 or French press, rarely espresso</td><td>C40</td><td>Wide published ranges, and a lidded glass jar for tomorrow's beans</td></tr>
-<tr><td>Making four or more coffees each morning</td><td>An electric grinder</td><td>No hand grinder here takes much over 40 g at a time</td></tr>
+<h2>Moving your old settings to a new grinder</h2>
+<p>You don't have to start over. Count your JX-Pro clicks from fully closed. For a J-Ultra, multiply by 1.6. For a K6, multiply by 0.8. So 40 clicks on the old one is about 64 on a J-Ultra or 32 on a K6.</p>
+<p>Use that for your first cup, then adjust by taste. The grinding parts aren't shaped the same, so the coffee won't match exactly.</p>
+<h2>Pick by the coffee you make</h2>
+<table><thead><tr><th>What you make</th><th>Buy</th></tr></thead><tbody>
+<tr><td>Espresso every day</td><td>J-Ultra</td></tr>
+<tr><td>Pour-over or French press</td><td>Comandante C40</td></tr>
+<tr><td>A little of both on a budget</td><td>KINGrinder K6</td></tr>
+<tr><td>Four or more cups at once</td><td>An electric grinder</td></tr>
+<tr><td>You own a working JX-Pro</td><td>Keep it</td></tr>
 </tbody></table>
-<p>Black C40s were out of stock at Comandante's own store when we looked on December 30, 2026. Other colors have their own pages there, so check those before paying a reseller extra.</p>
-<p>If the budget is the sticking point, our <a href="/coffee/timemore-chestnut-c3-vs-kingrinder-k6">Timemore C3 and KINGrinder K6 comparison</a> stays at the cheaper end. Pairing the grinder with a Gaggia? The <a href="/coffee/best-espresso-grinders-gaggia-classic-pro">Gaggia grinder guide</a> draws the J-Ultra and K6 clicks side by side.</p>
+<p>That fourth line matters. Every one of these holds about 40 grams of beans at most, which is two or three cups. If you're making coffee for a family, you'll be cranking and refilling. For the cheap end, see <a href="/coffee/timemore-chestnut-c3-vs-kingrinder-k6">Timemore C3 vs KINGrinder K6</a>. For electric ones, see our <a href="/coffee/best-espresso-grinders-gaggia-classic-pro">espresso grinder picks for the Gaggia</a>.</p>
 <p><a class="amazon-price-button" href="https://www.amazon.com/dp/B0CLRYHX1Z?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="1Zpresso J-Ultra">See the 1Zpresso J-Ultra on Amazon</a></p>
+<p><a class="amazon-price-button" href="https://www.amazon.com/dp/B09X2Z681D?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Comandante C40 MK4 Nitro Blade">See the Comandante C40 on Amazon</a></p>
 `,
   },
   {
@@ -509,15 +483,15 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
   {
     slug: 'baratza-encore-esp-vs-fellow-opus-2',
     silo: 'coffee',
-    title: "Baratza Encore ESP vs Fellow Opus 2: Settings, Price and Bean Changes",
+    title: "Baratza Encore ESP vs Fellow Opus 2: Which Grinder Should You Buy?",
     description:
-      "Encore ESP or Opus 2? Both cost $199.95. Compare starting settings for six brews, a decaf swap step by step, height under cabinets and grinding time.",
-    ogTitle: "Encore ESP vs Opus 2: Settings Chart, Price and Daily Use",
+      "The Encore ESP is the better buy for espresso. Get the Opus 2 if you also make drip or switch beans a lot. They cost the same, so here's how to decide.",
+    ogTitle: "Encore ESP vs Opus 2: Which Grinder Should You Buy?",
     ogDescription:
-      "Encore ESP or Opus 2? Both cost $199.95. Compare starting settings for six brews, a decaf swap step by step, height under cabinets and grinding time.",
-    twitterTitle: "Encore ESP vs Opus 2: Settings Chart, Price and Daily Use",
+      "The Encore ESP is the better buy for espresso. Get the Opus 2 if you also make drip or switch beans a lot. They cost the same, so here's how to decide.",
+    twitterTitle: "Encore ESP vs Opus 2: Which Grinder Should You Buy?",
     twitterDescription:
-      "Encore ESP or Opus 2? Both cost $199.95. Compare starting settings for six brews, a decaf swap step by step, height under cabinets and grinding time.",
+      "The Encore ESP is the better buy for espresso. Get the Opus 2 if you also make drip or switch beans a lot. They cost the same, so here's how to decide.",
     heroImage: {
       src: '/images/coffee/coffee-brewing-tools.svg',
       alt: 'An illustrated arrangement of coffee beans, a hand grinder, and a gooseneck kettle.',
@@ -526,65 +500,43 @@ export const coffeeComparisonArticles: HtmlComparisonArticle[] = [
     },
     bodyHtml: `
 <p><em>Affiliate disclosure: BestPickZone earns a commission on qualifying purchases made through links on this page, at no extra cost to you.</em></p>
-<p>For espresso only, buy the <a href="https://www.amazon.com/dp/B0BW272XCV?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Baratza Encore ESP" data-pick-name="Baratza Encore ESP" data-pick-label="Best for espresso only" data-pick-note="Its 20 finest settings are kept for espresso.">Baratza Encore ESP</a>. Its 20 finest clicks are all for espresso, so you can write a number down and go back to it. For espresso in the morning and filter coffee later, buy the <a href="https://www.amazon.com/dp/B0GSC9FK2S?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Fellow Opus 2" data-pick-name="Fellow Opus 2" data-pick-label="Best for espresso and filter" data-pick-note="Takes up to 100 g a load and has a separate cup for each kind of coffee.">Fellow Opus 2</a>. You load only the beans you need, so there is nothing to empty when you switch. Price won't settle it: both were $199.95 from their makers in December 2026.</p>
-<h2>Same price, different jobs</h2>
-<table><caption>Encore ESP and Opus 2, spec by spec</caption><thead><tr><th></th><th>Baratza Encore ESP</th><th>Fellow Opus 2</th></tr></thead><tbody>
-<tr><td><strong>Maker's price, December 2026</strong></td><td>$199.95</td><td>$199.95 in black, $249.95 with walnut</td></tr>
-<tr><td><strong>Burrs</strong></td><td>40 mm steel cone</td><td>48 mm steel cone</td></tr>
-<tr><td><strong>Adjustment</strong></td><td>40 clicks, by turning the hopper</td><td>Stepless dial on the side</td></tr>
-<tr><td><strong>Espresso range</strong></td><td>Settings 1 to 20</td><td>About 0 to 2 on the dial</td></tr>
-<tr><td><strong>Beans it holds</strong></td><td>8 oz hopper</td><td>100 g load bin</td></tr>
-<tr><td><strong>Espresso cup</strong></td><td>24 g, fits 54 mm, 58 mm adapter included</td><td>30 g, fits 54 mm and 58 mm</td></tr>
-<tr><td><strong>Width, depth, height</strong></td><td>4.7 x 6.3 x 13.8 in</td><td>5.1 x 8.1 x 10.5 in</td></tr>
-<tr><td><strong>Room above it under an 18 in cabinet</strong></td><td>4.2 in</td><td>7.5 in</td></tr>
-<tr><td><strong>Warranty</strong></td><td>1 year</td><td>2 years</td></tr>
+<p>If espresso is the main thing you make, buy the <a href="https://www.amazon.com/dp/B0BW272XCV?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Baratza Encore ESP" data-pick-name="Baratza Encore ESP" data-pick-label="Best for espresso" data-pick-note="Half of its 40 settings are just for espresso.">Baratza Encore ESP</a>. Its settings click into place and have numbers, so when you get a good cup you can write the number down and hit it again tomorrow. If you go back and forth between espresso and regular coffee, buy the <a href="https://www.amazon.com/dp/B0GSC9FK2S?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Fellow Opus 2" data-pick-name="Fellow Opus 2" data-pick-label="Best if you switch coffees" data-pick-note="You load only the beans you need, so there is nothing to empty.">Fellow Opus 2</a> instead. It's much less work when you change beans.</p>
+<figure><img src="/images/guides/encore-esp-vs-opus-2-hopper-or-single-dose.webp" width="1200" height="800" alt="One coffee grinder with a clear bin full of beans on top, next to a shorter grinder being filled from a small cup"/><figcaption>Some people fill the grinder once a week. Others add just enough beans for each cup. That habit decides this one.</figcaption></figure>
+<h2>What we'd buy today</h2>
+<p>The Encore ESP, for most people who own an espresso machine. The makers charged the same for both in December 2026, about $200, so neither one is a bargain next to the other. If you find one marked down $30 or more, that's a fair reason to lean its way. It's not a reason to buy the wrong kind of grinder.</p>
+<p>One exception: if somebody in the house drinks decaf, get the Opus 2 at the same price. You'll see why below.</p>
+<h2>Numbers you can repeat</h2>
+<p>This is the main reason we picked the Encore ESP. Espresso is fussy about grind. A little too coarse and the water runs through fast and tastes sour. A little too fine and it barely drips. You'll spend your first week or two making small changes, and it helps a lot to know where you were.</p>
+<p>The Encore ESP has 40 settings, and the 20 finest ones are for espresso. <a href="https://assets.breville.com/ZCG495/manual-encoreesp-v1-0-en-010923.pdf">Baratza's manual</a> says to start at 15. If the coffee runs too fast, try 14, then 13. You can also ask for help online by saying "I'm on 12," and other owners will know what you mean.</p>
+<p>The Opus 2 has a smooth dial with no clicks. <a href="https://fellowproducts.com/products/opus-2-conical-burr-grinder">Fellow</a> says most people's espresso falls between 0 and 2, so all your changes happen in one small part of the dial. You can stop anywhere, and that lets you make tinier changes than the Encore can. It's just harder to find the same spot again. Take a picture of the dial when you like the coffee.</p>
+<h2>Switching beans</h2>
+<p>Here the Opus 2 is clearly better. You pour in enough beans for one cup or one pot, it grinds them, and it shuts itself off. There's nothing left on top to deal with.</p>
+<p>The Encore ESP has a hopper, which is the clear bin on top that holds up to 8 ounces of beans. That's handy if you drink the same coffee every day. When someone wants decaf, though, you have to get the regular beans out first.</p>
+<figure><svg viewBox="0 0 560 236" width="100%" role="img" aria-label="Switching to decaf. On the Encore ESP with a full hopper: empty the beans, clear the old grounds, pour in decaf, then grind. On the Opus 2: weigh the decaf, then grind." font-family="system-ui,sans-serif"><rect width="560" height="236" rx="14" fill="#f8fafc"/><text x="24" y="34" font-size="17" font-weight="700" fill="#0f172a">Switching to decaf</text><text x="24" y="66" font-size="15" font-weight="700" fill="#0f172a">Encore ESP with a full hopper</text><rect x="24" y="78" width="118" height="44" rx="5" fill="#fef3c7" stroke="#b45309"/><text x="83" y="105" font-size="15" text-anchor="middle" fill="#0f172a">Empty beans</text><rect x="154" y="78" width="118" height="44" rx="5" fill="#fef3c7" stroke="#b45309"/><text x="213" y="105" font-size="15" text-anchor="middle" fill="#0f172a">Clear grinder</text><rect x="284" y="78" width="118" height="44" rx="5" fill="#fef3c7" stroke="#b45309"/><text x="343" y="105" font-size="15" text-anchor="middle" fill="#0f172a">Add decaf</text><rect x="414" y="78" width="118" height="44" rx="5" fill="#fef3c7" stroke="#b45309"/><text x="473" y="105" font-size="15" text-anchor="middle" fill="#0f172a">Grind</text><text x="24" y="158" font-size="15" font-weight="700" fill="#0f172a">Opus 2</text><rect x="24" y="170" width="118" height="44" rx="5" fill="#ccfbf1" stroke="#0f766e"/><text x="83" y="197" font-size="15" text-anchor="middle" fill="#0f172a">Weigh decaf</text><rect x="154" y="170" width="118" height="44" rx="5" fill="#ccfbf1" stroke="#0f766e"/><text x="213" y="197" font-size="15" text-anchor="middle" fill="#0f172a">Grind</text><text x="296" y="197" font-size="15" font-weight="700" fill="#166534">Less to do every time</text></svg><figcaption>Tomorrow you'd do the top row again to go back to regular.</figcaption></figure>
+<p>You can weigh out one dose at a time for the Encore too, and plenty of people do. You'd still have to turn it off yourself. On either grinder, a bit of the old coffee stays inside. If a cup really has to be decaf, grind a small spoonful of the new beans first and throw it out.</p>
+<h2>Regular coffee, too</h2>
+<p>Both will grind for drip, pour-over and French press. Baratza gives you starting numbers for those: 28 for a drip machine and 32 for a French press. Fellow prints a picture guide on the lid.</p>
+<p>The trouble with one grinder for two jobs is going back. You leave 15, make a pot at 28, and then have to return to 15 tomorrow. The Encore's clicks make that easy. The Opus 2 has a separate cup for espresso and for everything else, and it takes up to 100 grams of beans, enough for a big pot.</p>
+<h2>Size, speed and the other small stuff</h2>
+<p>The Opus 2 is about 3 inches shorter. Under a normal 18-inch cabinet you'd have around 7 inches above it, and only about 4 above the Encore, so you'd pull the Encore forward to fill it. The Opus 2 sticks out about 2 inches farther from the wall.</p>
+<p>Speed is a tie. Either one grinds enough for an espresso in roughly 10 seconds. Both come with a cup that fits the two common espresso handle sizes, 54 mm and 58 mm. Fellow covers the Opus 2 for two years and Baratza covers the Encore ESP for one.</p>
+<h2>The Encore's biggest problem</h2>
+<p>Sometimes the setting you want is between two clicks. At 14 the coffee runs a little fast and at 13 it's a little slow. There's no 13 and a half. The usual fix is to stay on 13 and use a bit less coffee, about half a gram. That works, but it annoys some people enough to buy a different grinder.</p>
+<p>The Opus 2 has its own mess to deal with. <a href="https://balancejournal.co/food-drink/fellow-opus-review">Balance Journal's reviewer</a>, who bought one, says to expect a ring of fine coffee on the counter after most uses.</p>
+<h2>What other reviewers say</h2>
+<p>Balance Journal picks the Encore ESP for espresso and the Opus 2 for doing a bit of everything. <a href="https://www.brewsift.com/compare/baratza-encore-esp-vs-fellow-opus">BrewSift</a> calls it a tie overall but gives the Encore a small edge on espresso. We agree with both. These two are close, and what you drink matters more than any score.</p>
+<h2>Which one is yours?</h2>
+<table><thead><tr><th>If this is you</th><th>Buy</th></tr></thead><tbody>
+<tr><td>Espresso or lattes, same beans every day</td><td>Encore ESP</td></tr>
+<tr><td>New to espresso and want simple numbers</td><td>Encore ESP</td></tr>
+<tr><td>Espresso and regular coffee in one house</td><td>Opus 2</td></tr>
+<tr><td>Regular in the morning, decaf at night</td><td>Opus 2</td></tr>
+<tr><td>Very low cabinet</td><td>Opus 2</td></tr>
 </tbody></table>
-<p>The Opus 2 column is from <a href="https://fellowproducts.com/products/opus-2-conical-burr-grinder">Fellow's product page</a>. <a href="https://www.baratza.com/en-us/product/zcg495">Baratza</a> gives the Encore's price, and <a href="https://www.wholelattelove.com/products/baratza-encore-esp-coffee-and-espresso-grinder">Whole Latte Love</a> lists its sizes and cup.</p>
-<h2>Starting settings for both grinders</h2>
-<p>Baratza prints a starting number for six ways to brew. They spread across the dial like this.</p>
-<figure><svg viewBox="0 0 560 270" width="100%" role="img" aria-label="Baratza's starting settings on the Encore ESP's 1 to 40 dial. Espresso 15, AeroPress 22, V60 25, automatic brewer 28, Chemex 30, French press 32. Settings 1 to 20 are the espresso range." font-family="system-ui,sans-serif"><rect width="560" height="270" rx="14" fill="#f8fafc"/><text x="24" y="32" font-size="17" font-weight="700" fill="#0f172a">Encore ESP dial: where to start</text>
-<rect x="40" y="120" width="240" height="34" fill="#fef3c7" stroke="#b45309"/><rect x="280" y="120" width="240" height="34" fill="#ccfbf1" stroke="#0f766e"/>
-<text x="52" y="142" font-size="15" fill="#0f172a">1 to 20: espresso</text><text x="508" y="142" font-size="15" text-anchor="end" fill="#0f172a">21 to 40: the rest</text>
-<path d="M214 72V120M298 72V120M370 72V120M334 154V196M394 154V218M418 154V196" stroke="#0f172a" stroke-width="2.5"/>
-<g font-size="15" fill="#0f172a" text-anchor="middle"><text x="200" y="64">Espresso 15</text><text x="300" y="64">AeroPress 22</text><text x="396" y="64">Machine 28</text><text x="318" y="214">V60 25</text><text x="394" y="238">Chemex 30</text><text x="408" y="214" text-anchor="start">Press 32</text></g></svg><figcaption>Numbers from Baratza's manual. "Machine" is an automatic drip brewer and "Press" is a French press.</figcaption></figure>
-<table><caption>First setting to try</caption><thead><tr><th>Brewing</th><th>Encore ESP</th><th>Opus 2</th></tr></thead><tbody>
-<tr><td>Espresso, ordinary basket</td><td>15</td><td>Between 0 and 2</td></tr>
-<tr><td>Espresso, pressurized basket</td><td>Coarser than 15</td><td>Coarser than your ordinary-basket setting</td></tr>
-<tr><td>AeroPress</td><td>22</td><td rowspan="5">Follow the picture guide on the lid of the load bin. Fellow's product page gives no numbers for these</td></tr>
-<tr><td>V60</td><td>25</td></tr>
-<tr><td>Drip machine</td><td>28</td></tr>
-<tr><td>Chemex</td><td>30</td></tr>
-<tr><td>French press</td><td>32</td></tr>
-<tr><td>Cold brew</td><td>Not in the manual. Try 32 first</td><td>Lid guide</td></tr>
-</tbody></table>
-<p>The Baratza numbers are in its <a href="https://assets.breville.com/ZCG495/manual-encoreesp-v1-0-en-010923.pdf">Encore ESP manual</a>, which calls them starting points. If 1 still isn't fine enough on yours, the manual shows how to fit a small shim under the burr. One shim moves the whole range by about five settings.</p>
-<p>Look at the espresso rows again. The Encore gives espresso half its dial. Fellow says most people land between 0 and 2, so on the Opus 2 the same job happens in a small slice. You can stop anywhere in that slice, which is finer control than clicks. It is also harder to repeat. "A hair past 1" is not a note you can trust next Tuesday, so take a photo of the dial when a shot tastes right.</p>
-<h2>Regular to decaf, step by step</h2>
-<p>This is where the two part ways. Suppose you have regular beans loaded and someone wants a decaf.</p>
-<table><caption>What a bean change takes</caption><thead><tr><th>Step</th><th>Encore ESP with a filled hopper</th><th>Opus 2</th></tr></thead><tbody>
-<tr><td>1</td><td>Take the regular beans out of the hopper</td><td>Weigh the decaf</td></tr>
-<tr><td>2</td><td>Run the grinder to clear what is left</td><td>Tip it in and grind. It stops itself</td></tr>
-<tr><td>3</td><td>Pour in the decaf</td><td>Done</td></tr>
-<tr><td>4</td><td>Reset the click, grind, switch off by hand</td><td></td></tr>
-<tr><td>5</td><td>Do it all again tomorrow for regular</td><td></td></tr>
-</tbody></table>
-<p>You can skip most of that by weighing single doses into the Encore too. But then you own a hopper you never fill, and you still switch it off yourself. Either way a few old grounds stay inside, so grind a gram or two of the new beans and throw it out if the decaf really matters.</p>
-<h2>How long you stand there</h2>
-<p>Whole Latte Love lists the Encore ESP at 1.5 to 2.4 grams a second, depending on the setting. An 18 gram espresso dose takes about 8 to 12 seconds. Fellow says about 9 seconds for a shot on the Opus 2. Call that a tie.</p>
-<p>For a 60 gram pot of drip, the Encore needs roughly 25 to 40 seconds. Fellow doesn't publish a time for filter coffee, so we can't tell you which one wins there.</p>
-<h2>Pick by what you drink</h2>
-<ul>
-<li><strong>Two lattes a day, one bag of beans:</strong> Encore ESP. Fill the hopper on Sunday and leave the dial alone.</li>
-<li><strong>Espresso on weekdays, V60 on weekends:</strong> Opus 2. No emptying, and each kind of coffee has its own cup.</li>
-<li><strong>A low cabinet:</strong> Opus 2. It is 3.3 inches shorter, but it needs 1.8 inches more counter depth.</li>
-<li><strong>You are learning and want help from other people:</strong> Encore ESP. "I'm on 12, it runs fast" is a question a forum can answer.</li>
-<li><strong>You lose track of small parts:</strong> Encore ESP, by a little. It has fewer cups to put away.</li>
-</ul>
-<h2>When neither is right</h2>
-<p>If espresso is all you make and you already weigh each dose, spend about $12 more on a <a href="https://www.amazon.com/s?k=Turin+DF54+single+dose+grinder&amp;tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Turin DF54 single dose grinder" data-pick-name="Turin DF54" data-pick-label="If you weigh every espresso dose" data-pick-note="Stepless with 54 mm flat burrs, about $212 at Espresso Outlet.">Turin DF54</a>. It was $212 at <a href="https://espressooutlet.com/products/turin-df54-single-dose-flat-burr-grinder">Espresso Outlet</a> in December 2026, and it has no steps and flat burrs. Many of the in-stock versions there were sold out, with others on preorder, so check the ship date. We cover it in <a href="/coffee/best-espresso-grinders-gaggia-classic-pro">grinders for the Gaggia Classic Pro</a>.</p>
-<p>If you never make espresso, both are the wrong tool. You would be paying for fine settings you won't touch. See <a href="/coffee/best-burr-grinders-french-press-cold-brew">grinders for French press and cold brew</a> instead.</p>
-<p>Two names to watch at checkout. The plain Encore is made for filter coffee, and the first Opus has smaller 40 mm burrs and no stepless dial. Sellers still list both beside the ones on this page.</p>
+<p>Before you pay, check the name. The plain Encore is made for drip coffee, not espresso. The first Opus is an older model without the smooth dial. Stores still sell both.</p>
+<p>If you never make espresso, skip these two and read our guide to <a href="/coffee/best-burr-grinders-french-press-cold-brew">grinders for French press and cold brew</a>. If espresso is all you make and you like weighing every cup, look at the <a href="https://www.amazon.com/s?k=Turin+DF54+single+dose+grinder&amp;tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Turin DF54 single dose grinder" data-pick-name="Turin DF54" data-pick-label="If you only make espresso" data-pick-note="No clicks, and it costs only a little more than these two.">Turin DF54</a>. It costs only a little more, and it's our pick in <a href="/coffee/best-espresso-grinders-gaggia-classic-pro">grinders for the Gaggia Classic</a>.</p>
 <p><a class="amazon-price-button" href="https://www.amazon.com/dp/B0BW272XCV?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Baratza Encore ESP">See the Baratza Encore ESP on Amazon</a></p>
+<p><a class="amazon-price-button" href="https://www.amazon.com/dp/B0GSC9FK2S?tag=bpzmaq-20" target="_blank" rel="sponsored noopener" data-product-name="Fellow Opus 2">See the Fellow Opus 2 on Amazon</a></p>
 `,
   },
   {

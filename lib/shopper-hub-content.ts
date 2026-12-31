@@ -8,7 +8,7 @@ export const shopperHubContent: Record<'coffee' | 'wfh' | 'home-kitchen', Shoppe
       { need: 'I am choosing an espresso machine', check: 'Think through grinding, steaming milk, and cleaning after each use. Compare the whole routine before choosing a machine.', href: '/deals/espresso-machines', title: 'Compare espresso and milk workflows' },
       { need: 'My coffee maker must fit under cabinets', check: 'Measure the lowest cabinet edge and leave room to fill the reservoir, load the filter, and remove the carafe.', href: '/coffee/best-coffee-makers-for-low-cabinets', title: "Coffee makers for low cabinets" },
       { need: 'I already have a Bambino', check: 'Identify your basket and decide how you will measure and transfer the grounds before choosing a grinder.', href: '/coffee/best-espresso-grinders-for-breville-bambino', title: "Best grinders for the Breville Bambino" },
-      { need: 'I brew French press or cold brew', check: 'Work out the dry coffee needed for a batch, then compare grinder adjustment, loading, and cleanup.', href: '/coffee/best-burr-grinders-french-press-cold-brew', title: "Grinders for cold brew by batch size" },
+      { need: 'I brew French press or cold brew', check: 'Work out the dry coffee needed for a batch, then compare grinder adjustment, loading, and cleanup.', href: '/coffee/best-burr-grinders-french-press-cold-brew', title: "Grinders for cold brew and French press" },
     ],
     comparison: { title: 'Choose your routine before your equipment', rows: [
       { choice: 'Espresso setup', fit: 'You want espresso or milk drinks and are willing to dial in the coffee.', tradeoff: 'Include the grinder, dosing tools, milk routine, and cleanup in your plan.' },
@@ -24,7 +24,7 @@ export const shopperHubContent: Record<'coffee' | 'wfh' | 'home-kitchen', Shoppe
     ],
     related: [
       { href: '/coffee/home-espresso-setup', title: 'Plan a full home espresso setup', description: 'Machine, grinder and accessories in the order to buy them, with every espresso guide in one place.' },
-      { href: '/coffee/best-low-profile-espresso-scales', title: "Which coffee scale fits under your espresso machine?", description: "Check ten scale heights against your spout gap to see how tall a cup still fits." },
+      { href: '/coffee/best-low-profile-espresso-scales', title: "Which coffee scale fits under your espresso machine?", description: "See which small scale leaves enough room for your cup under the spout." },
       { href: '/home-kitchen', title: 'Plan the rest of your kitchen', description: 'Compare appliances and attachments against the counter and storage space you have left.' },
     ],
   },
@@ -32,10 +32,10 @@ export const shopperHubContent: Record<'coffee' | 'wfh' | 'home-kitchen', Shoppe
     path: '/wfh', name: 'WFH', title: 'Build your home office around the work you do',
     intro: 'Start with the part of your desk that gets in the way: a screen too close to the wall, a dock that will not run both displays, a chair that does not fit, or glare during calls. Use that constraint to choose your next purchase instead of replacing the whole setup.',
     choices: [
-      { need: 'My desk is shallow or against a wall', check: 'Measure the available viewing space, rear clearance, desk edge, and cable path before choosing an arm.', href: '/wfh/best-monitor-arms-for-shallow-desks', title: 'Find monitor arms for shallow desks' },
+      { need: 'My desk is shallow or against a wall', check: 'Measure the available viewing space, rear clearance, desk edge, and cable path before choosing an arm.', href: '/wfh/best-monitor-arms-for-shallow-desks', title: "Best monitor arms for shallow desks" },
       { need: 'I need two external monitors', check: 'Write down the laptop model, operating system, screen resolutions, ports, and charging needs.', href: '/wfh/best-usb-c-docks-for-two-monitors', title: "USB-C docks for two monitors" },
       { need: 'I am replacing my office chair', check: 'Compare seat dimensions, arm adjustment, recline, and return terms. Plan how you will check the chair at your own desk.', href: '/wfh/herman-miller-aeron-vs-steelcase-gesture', title: 'Compare Aeron and Gesture chair fit' },
-      { need: 'My glasses reflect my call lighting', check: 'Try moving the existing light and checking the camera preview before buying another lamp.', href: '/wfh/best-video-call-lighting-for-glasses', title: "Where to put a light so glasses don't glare" },
+      { need: 'My glasses reflect my call lighting', check: 'Try moving the existing light and checking the camera preview before buying another lamp.', href: '/wfh/best-video-call-lighting-for-glasses', title: "How to stop glasses glare on Zoom" },
     ],
     comparison: { title: 'Decide what actually needs replacing', rows: [
       { choice: 'Reposition existing equipment', fit: 'The problem is clutter, a blocked view, or a light in the wrong place.', tradeoff: 'Try the new arrangement through a normal work session before buying anything.' },
@@ -60,8 +60,8 @@ export const shopperHubContent: Record<'coffee' | 'wfh' | 'home-kitchen', Shoppe
     intro: 'Start with the job you need done: cooking a regular meal, finding an attachment that fits, furnishing a dorm, or making room for outdoor gatherings. Check usable space, cleaning, and storage before comparing extras. The guides below help you narrow that specific choice.',
     choices: [
       { need: 'I am choosing a countertop cooker', check: 'Decide which meals you make and whether pressure cooking, air frying, or a combination matches that routine.', href: '/home-kitchen/instant-pot-vs-ninja-foodi', title: 'Compare Instant Pot and Ninja Foodi' },
-      { need: 'I need containers for my CREAMi', check: 'Find the model number on the machine before choosing containers. Do not rely on the product name or capacity alone.', href: '/home-kitchen/ninja-creami-containers-compatibility', title: 'Match CREAMi containers to your model' },
-      { need: 'I want a KitchenAid pasta attachment', check: 'Choose the pasta shapes you want to make, then consider dough preparation, cleaning, and storage.', href: '/home-kitchen/kitchenaid-pasta-roller-vs-pasta-press', title: "KitchenAid pasta roller vs. press" },
+      { need: 'I need containers for my CREAMi', check: 'Find the model number on the machine before choosing containers. Do not rely on the product name or capacity alone.', href: '/home-kitchen/ninja-creami-containers-compatibility', title: "Which Ninja CREAMi pints fit your machine" },
+      { need: 'I want a KitchenAid pasta attachment', check: 'Choose the pasta shapes you want to make, then consider dough preparation, cleaning, and storage.', href: '/home-kitchen/kitchenaid-pasta-roller-vs-pasta-press', title: "KitchenAid pasta roller vs pasta press" },
       { need: 'I am moving into a dorm', check: 'Check room rules and supplied furniture, then agree with your roommate on shared items before ordering.', href: '/home-kitchen/best-dorm-room-essentials', title: 'Plan your dorm essentials' },
     ],
     comparison: { title: 'A new appliance, an attachment, or a simpler setup?', rows: [

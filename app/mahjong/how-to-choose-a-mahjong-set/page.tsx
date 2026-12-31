@@ -10,13 +10,13 @@ import { verifiedAmazonProductUrl } from '@/lib/amazon-verified-asins'
 const url = 'https://bestpickzone.com/mahjong/how-to-choose-a-mahjong-set'
 const updated = '2026-10-31T00:00:00Z'
 const published = '2026-09-19T00:00:00Z'
-const title = 'One Mahjong Set for American, Chinese and Riichi? Tile Chart'
-const description = 'Tile counts for American, Chinese, Taiwanese and riichi mahjong, and a chart showing which games the set you own can play and which tiles to add or remove.'
+const title = "Can You Use One Mahjong Set for Every Game?"
+const description = "An American mahjong set can also play Chinese and Japanese games once you take out the jokers. See what to remove, and why it won't work the other way."
 const tag = 'bpzmaq-20'
 const amazon = (query: string) => verifiedAmazonProductUrl(query, tag) ?? `https://www.amazon.com/s?k=${encodeURIComponent(query)}&tag=${tag}`
 const button = (query: string, label: string) => `<p><a class="amazon-price-button" href="${amazon(query).replace(/&/g, '&amp;')}" target="_blank" rel="noopener noreferrer sponsored" data-product-name="${query}">${label}</a></p>`
 
-export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title, description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ['one mahjong set for American and Chinese', 'mahjong tile count', 'riichi mahjong set', 'American mahjong set'] }), '/mahjong/how-to-choose-a-mahjong-set')
+export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "Can One Mahjong Set Play American, Chinese and Riichi?", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ['one mahjong set for American and Chinese', 'mahjong tile count', 'riichi mahjong set', 'American mahjong set'] }), '/mahjong/how-to-choose-a-mahjong-set')
 
 const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, datePublished: published, dateModified: updated, mainEntityOfPage: url, author: { '@type': 'Person', name: 'Casey Rowan', url: 'https://bestpickzone.com/about' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
 
@@ -35,7 +35,7 @@ export default function HowToChooseAMahjongSetPage() {
     <article>
       <header className="rounded-[2rem] bg-[linear-gradient(135deg,#12343b,#236a62,#8a5a12)] p-8 text-white">
         <h1 className="text-3xl font-black leading-tight md:text-5xl">{title}</h1>
-        <p className="mt-5 max-w-3xl text-lg leading-8 text-teal-50">Yes, if the set is American. A 152-tile American set holds every tile the Chinese and riichi games need, so you take out the jokers for Chinese and the jokers and flowers for riichi. It does not work the other way round. A Chinese or riichi set has no jokers, and American mahjong needs eight.</p>
+        <p className="mt-5 max-w-3xl text-lg leading-8 text-teal-50">Yes, if it&rsquo;s an American set. It has every tile you need for Chinese mahjong and for the Japanese game, called riichi. You just take out the jokers and a few others first. It doesn&rsquo;t work the other way. Chinese and riichi sets don&rsquo;t have jokers, and you can&rsquo;t play American mahjong without them. So if you want one set for everything, buy an American one.</p>
         <p className="mt-5 text-sm leading-6 text-teal-50">Affiliate disclosure: As an Amazon Associate, BestPickZone earns from qualifying purchases. Amazon links may earn us a commission at no extra cost to you.</p>
       </header>
       <div className="comparison-html mt-7 rounded-[2rem] border border-gray-200 bg-white p-5 shadow-sm md:p-8" dangerouslySetInnerHTML={{ __html: body }} />

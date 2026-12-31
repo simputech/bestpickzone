@@ -14,11 +14,11 @@ const route = `/mahjong/${slug}`
 const url = `https://bestpickzone.com${route}`
 const published = '2026-09-19T00:00:00Z'
 const updated = '2026-12-22T00:00:00Z'
-const title = "Best Mahjong Books for American, Hong Kong and Riichi Play"
-const description = "Seven mahjong books sorted by the game they teach, with pages, year and list price, plus when a class, the yearly card or a free book is enough."
+const title = "What Is the Best Book to Learn Mahjong?"
+const description = "The best mahjong book depends on the game you play. See our picks for American, Chinese and Japanese mahjong, including a free one, and who can skip it."
 const crumb = "Best Mahjong Books"
 
-export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "Best Mahjong Books for American, Hong Kong and Riichi", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["best mahjong book", "American mahjong book", "Hong Kong mahjong book", "riichi mahjong book"] }), route)
+export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "Best Books to Learn Mahjong: American, Chinese, Riichi", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["best mahjong book", "American mahjong book", "Hong Kong mahjong book", "riichi mahjong book"] }), route)
 
 const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, datePublished: published, dateModified: updated, mainEntityOfPage: url, author: { '@type': 'Person', name: 'Casey Rowan', url: 'https://bestpickzone.com/about' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
 

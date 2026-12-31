@@ -15,12 +15,12 @@ const route = `/mahjong/${slug}`
 const url = `https://bestpickzone.com${route}`
 const published = '2026-09-19T00:00:00Z'
 const updated = '2026-10-28T00:00:00Z'
-const title = "Travel Mahjong Sets Compared by Weight, Tile Size and Table Space"
-const description = "American travel mahjong sets from 2.13 to 9.9 pounds, with tile sizes, stock, airline bag fit and a drawing of the table space each kind of game needs."
+const title = "What Is the Best Travel Mahjong Set?"
+const description = "Flying? Take a mini mahjong set that weighs about 2 pounds. Driving? Bring full-size tiles. See which sets we'd pack and how to test if you can read minis."
 const crumb = "Travel Mahjong Sets"
 const picks = ["Yellow Mountain Imports Inkstone FX-AM008-A", "Yellow Mountain Imports Classic Mini US-AF020-C", "Linda Li Blue Paisley MJPAIS-BLUE"]
 
-export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "Travel Mahjong Sets: Weight, Tile Size and Table Space", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["travel mahjong set", "mini American mahjong set", "mahjong set weight", "mahjong on a plane"] }), route)
+export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "Best Travel Mahjong Sets for Flying and Road Trips", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["travel mahjong set", "mini American mahjong set", "mahjong set weight", "mahjong on a plane"] }), route)
 
 const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, datePublished: published, dateModified: updated, mainEntityOfPage: url, author: { '@type': 'Person', name: 'Casey Rowan', url: 'https://bestpickzone.com/about' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
 

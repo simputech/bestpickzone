@@ -13,11 +13,11 @@ const route = `/mahjong/${slug}`
 const url = `https://bestpickzone.com${route}`
 const published = '2026-09-19T00:00:00Z'
 const updated = '2026-12-24T00:00:00Z'
-const title = "Mahjong Card or Mahjong Set: What to Buy, and 2026 or 2027?"
-const description = "The 2026 mahjong card stays official until April 1, 2027. See which year to buy for your first game, when 2027 cards arrive and what a set includes."
+const title = "Mahjong Card vs. Mahjong Set: Which Do You Need First?"
+const description = "Every player needs a mahjong card, but one set serves the whole table. See which to buy first, and whether to get the 2026 card or wait for the 2027 one."
 const crumb = "Mahjong Set vs. Mahjong Card"
 
-export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "Mahjong Card vs Set: Do You Need the 2026 or 2027 Card?", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["2027 mahjong card", "2026 mahjong card", "NMJL card", "does a mahjong set come with a card"] }), route)
+export const metadata: Metadata = withSeo(withArticleMetadataDefaults({ title: "Mahjong Card vs. Set: Do You Need a 2026 or 2027 Card?", description, alternates: { canonical: url }, openGraph: { title, description, url, type: 'article' }, twitter: { card: 'summary_large_image', title, description } }, { category: 'mahjong', publishedTime: published, modifiedTime: updated, section: 'Mahjong', url, tags: ["2027 mahjong card", "2026 mahjong card", "NMJL card", "does a mahjong set come with a card"] }), route)
 
 const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, datePublished: published, dateModified: updated, mainEntityOfPage: url, author: { '@type': 'Person', name: 'Casey Rowan', url: 'https://bestpickzone.com/about' }, publisher: { '@type': 'Organization', name: 'BestPickZone' } }
 

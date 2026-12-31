@@ -46,7 +46,6 @@ export const SEO_TITLES: Record<string, string> = {
   '/home-kitchen/best-coffee-makers-under-100': "Best Coffee Maker Around $100: Cuisinart vs. FlexBrew",
   '/home-kitchen/best-vintage-countertop-milkshake-machines-ebay': "Vintage Milkshake Machines on eBay: What to Check",
   '/home-kitchen/instant-pot-vs-ninja-foodi': 'Instant Pot Duo vs. Foodi: Models and Recall Check',
-  '/home-kitchen/ninja-creami-containers-compatibility': 'Ninja CREAMi Pint Compatibility Chart by Model Number',
   '/home-kitchen/oxo-vs-chefn-corn-stripper': "OXO vs. Chef'n Corn Stripper: Collection or Twist?",
   '/tech/airpods-pro-vs-sony-wf-1000xm5': 'AirPods Pro 2 vs. Sony WF-1000XM5: Which Fits?',
   '/tech/best-wireless-earbuds': "Best Wireless Earbuds 2026: Calls, Fit and Battery",
